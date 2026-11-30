@@ -1,0 +1,51 @@
+id,categoria,tamano,criterio,n_qubits,Q_qubits,M_sin_medidas,U_unitaria,O_oraculo_pasa,P_sin_masa_nula,R_independiente,fuente_documental
+A1,bell_ghz,S,distribucion,2,1,1,,True,True,0,QHE/State preparation
+A2,bell_ghz,S,distribucion,2,1,1,,True,True,0,QHE/State preparation
+A3,bell_ghz,M,distribucion,3,1,1,,True,True,0,QHE/State preparation
+A4,bell_ghz,M,distribucion,4,1,1,,True,True,0,QHE/State preparation
+A5,bell_ghz,L,distribucion,7,1,1,,True,True,0,QHE/State preparation
+B1,deutsch_jozsa,S,distribucion,2,1,1,,True,True,0,QHE/Algorithm implementation
+B2,deutsch_jozsa,S,distribucion,2,1,1,,True,True,0,QHE/Algorithm implementation
+B3,deutsch_jozsa,M,distribucion,4,1,1,,True,True,0,QHE/Algorithm implementation
+B4,deutsch_jozsa,M,distribucion,5,1,1,,True,True,0,QHE/Algorithm implementation
+B5,deutsch_jozsa,L,distribucion,7,1,1,,True,True,0,QHE/Algorithm implementation
+C1,bernstein_vazirani,S,distribucion,3,1,1,,True,True,0,QHE/Algorithm implementation
+C2,bernstein_vazirani,S,distribucion,2,1,1,,True,True,0,QHE/Algorithm implementation
+C3,bernstein_vazirani,M,distribucion,5,1,1,,True,True,0,QHE/Algorithm implementation
+C4,bernstein_vazirani,M,distribucion,6,1,1,,True,True,0,QHE/Algorithm implementation
+C5,bernstein_vazirani,L,distribucion,8,1,1,,True,True,0,QHE/Algorithm implementation
+D1,grover,S,distribucion,2,1,1,,True,True,0,QHE/Algorithm implementation
+D2,grover,S,distribucion,2,1,1,,True,True,0,QHE/Algorithm implementation
+D3,grover,M,distribucion,3,1,1,,True,True,0,QHE/Algorithm implementation
+D4,grover,M,distribucion,4,1,1,,True,True,0,QHE/Algorithm implementation
+D5,grover,L,distribucion,5,1,1,,True,True,0,QHE/Algorithm implementation
+E1,qft,S,unitaria,2,1,1,True,,,1,QHE/Algorithm implementation
+E2,qft,S,unitaria,2,1,1,True,,,1,QHE/Algorithm implementation
+E3,qft,M,unitaria,3,1,1,True,,,1,QHE/Algorithm implementation
+E4,qft,M,unitaria,4,1,1,True,,,1,QHE/Algorithm implementation
+E5,qft,L,unitaria,6,1,1,True,,,1,QHE/Algorithm implementation
+F1,teleportacion,S,distribucion,3,1,1,,True,True,0,QHE/Gate operations
+F2,teleportacion,S,distribucion,3,1,1,,True,True,0,QHE/Gate operations
+F3,teleportacion,M,distribucion,3,1,1,,True,True,0,QHE/Gate operations
+F4,teleportacion,M,distribucion,3,1,1,,True,True,0,QHE/Gate operations
+F5,teleportacion,L,distribucion,9,1,1,,True,True,0,QHE/Gate operations
+G1,superdense,S,distribucion,2,1,1,,True,True,0,QHE/Circuit generation
+G2,superdense,S,distribucion,2,1,1,,True,True,0,QHE/Circuit generation
+G3,superdense,M,distribucion,4,1,1,,True,True,0,QHE/Circuit generation
+G4,superdense,M,distribucion,6,1,1,,True,True,0,QHE/Circuit generation
+G5,superdense,L,distribucion,8,1,1,,True,True,0,QHE/Circuit generation
+H1,qpe,S,distribucion,3,1,1,,True,True,0,QHE/Algorithm implementation
+H2,qpe,S,distribucion,3,1,1,,True,True,0,QHE/Algorithm implementation
+H3,qpe,M,distribucion,4,1,1,,True,True,0,QHE/Algorithm implementation
+H4,qpe,M,distribucion,5,1,1,,True,True,0,QHE/Algorithm implementation
+H5,qpe,L,distribucion,7,1,1,,True,True,0,QHE/Algorithm implementation
+I1,variacional,S,unitaria,1,1,1,True,,,0,"VQE (Peruzzo 2014, doi:10.1038/ncomms5213)"
+I2,variacional,S,unitaria,2,1,1,True,,,0,"VQE (Peruzzo 2014, doi:10.1038/ncomms5213)"
+I3,variacional,M,unitaria,3,1,1,True,,,0,"VQE (Peruzzo 2014, doi:10.1038/ncomms5213)"
+I4,variacional,M,unitaria,4,1,1,True,,,0,"VQE (Peruzzo 2014, doi:10.1038/ncomms5213)"
+I5,variacional,L,unitaria,6,1,1,True,,,0,"VQE (Peruzzo 2014, doi:10.1038/ncomms5213)"
+J1,qaoa,S,unitaria,2,1,1,True,,,0,"QAOA (Farhi 2014, arXiv:1411.4028)"
+J2,qaoa,S,unitaria,3,1,1,True,,,0,"QAOA (Farhi 2014, arXiv:1411.4028)"
+J3,qaoa,M,unitaria,4,1,1,True,,,0,"QAOA (Farhi 2014, arXiv:1411.4028)"
+J4,qaoa,M,unitaria,4,1,1,True,,,0,"QAOA (Farhi 2014, arXiv:1411.4028)"
+J5,qaoa,L,unitaria,6,1,1,True,,,0,"QAOA (Farhi 2014, arXiv:1411.4028)"
