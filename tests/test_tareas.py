@@ -152,6 +152,15 @@ def test_evaluador_acepta_solucion_correcta_y_rechaza_incorrecta():
     assert not evaluar_codigo(t, mala, seed=1).aprobada
 
 
+def test_evaluador_rechaza_salida_en_estado_prohibido():
+    t = por_id("A1")
+    circuito = QuantumCircuit(2)
+    circuito.x(0)
+    resultado = evaluar(t, circuito, seed=1)
+    assert not resultado.aprobada
+    assert "probabilidad esperada nula" in resultado.detalle
+
+
 def test_evaluador_reporta_errores_de_ejecucion():
     t = por_id("A1")
     r = evaluar_codigo(t, "def build():\n    raise RuntimeError('boom')\n", seed=1)

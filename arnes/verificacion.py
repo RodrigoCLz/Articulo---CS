@@ -16,6 +16,7 @@ from scipy.stats import chisquare
 TOL_IDEAL = 1e-8
 ALPHA_PROGRAMA = 0.01
 MIN_ESPERADO = 5.0
+PROB_NULA = 1e-12
 MAX_QUBITS_EQUIVALENCIA = 8
 
 
@@ -71,8 +72,11 @@ def chi_cuadrado(
 ) -> Resultado:
     """Prueba de bondad de ajuste de conteos frente a una distribución esperada.
 
-    Los casillas con frecuencia esperada menor que 5 se agrupan en una sola
-    casilla "otros" para que la aproximación chi-cuadrado sea válida.
+    Un estado con probabilidad esperada nula es imposible en la referencia: si
+    aparece al menos una vez, la prueba se rechaza antes de agrupar casillas.
+
+    Las casillas con frecuencia esperada menor que 5 para p > 0 se agrupan en
+    una sola casilla "otros" para que la aproximación chi-cuadrado sea válida.
     """
     total = sum(conteos.values())
     if total != shots:
@@ -80,6 +84,20 @@ def chi_cuadrado(
     suma_p = sum(probs_esperadas.values())
     if abs(suma_p - 1.0) > 1e-9:
         raise ValueError(f"las probabilidades esperadas suman {suma_p}, no 1")
+
+    prohibidos = {
+        k: o
+        for k, o in conteos.items()
+        if o > 0 and probs_esperadas.get(k, 0.0) <= PROB_NULA
+    }
+    if prohibidos:
+        muestra = ", ".join(f"{k}={o}" for k, o in sorted(prohibidos.items())[:4])
+        return Resultado(
+            "distribucion",
+            False,
+            f"estado con probabilidad esperada nula observado: {sum(prohibidos.values())} "
+            f"conteos ({muestra})",
+        )
 
     claves = sorted(set(conteos) | set(probs_esperadas))
     obs, esp = [], []

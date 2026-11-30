@@ -86,3 +86,37 @@ def test_bonferroni_divide_por_numero_de_pruebas():
     assert alpha_bonferroni(4) == pytest.approx(0.0025)
     with pytest.raises(ValueError):
         alpha_bonferroni(0)
+
+
+# --- Estados prohibidos (probabilidad esperada 0) ---------------------------
+# Un estado con p = 0 no puede aparecer en la referencia. Si aparece, el
+# oráculo debe rechazarlo en vez de absorber su conteo en casillas válidas.
+
+
+def test_chi_cuadrado_rechaza_estado_prohibido_en_distribucion_determinista():
+    r = chi_cuadrado({"000": 8192}, {"101": 1.0}, 8192, ALPHA_PROGRAMA)
+    assert not r.aprobada, f"aprobó un estado prohibido: {r.detalle}"
+
+
+def test_chi_cuadrado_no_absorbe_estados_prohibidos_en_casillas_validas():
+    conteos = {"000": 4090, "111": 4100, "010": 2}
+    probs = {"000": 0.5, "111": 0.5}
+    r = chi_cuadrado(conteos, probs, 8192, ALPHA_PROGRAMA)
+    assert not r.aprobada, f"absorbió el estado prohibido: {r.detalle}"
+
+
+def test_chi_cuadrado_rechaza_estado_ausente_de_la_esperada():
+    r = chi_cuadrado({"00": 8000, "11": 192}, {"00": 1.0}, 8192, ALPHA_PROGRAMA)
+    assert not r.aprobada, f"aprobó un estado fuera de la distribución esperada: {r.detalle}"
+
+
+def test_chi_cuadrado_mantiene_casos_validos_deterministas():
+    r = chi_cuadrado({"101": 8192}, {"101": 1.0}, 8192, ALPHA_PROGRAMA)
+    assert r.aprobada, r.detalle
+
+
+def test_chi_cuadrado_no_confunde_probabilidad_pequena_con_prohibida():
+    probs = {"0": 0.5, "1": 0.4999, "2": 1e-4}
+    conteos = {"0": 4096, "1": 4094, "2": 2}
+    r = chi_cuadrado(conteos, probs, 8192, ALPHA_PROGRAMA)
+    assert r.aprobada, r.detalle
