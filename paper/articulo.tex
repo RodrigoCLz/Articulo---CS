@@ -1,92 +1,107 @@
 \documentclass[conference]{IEEEtran}
 \IEEEoverridecommandlockouts
-\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{amsmath}
 \usepackage{booktabs}
 \usepackage{graphicx}
 \usepackage{cite}
-\usepackage{url}
+\usepackage[hyphens]{url}
+
+\renewcommand{\IEEEkeywordsname}{Palabras clave}
 
 \begin{document}
 
-\title{Verification Feedback for LLM Agents Generating Quantum Circuits:\\ A Pre-registered Study with Negative Results on Effect Size}
+\author{\IEEEauthorblockN{Rodrigo Zarun Castillo Lazo}\IEEEauthorblockA{rcastillola@unsa.edu.pe}\and\IEEEauthorblockN{Emanuel David Hilacondo Begazo}\IEEEauthorblockA{ehilacondob@unsa.edu.pe}}
 
-\author{\IEEEauthorblockN{[VERIFICAR: nombre de la autora o autor]}
-\IEEEauthorblockA{[VERIFICAR: afiliación]\\
-[VERIFICAR: correo]}}
+\title{Verification Feedback for LLM Agents Generating Quantum Circuits:\\ A Study with Negative Results on Effect Size}
 
 \maketitle
 
 \begin{abstract}
-Los agentes basados en modelos de lenguaje generan circuitos cuánticos con frecuencia, pero no siempre están
-correctos. Estudiamos si la retroalimentación de verificación en el bucle mejora la corrección frente a
-un bucle que solo recibe errores de ejecución. Comparamos tres condiciones, con preregistro: una pasada (A),
-reintentos con errores de ejecución (B) y reintentos con pruebas de verificación (C). En B ningún episodio reintentó, así que B equivale en la práctica a una pasada con comprobación de ejecución. Evaluamos 50 tareas
-propias, dos modelos y cuatro repeticiones, con 1\,200 episodios evaluados en una suite reservada.
-La verificación mejora la corrección de C frente a B en 3,7 puntos porcentuales (IC95\% [1,3; 6,8]) y frente a A en 4,8 puntos,
-por debajo del umbral preregistrado de 10 puntos frente a B. El coste en tokens de C frente a B es similar (razón de
-medianas 1,04). La suite de verificación detecta el 69,6\% de los mutantes no equivalentes, frente al 0\% de
-la comprobación de solo ejecución. El efecto techo explica buena parte del resultado: B ya resuelve el 95\% de
-las tareas. Declaramos el resultado negativo y sus límites.
+Los agentes basados en modelos de lenguaje generan circuitos cuánticos ejecutables con frecuencia, pero los errores de compuerta o de fase pueden pasar la ejecución sin fallar. Estudiamos si la retroalimentación de pruebas de verificación en el bucle mejora la corrección funcional frente a un bucle que solo recibe errores de ejecución y frente a una sola pasada. Comparamos tres condiciones (A: una pasada; B: reintentos con errores de ejecución; C: reintentos con verificación en el bucle) sobre 50 tareas propias, dos modelos y cuatro repeticiones (1\,200 episodios evaluados en una suite reservada). Los criterios de H1 y H2 se fijaron antes del análisis; la definición operativa de H3 se documentó tras conocer los resultados principales y antes de calcular su puntuación. En el experimento ningún episodio de B reintentó, por lo que B equivale en la práctica a una pasada con comprobación de ejecución. Tras detectar un defecto en la prueba chi-cuadrado original que absorbía conteos en estados de probabilidad nula y aprobaba incondicionalmente 12 tareas deterministas, reevaluamos retrospectivamente los 1\,200 circuitos finales grabados manteniendo como no resueltos los cuatro episodios truncados (70 cambios de veredicto, sin nuevas llamadas a modelos). En este reanálisis post hoc, las tasas pass@1 son 88,75\% en A, 89,25\% en B y 93,00\% en C (frente a 94,25\%, 95,25\% y 99,00\% en la evaluación histórica defectuosa). La diferencia de C frente a B es de 3,75 puntos porcentuales (IC95\% [0,25; 7,25]) y frente a A de 4,25 puntos (IC95\% [1,00; 7,75], $p$ de Holm $= 0{,}014$), por debajo del umbral de 10 puntos definido para H1 pese a que el margen sobre B alcanza 10,75 puntos; además, el modelo de sensibilidad GEE frecuentista no confirma una diferencia positiva ($p = 0{,}104$). El consumo en tokens de C frente a B no cambió (razón de medianas por tarea de 1,04, IC95\% [0,91; 1,37]), cumpliendo H2 ($\le 2$). En H3, la suite corregida de C obtiene 91,5\% de media macro por tarea (IC95\% [88,6; 94,2]) y 609/666 (91,4\%) agrupados (antes 69,6\% y 458/666 = 68,8\%), frente a 0\% de la comprobación de solo ejecución. El arnés, las 50 tareas, los scripts y los registros históricos del experimento son públicos; el reanálisis corregido se mantiene documentado como corrección retrospectiva.
 \end{abstract}
 
 \begin{IEEEkeywords}
-computación cuántica, modelos de lenguaje, generación de código, verificación, pruebas de mutación, preregistro
+computación cuántica, modelos de lenguaje, generación de código, verificación, pruebas de mutación, protocolo experimental
 \end{IEEEkeywords}
 
 \section{Introducción}
-La generación de código cuántico con modelos de lenguaje es un campo en crecimiento~\cite{qiskit_humaneval, qhackbench}.
-Los errores de código cuántico son frecuentes y muchos son específicos de la computación cuántica~\cite{bugs_saner}.
-Un error de fase o de compuerta puede pasar la ejecución sin fallar, y solo se detecta comparando la
-distribución de salida o la unitaria con una referencia~\cite{quito, quratest}.
+La generación de código cuántico mediante modelos de lenguaje de gran tamaño (LLM) es un campo activo de evaluación empírica~\cite{qiskit_humaneval, qhackbench}. En un estudio de 96 defectos reales en cuatro lenguajes cuánticos, Luo et~al.~\cite{bugs_saner} observaron que más del 80\% de los fallos analizados son específicos del dominio cuántico. Un error de fase o de compuerta puede ejecutarse sin producir excepciones y detectarse comparando la distribución de salida con una especificación~\cite{quito, quratest} o verificando la equivalencia de operadores unitarios~\cite{wei_dac}. Desde la ingeniería de software empírica, los circuitos cuánticos ofrecen un caso de estudio exigente para la verificación asistida por agentes: combinan fallos semánticos silenciosos que superan la comprobación sintáctica con la disponibilidad de oráculos exactos o estadísticos en simulación para circuitos pequeños, permitiendo aislar el aporte de la retroalimentación de pruebas frente a la sola ejecución.
 
-Preguntamos si un agente que verifica su propio código mejora la corrección frente a un agente que solo
-recibe errores de ejecución, y frente a una sola pasada. Nuestro aporte es un diseño preregistrado, un arnés reproducible y un resultado
-negativo sobre el tamaño del efecto. No afirmamos novedad absoluta: trabajos cercanos combinan LLM y
-evaluación en bucle en otros dominios~\cite{funsearch} o en código cuántico con contexto multiagente~\cite{multiagente_qec}.
+En este estudio empírico preguntamos si un agente que verifica su propio código en el bucle mejora la corrección frente a un agente que solo recibe errores de ejecución y frente a una sola pasada. Trabajos cercanos combinan LLM con evaluadores en bucle en otros dominios~\cite{funsearch} o emplean arquitecturas multiagente para generación de código cuántico con corrección de errores~\cite{multiagente_qec}. A diferencia de esas propuestas, evaluamos el efecto de la retroalimentación de verificación en un arnés de un solo agente sobre tareas propias y reportamos un resultado negativo respecto del umbral de tamaño de efecto fijado en el protocolo inicial.
+
+Las contribuciones de este trabajo, acotadas al entorno evaluado, son:
+\begin{itemize}
+\item Un arnés experimental reproducible en Qiskit para contrastar generación en una pasada, reintentos por error de ejecución y reintentos con verificación en el bucle sobre 50 tareas propias en 10 categorías.
+\item Evidencia empírica de 1\,200 episodios en dos modelos, junto con un reanálisis retrospectivo tras corregir un defecto del oráculo chi-cuadrado, sobre corrección funcional (H1), consumo de tokens y coste económico (H2), y detección de mutantes de la suite del bucle (H3).
+\item Un registro explícito de las desviaciones respecto del protocolo inicial, del impacto del defecto del oráculo en la evaluación y de las amenazas a la validez que acotan la generalización de los resultados.
+\end{itemize}
+
+El resto del artículo se organiza de la siguiente manera: la Sección~\ref{sec:relacionado} revisa la literatura sobre benchmarks, pruebas y verificación cuántica; la Sección~\ref{sec:metodo} describe el diseño experimental, la corrección retrospectiva del oráculo, las hipótesis y el análisis; la Sección~\ref{sec:resultados} presenta los resultados de H1, tasas pass@$k$, H2 y H3; la Sección~\ref{sec:discusion} analiza el resultado negativo y el desglose exploratorio; la Sección~\ref{sec:limitaciones} detalla las limitaciones y amenazas a la validez; y la Sección~\ref{sec:conclusiones} resume las conclusiones.
 
 \section{Trabajo relacionado}
-Los benchmarks de código cuántico para LLM usan tareas públicas~\cite{qiskit_humaneval, qhackbench}.
-Chang et al.~\cite{chang_survey} documentan el riesgo de contaminación de benchmarks estáticos y públicos.
-Para pruebas de programas cuánticos, Quito~\cite{quito} usa oráculos de salida inválida y de distribución,
-y QuSBT~\cite{qusbt} usa chi-cuadrado sobre distribuciones. QuraTest~\cite{quratest} evalúa con puntuación de
-mutación. Wang et al.~\cite{wang_tse} señalan el problema del oráculo de prueba para LLM. Yue et al.~\cite{ercim_yue} resumen el estado de la prueba de programas cuánticos: el oráculo de prueba sigue siendo un problema abierto, y las pruebas metamórficas son una dirección prometedora.
-Para verificación de circuitos, Wei et al.~\cite{wei_dac} estudian la escalabilidad y la exactitud con BDD, y Peham et al.~\cite{peham_aspdac} la equivalencia de circuitos parametrizados, relevante para algoritmos variacionales.
+\label{sec:relacionado}
+Los benchmarks de código cuántico para LLM se apoyan habitualmente en conjuntos de tareas públicos~\cite{qiskit_humaneval, qhackbench}. Chang et~al.~\cite{chang_survey} advierten que los benchmarks estáticos y públicos pueden ser memorizados durante el entrenamiento, generando riesgo de contaminación. Para reducir esta amenaza, nuestro estudio emplea 50 tareas originales no publicadas previamente.
+
+En pruebas de programas cuánticos, las propuestas difieren en el diseño del oráculo y la generación de entradas. Quito~\cite{quito} define oráculos de salida inválida y de distribución probabilística, mientras que QuSBT~\cite{qusbt} aplica pruebas de bondad de ajuste chi-cuadrado sobre distribuciones de salida dentro de una búsqueda evolutiva. QuraTest~\cite{quratest} genera entradas que cubren magnitud, fase y entrelazamiento, y evalúa la eficacia de las pruebas mediante puntuación de mutación. En una revisión más amplia, Wang et~al.~\cite{wang_tse} señalan el problema del oráculo como un reto abierto para las pruebas asistidas por LLM, y Yue et~al.~\cite{ercim_yue} resumen el estado de las pruebas de software cuántico destacando las pruebas metamórficas como una dirección prometedora ante la ausencia de oráculos explícitos.
+
+Para la verificación formal de circuitos, Wei et~al.~\cite{wei_dac} estudian la manipulación exacta de operadores unitarios mediante diagramas de decisión binaria (BDD) para mejorar escalabilidad y precisión, y Peham et~al.~\cite{peham_aspdac} abordan la equivalencia de circuitos parametrizados en algoritmos variacionales. Frente a trabajos que integran LLM en bucles evolutivos de optimización~\cite{funsearch} o en esquemas multiagente con corrección de errores cuánticos~\cite{multiagente_qec}, nuestro estudio aísla la contribución marginal de incorporar pruebas de equivalencia unitaria y de distribución en el bucle de generación respecto de una línea base de solo ejecución.
 
 \section{Método}
+\label{sec:metodo}
+Diseñamos un estudio empírico controlado con tres condiciones experimentales ejecutadas con el mismo prompt base, los mismos modelos y una evaluación común mediante una suite reservada nunca expuesta durante la generación. A continuación describimos las condiciones, las tareas y el entorno, la corrección retrospectiva del oráculo estadístico, las hipótesis y la disponibilidad de código y datos.
+
 \subsection{Condiciones}
+El diseño experimental compara las condiciones siguientes:
 \begin{itemize}
-\item \textbf{A}: una sola pasada, sin retroalimentación.
-\item \textbf{B}: hasta cinco iteraciones con retroalimentación del error de ejecución; termina cuando el código ejecuta con el número de qubits correcto. En el experimento, B terminó siempre en la primera iteración.
-\item \textbf{C}: hasta cinco iteraciones con retroalimentación de las pruebas del bucle: equivalencia de unitarias (hasta 8 qubits, tolerancia $10^{-8}$ módulo fase global), chi-cuadrado sobre distribuciones (8\,192 shots, $\alpha = 0{,}01$ con corrección de Bonferroni) y ejecución. La retroalimentación indica qué prueba falló. El preregistro también incluía comprobaciones estáticas y aserciones dinámicas; no se implementaron (ver Limitaciones).
+\item \textbf{A (una pasada)}: una sola llamada al modelo, sin retroalimentación ni reintentos.
+\item \textbf{B (errores de ejecución)}: hasta cinco iteraciones con retroalimentación del error de ejecución; termina en cuanto el código ejecuta sin errores y devuelve un circuito con el número de qubits esperado. En el experimento, B terminó siempre en la primera iteración.
+\item \textbf{C (verificación en el bucle)}: hasta cinco iteraciones con retroalimentación de las pruebas del bucle: comprobación de ejecución, equivalencia de operadores unitarios (hasta 8 qubits, tolerancia $10^{-8}$ módulo fase global en norma de Frobenius) para tareas unitarias y prueba chi-cuadrado sobre distribuciones de salida (8\,192 shots, $\alpha = 0{,}01$) para tareas de distribución. La retroalimentación indica qué comprobación falló junto con el código previo. El protocolo inicial también preveía comprobaciones estáticas, aserciones dinámicas y corrección de Bonferroni por múltiples pruebas por programa; las dos primeras no se implementaron y la corrección de Bonferroni no llega a invocarse porque cada tarea de distribución ejecuta una única prueba (ver Sección~\ref{sec:limitaciones}).
 \end{itemize}
-Todas las condiciones usan el mismo prompt base, los mismos modelos, la variante de razonamiento \texttt{medium} y un máximo de cinco iteraciones.
-Un episodio que supera 20\,000 tokens se trunca y cuenta como no resuelto (desviación registrada en el preregistro).
 
-\subsection{Tareas y modelos}
-Usamos 50 tareas propias en 10 categorías (Bell/GHZ, Deutsch-Jozsa, Bernstein-Vazirani, Grover, QFT, teleportación,
-superdense coding, QPE, un ansatz variacional y QAOA), con 2 tareas pequeñas, 2 medianas y 1 grande por categoría.
-Los modelos son \texttt{gpt-6-luna} y \texttt{claude-haiku-5-5}, accedidos a través de OpenCode Go. Hay cuatro repeticiones por tarea y condición.
-La evaluación usa una suite reservada con otra semilla y 16\,384 shots. Para QFT, la referencia es la transformada discreta de Fourier calculada desde su definición.
-Las tareas variacionales y QAOA no tienen referencia independiente, y se declara.
+Todas las condiciones utilizan el mismo prompt base, los mismos dos modelos, la variante de razonamiento \texttt{medium} y un máximo de cinco iteraciones en B y C. Un episodio que supera 20\,000 tokens acumulados se trunca y cuenta como no resuelto; este tope sustituyó a la regla inicial derivada del piloto ($5 \times q_{95} = 4\,000$ tokens) como desviación documentada antes del experimento principal porque ningún episodio del piloto reintentó.
 
-\subsection{Análisis}
-La unidad de análisis es la tarea. Usamos bootstrap pareado sobre tareas con 10\,000 remuestreos, corrección de Holm
-en las secundarias, y dos modelos de sensibilidad: logística mixta con efecto aleatorio por tarea (aproximación variacional)
-y GEE logístico con estructura intercambiable. Como métricas complementarias reportamos pass@2 y pass@4 (estimador de Chen et al., con n = 4),
-iteraciones, tokens por tipo y coste por solución correcta.
+\subsection{Tareas, modelos y entorno}
+Usamos 50 tareas propias repartidas en 10 categorías (Bell/GHZ, Deutsch-Jozsa, Bernstein-Vazirani, Grover, QFT, teleportación, superdense coding, QPE, un ansatz variacional y QAOA), con 2 tareas pequeñas, 2 medianas y 1 grande por categoría. Treinta y cinco tareas emplean criterio de distribución de salida (7 categorías) y quince emplean equivalencia de unitarias (QFT, variacional y QAOA); todas las tareas unitarias tienen como máximo 8 qubits, mientras que la tarea grande de teleportación (F5, criterio de distribución) usa 9 qubits.
+
+Cada una de las 50 tareas superó una verificación mecánica exhaustiva de consistencia interna frente a su circuito de referencia: el número de qubits declarado coincide en 50/50 tareas, ninguna referencia contiene instrucciones de medida (50/50; el evaluador añade las medidas tras la rotación de base cuando corresponde), las 15 tareas de criterio unitario producen operadores unitarios válidos (15/15) y las 35 tareas de criterio distribución aprueban el oráculo chi-cuadrado corregido con 16\,384 shots y semilla $424242$ sin estados de probabilidad nula en su distribución de referencia (35/35). Documentalmente, cada categoría del catálogo corresponde a un tipo de tarea presente en Qiskit HumanEval~\cite{qiskit_humaneval} (101 tareas en ocho categorías) o QHackBench~\cite{qhackbench} (49 retos de hackathon). En los bloques parametrizados, una verificación local adicional confirmó que las tareas variacionales (I1--I5) reproducen exactamente la secuencia ordenada de compuertas y ángulos dictada en el enunciado (el marco variacional de Peruzzo et~al.~\cite{peruzzo_vqe} aporta el contexto general y no fija este ansatz específico) y que las tareas QAOA (J1--J5) coinciden con la especificación literal $\exp(-i\gamma\sum ZZ)$ seguida de $\exp(-i\beta\sum X)$, implementada mediante $\mathrm{RZZ}(+2\gamma)$ y $\mathrm{RX}(+2\beta)$ (distancia de estado $\le 5{,}56\times 10^{-16}$ módulo fase global). Sin embargo, J1--J5 no cumplen el signo del unitario de costo canónico de MaxCut de Farhi et~al.~\cite{farhi_qaoa} ($C = \sum (I - ZZ)/2$, que implica $\mathrm{RZZ}(-\gamma)$, con distancias de estado entre $0{,}591$ y $1{,}197$), por lo que no se presentan como implementaciones canónicas de QAOA-MaxCut ni evalúan el bucle híbrido de optimización. Esta correspondencia es documental por tipo de tarea y no implica equivalencia uno a uno ni representatividad estadística sobre el espacio de problemas cuánticos.
+
+Los modelos \texttt{gpt-6-luna} y \texttt{claude-haiku-5-5} se accedieron mediante la pasarela HTTP OpenCode Go (\url{https://opencode.ai/inference/go}) con el cliente del arnés (\texttt{articulo-arnes/0.1}): \texttt{gpt-6-luna} usa la API Responses (\url{/openai/v1/responses}, \texttt{reasoning.effort = medium}, límite de 8\,192 tokens de salida) y \texttt{claude-haiku-5-5} usa la API Messages (\url{/anthropic/v1/messages}, razonamiento \texttt{adaptive} con \texttt{output\_config.effort = medium}); ninguno admite \texttt{temperature}, por lo que se omitió y registró como parámetro ignorado. No se registró un número de versión de la pasarela remota. El arnés se ejecutó en Python~3.14.10 con Qiskit~2.6.2 y Qiskit Aer~0.18.4, con cuatro repeticiones por tarea, condición y modelo (1\,200 episodios en total) y semilla base de simulación $20261121$ en el bucle. La suite reservada emplea semilla distinta ($424242$) y 16\,384 shots para las tareas de distribución. En las 5 tareas de QFT, la suite reservada compara contra la matriz de la transformada discreta de Fourier calculada desde su definición matemática; las 45 tareas restantes (incluidas las variacionales I1--I5 y las de QAOA J1--J5) carecen de derivación independiente en la suite reservada y se evalúan frente al circuito de referencia de la tarea, verificando en I1--I5 y J1--J5 la especificación literal del enunciado y no un unitario canónico de QAOA-MaxCut.
+
+\subsection{Corrección retrospectiva del oráculo chi-cuadrado}
+Una auditoría posterior a la ejecución detectó un defecto en \texttt{chi\_cuadrado}: los conteos observados en estados con probabilidad esperada nula se acumulaban como masa residual y se sumaban a la casilla esperada de menor frecuencia cuando la esperanza residual era inferior a~5. En las 12 tareas deterministas con un único estado esperado de probabilidad~1 (D1, D2, G1--G5 y H1--H5; 288 de 1\,200 episodios), esta agrupación devolvía aprobación incondicional para cualquier salida con el número correcto de qubits; en tareas con múltiples estados esperados, podía absorber conteos en estados prohibidos.
+
+Para corregir el veredicto sin realizar nuevas llamadas a los modelos, se introdujo una comprobación previa al agrupamiento (umbral $\mathrm{PROB\_NULA} = 10^{-12}$) que rechaza cualquier estado observado con probabilidad esperada nula, preservando la prueba chi-cuadrado sobre estados válidos. Con este oráculo corregido se reevaluaron retrospectivamente los 1\,200 circuitos finales extraídos de \texttt{llamadas.jsonl} usando la misma semilla reservada ($424242$) y 16\,384 shots, y se recalculó H3 sobre los mismos 730 mutantes. Aplicando estrictamente la regla de truncamiento del protocolo inicial, los cuatro episodios truncados de C se mantuvieron como no resueltos (descartando tres aprobaciones producidas por la reevaluación bruta). En la Sección~\ref{sec:resultados} se presentan las cifras del reanálisis corregido como evaluación principal y se conservan explícitamente las cifras históricas originales como referencia de auditoría.
+
+\subsection{Hipótesis y análisis estadístico}
+El análisis contrasta las siguientes hipótesis:
+\begin{itemize}
+\item \textbf{H1 (corrección)}: C supera a B en pass@1 en al menos 10 puntos porcentuales ($\ge 0{,}10$) con límite inferior del IC95\% mayor que cero. El soporte se juzga por modelo (fuerte si ambos cumplen, parcial si solo uno cumple, no apoyada si ninguno cumple); el agregado sobre modelos se reporta como descriptivo junto con las comparaciones secundarias C~$-$~A y B~$-$~A ajustadas por Holm.
+\item \textbf{H2 (coste en tokens)}: la razón de medianas de tokens totales por tarea entre C y B no supera 2 ($\mathrm{C}/\mathrm{B} \le 2$), sumando los tokens de las repeticiones dentro de cada tarea para respetar la unidad de análisis.
+\item \textbf{H3 (detección de mutantes)}: la suite del bucle de C supera a la línea base de solo ejecución de B en al menos 10 puntos porcentuales (IC95\% $> 0$) sobre mutantes no equivalentes de tres familias (eliminación de compuerta, intercambio de qubits y adición de compuerta; 6 mutantes por familia y tarea), siempre que la línea base no supere el 90\%.
+\end{itemize}
+
+La unidad de análisis es la tarea ($N = 50$), de modo que las repeticiones no se tratan como observaciones independientes. Calculamos IC95\% mediante bootstrap pareado sobre tareas con 10\,000 remuestreos (semilla $20261121$ para H1/H2, $20261122$ para métricas complementarias y $20261123$ para figuras), ajuste de Holm en las secundarias de H1 y dos modelos de sensibilidad: regresión logística mixta bayesiana con efecto aleatorio por tarea (aproximación variacional) y GEE logístico frecuentista con estructura intercambiable por tarea. Como métricas complementarias reportamos pass@2 y pass@4 con el estimador insesgado de Chen et~al.~\cite{chen_codex} ($n = 4$ por modelo; $n = 8$ en la fila agregada), iteraciones, tokens por episodio y coste económico por solución correcta.
+
+La definición operativa de H3 se documentó tras conocer los resultados principales de H1 y H2, pero antes de calcular la puntuación de mutación; por ello, H3 es un análisis secundario. Igualmente, la reevaluación con el oráculo corregido constituye un reanálisis post hoc.
+
+\subsection{Disponibilidad de código y datos}
+El repositorio público en \url{https://github.com/RodrigoCLz/Articulo---CS} aloja el arnés experimental (\texttt{arnes/}), el catálogo de 50 tareas y el generador de mutantes (\texttt{tareas/}), los scripts de análisis estadístico y generación de figuras (\texttt{analisis/}), el registro del protocolo y decisiones (\texttt{PREREGISTRO.md}, \texttt{DECISIONES.md}) y los registros históricos del piloto y del experimento principal (\texttt{episodios.csv}, \texttt{llamadas.jsonl} y \texttt{metadatos.json}). Los artefactos del reanálisis retrospectivo (\texttt{*\_replay}) y el parche del oráculo se prepararon sobre una copia de trabajo local y quedan pendientes de publicación final en la rama principal del repositorio; tampoco se incluyen datos no capturados en la ejecución, como latencias por llamada o ejecuciones bajo ruido, ni claves privadas de API.
 
 \section{Resultados}
+\label{sec:resultados}
 \subsection{Corrección (H1)}
-La Tabla~\ref{tab:h1} y la Figura~\ref{fig:dif} resumen las comparaciones pareadas. El efecto de C frente a B es de 3,7 puntos, con IC95\% [1,3; 6,8].
-No se cumple el criterio de 10 puntos. Los dos modelos de sensibilidad dan un efecto de 4 puntos.
-Frente a A, la diferencia de C es de 4,8 puntos (p de Holm = 0,002) y la de B es de 1,0 punto (p de Holm = 0,544).
+La Tabla~\ref{tab:h1} y la Figura~\ref{fig:dif} presentan las comparaciones pareadas de pass@1 del reanálisis retrospectivo con el oráculo corregido y la regla de truncamiento aplicada (calculadas sobre valores sin redondear). La corrección del oráculo produjo 70 cambios de veredicto, todos de aprobado a rechazado (22 en A, 24 en B y 24 en C): 67 correspondieron a circuitos que emitían exclusivamente estados de probabilidad esperada nula (concentrados en superdense coding: 24 en G5, 20 en G3 y 18 en G4) y 3 a tiempos límite de 60~s durante la reevaluación (en I1 e I2 de B).
+
+En el agregado, C supera a B en $+3{,}75$ puntos porcentuales (IC95\% $[+0{,}25;\; +7{,}25]$, $p = 0{,}047$), por debajo del umbral de 10 puntos fijado para H1. Por modelo, la diferencia C~$-$~B es de $+4{,}0$ puntos en \texttt{claude-haiku-5-5} (IC95\% $[+1{,}0;\; +8{,}0]$) y de $+3{,}5$ puntos en \texttt{gpt-6-luna} (IC95\% $[-2{,}5;\; +10{,}0]$, intervalo que incluye el cero); ningún modelo cumple el criterio, por lo que H1 resulta no apoyada. En las comparaciones secundarias agregadas, C supera a A en $+4{,}25$ puntos (IC95\% $[+1{,}00;\; +7{,}75]$, $p$ de Holm $= 0{,}014$) y B frente a A difiere en $+0{,}50$ puntos (IC95\% $[-2{,}50;\; +3{,}75]$, $p$ de Holm $= 0{,}838$). Como referencia histórica, con el oráculo defectuoso original las diferencias eran C~$-$~B $= +3{,}75$ puntos ($[+1{,}25;\; +6{,}75]$), C~$-$~A $= +4{,}75$ puntos ($p$ de Holm $= 0{,}002$) y B~$-$~A $= +1{,}00$ punto ($p$ de Holm $= 0{,}544$).
+
+Los dos modelos de sensibilidad discrepan en precisión pero coinciden en no alcanzar el umbral de 10 puntos: la regresión logística mixta bayesiana estima una diferencia aproximada de $+6{,}3$ puntos (logit $+0{,}941$, IC95\% $[+0{,}408;\; +1{,}474]$), mientras que el modelo GEE logístico frecuentista estima $+3{,}8$ puntos (logit $+0{,}470$, IC95\% $[-0{,}096;\; +1{,}036]$, $p = 0{,}104$) y no confirma una diferencia positiva porque su intervalo incluye el cero.
 
 \begin{table}[t]
 \centering
-\caption{Diferencias de pass@1 entre condiciones (agregado sobre modelos, bootstrap sobre tareas).}
+\caption{Diferencias pareadas de pass@1 entre condiciones en el reanálisis corregido (agregado sobre modelos, bootstrap sobre tareas, regla de truncamiento aplicada).}
 \label{tab:h1}
 \input{tablas/h1}
 \end{table}
@@ -94,86 +109,91 @@ Frente a A, la diferencia de C es de 4,8 puntos (p de Holm = 0,002) y la de B es
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{figuras/diferencias.pdf}
-\caption{Diferencias pareadas de pass@1 con IC95\%. La línea discontinua marca el umbral preregistrado de 10 puntos.}
+\caption{Diferencias pareadas de pass@1 con IC95\% en el reanálisis corregido. La línea discontinua marca el umbral de 10 puntos definido para H1.}
 \label{fig:dif}
 \end{figure}
 
 \subsection{Tasas de resolución}
-La Figura~\ref{fig:tasas} muestra la tasa de resolución por condición y modelo. Todas las condiciones resuelven al menos el 94\% de las tareas en la suite reservada, en cada modelo.
-La Tabla~\ref{tab:pass} reporta pass@2 y pass@4. Con cuatro repeticiones, pass@4 es cercano a 1 en todas las condiciones, así que no discrimina.
+La Figura~\ref{fig:tasas} muestra las tasas de resolución corregidas en la suite reservada por condición y modelo con el eje vertical desde cero. En el agregado, las tasas caen respecto de la evaluación histórica: A pasa de 94,25\% a 88,75\% (355/400), B pasa de 95,25\% a 89,25\% (357/400) y C pasa de 99,00\% a 93,00\% (372/400). Por modelo, \texttt{claude-haiku-5-5} obtiene 88,5\% en A, 89,0\% en B y 93,0\% en C, mientras que \texttt{gpt-6-luna} obtiene 89,0\%, 89,5\% y 93,0\%.
+
+La Tabla~\ref{tab:pass} reporta pass@1, pass@2 y pass@4 del reanálisis. Al desaparecer los falsos positivos en las tareas deterministas, pass@4 deja de saturarse en 1,000 y se sitúa entre 0,940 y 0,974 (agregado: 0,965 en A, 0,974 en B y 0,956 en C); la fila agregada reúne ambos modelos ($n = 8$ por tarea) como resumen descriptivo.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{figuras/tasas.pdf}
-\caption{Tasa de resolución en la suite reservada por condición y modelo, con IC95\% sobre tareas. El eje vertical empieza en 0,85.}
+\caption{Tasa de resolución en la suite reservada por condición y modelo tras la corrección retrospectiva del oráculo, con IC95\% por bootstrap sobre tareas y eje vertical desde 0.}
 \label{fig:tasas}
 \end{figure}
 
 \begin{table}[t]
 \centering
-\caption{pass@1, pass@2 y pass@4 por modelo y condición (n = 4 repeticiones por tarea; la fila agregada usa n = 8).}
+\caption{pass@1, pass@2 y pass@4 por modelo y condición en el reanálisis corregido ($n = 4$ repeticiones por tarea; la fila agregada usa $n = 8$).}
 \label{tab:pass}
 \input{tablas/pass}
 \end{table}
 
 \subsection{Iteraciones, coste y tokens (H2)}
-La razón de medianas de tokens C/B es 1,04 [0,91; 1,37], y cumple el criterio de 2. Las iteraciones confirman el punto anterior: A y B hicieron exactamente una llamada por episodio. C reintentó en 18 de 400 episodios, con 30 llamadas adicionales en total, y 4 episodios de C se truncaron por el tope de tokens.
-La Tabla~\ref{tab:costo} resume tokens, iteraciones y coste. El coste total del experimento fue de 1,18 USD a precio de lista; por solución correcta, C cuesta 0,00111 USD frente a 0,00095 de B.
+Como el reanálisis no generó nuevas llamadas a los modelos, el consumo de tokens y el número de iteraciones no cambian. La razón agregada de medianas de tokens totales por tarea C/B es 1,04 (IC95\% $[0{,}91;\; 1{,}37]$; medianas por tarea de 14\,231 frente a 13\,690 tokens), con valores por modelo de 1,02 en \texttt{claude-haiku-5-5} ($[0{,}89;\; 1{,}21]$) y 1,09 en \texttt{gpt-6-luna} ($[0{,}77;\; 1{,}37]$), cumpliendo H2 ($\le 2$). A y B ejecutaron exactamente una llamada en sus 400 episodios respectivos, mientras que C reintentó en 18 de 400 episodios (10 en \texttt{claude-haiku-5-5} y 8 en \texttt{gpt-6-luna}), generando 30 llamadas adicionales (1\,230 llamadas totales). Los cuatro episodios truncados de C (dos por modelo) se mantienen como no resueltos.
+
+La Tabla~\ref{tab:costo} resume las medianas de tokens por episodio (1\,622 en C frente a 1\,545 en B; razón descriptiva por episodio 1,05, distinta de la razón por tarea de H2), las iteraciones medias y el coste económico actualizado con las soluciones correctas del reanálisis. El coste total del experimento fue de 1,18~USD a precio de lista (1,1766~USD exactos); por solución correcta verificada, C cuesta 0,00118~USD (372 resueltas) frente a 0,00101~USD de B (357) y 0,00106~USD de A (355) (en la evaluación histórica: 0,00111, 0,00095 y 0,00100~USD, respectivamente).
 
 \begin{table}[t]
 \centering
-\caption{Tokens (medianas por episodio), iteraciones medias y coste por condición, sumando ambos modelos.}
+\caption{Tokens (medianas por episodio), iteraciones medias y coste por solución resuelta del reanálisis, sumando ambos modelos.}
 \label{tab:costo}
 \input{tablas/costo}
 \end{table}
 
 \subsection{Mutación (H3)}
-La suite del bucle de C detecta el 69,6\% de 666 mutantes no equivalentes con familias de eliminación, intercambio y adición de compuertas,
-frente al 0\% de la comprobación de solo ejecución (Tabla~\ref{tab:h3}). Esto mide la fuerza de la suite, no el efecto sobre los modelos.
+Sobre los mismos 730 mutantes generados en las tres familias evaluadas, se excluyeron 64 mutantes equivalentes y se evaluaron 666 en el denominador de H3 (648 no equivalentes confirmados y 18 indeterminados de la tarea F5 de 9 qubits, por encima del límite de 8 qubits de la equivalencia unitaria). Con el oráculo chi-cuadrado corregido, la suite del bucle de C alcanza una puntuación macro-promedio de 91,5\% ($0{,}9147$, IC95\% $[88{,}6;\; 94{,}2]$) en las tasas por tarea y una tasa agrupada de 609/666 (91,4\%), frente al 0\% de la comprobación de solo ejecución de B (Tabla~\ref{tab:h3}).
+
+Respecto de la medición histórica con el oráculo defectuoso (69,6\% macro y 458/666 = 68,8\% agrupado, IC95\% $[58{,}3;\; 80{,}2]$), las detecciones aumentan en 151 mutantes: las 12 tareas deterministas pasan de 0 detecciones a entre 10 y 18 cada una, y la tarea no determinista A2 pasa de 7 a 9 detecciones. Estas métricas describen la capacidad de detección de la suite corregida, no el efecto del bucle sobre los modelos.
 
 \begin{table}[t]
 \centering
-\caption{Puntuación de mutación de la suite del bucle de C frente a la línea base de B (solo ejecución).}
+\caption{Puntuación de mutación de la suite del bucle de C corregida frente a la línea base de B (solo ejecución).}
 \label{tab:h3}
 \input{tablas/h3}
 \end{table}
 
 \section{Discusión}
-El resultado principal es negativo. El efecto techo explica buena parte de la diferencia: B ya resuelve el 95\% de las tareas,
-así que la mejora máxima posible frente a B es de unos 5 puntos. El cálculo de potencia preregistrado ya advertía que el diseño,
-con 50 tareas y 4 repeticiones, tenía una potencia de 0,31 a 0,51 para detectar un efecto de 10 puntos.
+\label{sec:discusion}
+El resultado principal de H1 sigue siendo negativo respecto del umbral de 10 puntos porcentuales, pero la corrección del oráculo invalida la explicación basada en un efecto techo. En la evaluación histórica defectuosa, B figuraba con 95,25\% de resolución y dejaba un margen máximo de 4,75 puntos; tras corregir el oráculo, B desciende a 89,25\%, lo que abre un margen máximo de mejora de 10,75 puntos porcentuales, superior al umbral de 10 puntos de H1. Además, aunque la diferencia puntual pareada C~$-$~B permanece en $+3{,}75$ puntos, su límite inferior bootstrap cae de $+1{,}25$ a $+0{,}25$ puntos y el modelo de sensibilidad GEE frecuentista ($p = 0{,}104$) no confirma una diferencia positiva. Asimismo, el 89,25\% de B queda a solo 0,75 puntos del límite de 90\% previsto en el protocolo inicial para declarar no evaluable una comparación por saturación de la línea base.
 
-La comparación C frente a B no es un contraste entre dos bucles de reintento, porque B no reintentó nunca. Es, en la práctica,
-C frente a una pasada con comprobación de ejecución. La comparación C frente a A (+4,8 puntos) mide mejor el efecto de añadir
-reintentos guiados por verificación a una pasada.
+Dos factores experimentales explican mejor la magnitud reducida observada en el reanálisis. Primero, ningún episodio de B falló en ejecución ni activó una segunda iteración, por lo que C~$-$~B no contrasta dos bucles con reintento sino verificación iterativa frente a una sola pasada con comprobación de ejecución. Segundo, la búsqueda histórica de C estuvo guiada durante el experimento por el oráculo chi-cuadrado defectuoso: en las 12 tareas deterministas, C nunca recibió una señal de error dentro del bucle aunque el circuito final fuera incorrecto.
 
-Un análisis exploratorio, no confirmatorio, sugiere que la ganancia de C se concentra en Bernstein-Vazirani y en QFT (Figura~\ref{fig:cat}).
-Es una pista para un estudio de seguimiento con tareas más difíciles.
+El desglose exploratorio por categoría (Figura~\ref{fig:cat}), de carácter no confirmatorio, confirma este mecanismo: al corregir el oráculo reservado, \emph{superdense coding} pasa de un 100\% espurio a tasas de 45\%--50\% en todas las condiciones (en \texttt{claude-haiku-5-5}: A 9/20, B 7/20, C 8/20; en \texttt{gpt-6-luna}: A 10/20, B 13/20, C 10/20), precisamente porque el bucle de C no pudo detectar ni corregir esos fallos durante la generación. En cambio, en las categorías donde el oráculo sí discriminaba en tiempo de ejecución, las ganancias de C siguen concentrándose en Bernstein-Vazirani (\texttt{claude-haiku-5-5}: A 15/20, B 14/20, C 19/20) y QFT (\texttt{gpt-6-luna}: A 10/20, B 10/20, C 19/20). Desde la ingeniería de software, este hallazgo subraya que un oráculo estadístico defectuoso puede ocultar simultáneamente fallos del modelo y sesgar la evaluación del propio bucle de verificación; el alcance cuantitativo queda acotado a este conjunto de circuitos y modelos.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{figuras/categorias.pdf}
-\caption{Exploratorio: tasa de resolución por categoría y condición, con ambos modelos. No es confirmatorio.}
+\caption{Exploratorio (reanálisis corregido): tasa de resolución por categoría y condición, con ambos modelos. Escala de color completa de 0 a 1. No es confirmatorio.}
 \label{fig:cat}
 \end{figure}
 
-\section{Limitaciones}
+\section{Limitaciones y amenazas a la validez}
+\label{sec:limitaciones}
+\subsection{Amenazas a la validez interna y de constructo}
 \begin{itemize}
-\item \textbf{Efecto techo.} Las tareas son fáciles para los modelos. La potencia real para 10 puntos es baja.
-\item \textbf{B no reintentó.} Ningún episodio de B tuvo una segunda iteración. Por eso C$-$B no mide el efecto de los reintentos de B.
-\item \textbf{C incompleta frente al preregistro.} El bucle de C no incluye comprobaciones estáticas ni aserciones dinámicas, y la suite reservada no incluye propiedades metamórficas. No encontramos implementada la equivalencia parcial para circuitos con auxiliares. Por tanto, C es una versión reducida de su diseño.
-\item \textbf{H3 por construcción.} La línea base de solo ejecución no detecta mutantes de circuito, así que la comparación es esperable. Mide la suite, no a los modelos.
-\item \textbf{Ruido no evaluado.} Los resultados son sin ruido. El régimen con ruido despolarizante previsto en el preregistro no se ejecutó, y no existe la calibración de su umbral.
-\item \textbf{Tiempos no registrados.} El registro guarda la hora de inicio de cada llamada, pero no la latencia.
-\item \textbf{Modelos mixtos aproximados.} El GLMM es variacional y puede subestimar la incertidumbre.
-\item \textbf{Cuatro truncados} en C, que cuentan como no resueltos.
-\item \textbf{Retención de datos.} Los proveedores retienen las peticiones 30 días para monitoreo de abuso.
+\item \textbf{Reanálisis post hoc y trayectoria de C contaminada.} Reevaluar el código final corrige el veredicto de la suite reservada, pero no los reintentos históricos de C, que se ejecutaron con el oráculo defectuoso. Las tasas corregidas de C (93,00\%) son condicionales a una búsqueda ciega en las 12 tareas deterministas; medir el efecto real del oráculo sano dentro del bucle requiere nuevas ejecuciones de los modelos.
+\item \textbf{Ruido por tiempo límite en la reevaluación.} Tres de los 70 rechazos nuevos (en I1 y I2 de B) se debieron al tiempo límite de 60~s dependiente de la carga local ($\pm 0{,}25$ puntos porcentuales), frente a 67 fallos completos en estados prohibidos.
+\item \textbf{B no reintentó.} Ningún episodio de B superó la primera iteración, por lo que C~$-$~B no contrasta dos bucles con reintento.
+\item \textbf{Implementación parcial de C y de la suite reservada.} El bucle de C omite las comprobaciones estáticas y las aserciones dinámicas previstas en el protocolo inicial y no invoca corrección de Bonferroni porque cada tarea de distribución ejecuta una única prueba. Una inspección retrospectiva confirmó que las 400 respuestas finales de C analizan sintácticamente sin error, pero eso no sustituye comprobaciones estáticas de API ni aserciones semánticas dentro del bucle. La suite reservada no incluye propiedades metamórficas, el arnés no implementa equivalencia parcial para circuitos con auxiliares y la referencia matemática independiente se limita a las cinco tareas de QFT.
+\item \textbf{H3 secundaria y por construcción.} La definición operativa de H3 se fijó tras conocer H1 y H2, y su línea base de solo ejecución (0,000) no detecta mutantes que preservan el número de qubits; H3 evalúa la suite (91,5\% macro, 91,4\% agrupado) y no a los modelos.
+\item \textbf{Presupuesto no igualado y truncamiento.} No se incluyó una condición de presupuesto igualado de tokens (\texttt{B-tok}), y los cuatro episodios truncados de C se mantuvieron como no resueltos conforme al protocolo.
+\end{itemize}
+
+\subsection{Amenazas a la validez de conclusión y externa}
+\begin{itemize}
+\item \textbf{Potencia limitada e incertidumbre en sensibilidad.} El cálculo inicial de potencia para 50 tareas y 4 repeticiones arrojaba una potencia de 0,31 a 0,51 para detectar 10 puntos con líneas base de 40\%--70\%. Además, el GLMM es bayesiano variacional y puede subestimar la incertidumbre, mientras que el modelo GEE frecuentista ($p = 0{,}104$) no confirma una diferencia positiva entre C y B.
+\item \textbf{Alcance interno y documental del catálogo.} De las 50 tareas, solo las cinco de QFT cuentan con referencia matemática independiente en la suite reservada (la DFT calculada desde su definición); las 45 restantes se comparan contra circuitos de referencia propios. En los bloques parametrizados, I1--I5 verifican la transcripción exacta de la secuencia fija de compuertas y ángulos del enunciado (contexto general en~\cite{peruzzo_vqe}), mientras que J1--J5 satisfacen la especificación literal $\mathrm{RZZ}(+2\gamma)/\mathrm{RX}(+2\beta)$ pero fallan la convención de signo del unitario de costo de MaxCut de Farhi et~al.~\cite{farhi_qaoa} ($C = \sum (I - ZZ)/2$, $\mathrm{RZZ}(-\gamma)$), por lo que no constituyen implementaciones canónicas de QAOA-MaxCut ni evalúan optimización híbrida. Las etiquetas S/M/L agrupan por ancho de circuito y no constituyen una escala de dificultad calibrada; además, las cinco tareas de Deutsch-Jozsa incluyen la ancilla en la distribución medida, reduciendo el poder discriminante de la prueba, y el límite de 8 qubits de la equivalencia unitaria afecta únicamente al análisis de mutantes de F5 (9 qubits), no a su oráculo de distribución. La correspondencia documental por categoría frente a~\cite{qiskit_humaneval, qhackbench} no establece representatividad estadística ni generalización directa a otros benchmarks.
+\item \textbf{Simulación sin ruido y métricas ausentes.} El experimento principal se ejecutó sin ruido; el régimen con ruido despolarizante previsto en el plan inicial y la calibración de su umbral quedan como trabajo futuro. Una prueba exploratoria local post hoc sobre una muestra intencional de 14 circuitos finales (7 de B y 7 de C en un solo modelo y repetición, sin llamadas a LLM; 6/7 aprobados en B y 5/7 en C bajo un umbral empírico de fidelidad) ilustra la sensibilidad del umbral pero carece de valor confirmatorio sobre robustez al ruido. El registro por llamada guarda la hora de inicio, no la latencia ni la duración por episodio.
+\item \textbf{Entorno de proveedores.} No se registró número de versión de la pasarela OpenCode Go, y los proveedores retienen las peticiones 30 días para monitoreo de abuso.
 \end{itemize}
 
 \section{Conclusiones}
-Con 1\,200 episodios, la verificación en el bucle mejora la corrección de C frente a B en 3,7 puntos y frente a una pasada en 4,8 puntos,
-por debajo del umbral preregistrado de 10 puntos frente a B. El coste en tokens no aumenta de forma apreciable. Como la condición B no reintentó
-y C implementa solo parte de su diseño, el resultado debe leerse como una estimación del efecto de una versión reducida de la verificación.
+\label{sec:conclusiones}
+Tras corregir retrospectivamente un defecto del oráculo chi-cuadrado y respetar la regla de truncamiento sobre los 1\,200 episodios evaluados (50 tareas propias y dos modelos), las tasas pass@1 se sitúan en 88,75\% (A), 89,25\% (B) y 93,00\% (C). La diferencia C~$-$~B es de $+3{,}75$ puntos porcentuales (IC95\% $[+0{,}25;\; +7{,}25]$, GEE $p = 0{,}104$) y C~$-$~A es de $+4{,}25$ puntos ($p$ de Holm $= 0{,}014$), por debajo del umbral de 10 puntos de H1, con consumo de tokens comparable (razón de medianas por tarea de 1,04) y una detección de mutantes de la suite corregida de 91,5\% macro (91,4\% agrupado) frente a 0\% en B. Debido a que el margen sobre B (10,75 puntos) supera el umbral de 10 puntos, el resultado negativo no se explica por un efecto techo, sino por la combinación de una condición B sin reintentos, una implementación parcial de C y una trayectoria histórica de C cegada por el oráculo defectuoso en tareas deterministas. Evaluar el efecto real de la verificación en bucle exigirá nuevas ejecuciones con el oráculo corregido integrado desde el inicio, tareas de mayor dificultad, comprobaciones completas y simulación con ruido.
 
 \bibliographystyle{IEEEtran}
 \bibliography{referencias}
