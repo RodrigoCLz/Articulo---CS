@@ -35,6 +35,11 @@ FIG = RAIZ / "paper" / "figuras"
 TAB = RAIZ / "paper" / "tablas"
 SEED_FIG = 20261123
 UMBRAL = 0.10
+# Escala de color de la figura por categorías. Se ancla en 0 para no exagerar
+# diferencias visuales: con vmin=0.5 el contraste entre 0,70 y 0,97 se veía como
+# una brecha enorme. Los valores exactos van anotados en cada celda.
+CAT_VMIN = 0.0
+CAT_VMAX = 1.0
 
 plt.rcParams.update({"font.size": 8, "axes.spines.top": False, "axes.spines.right": False,
                      "pdf.fonttype": 42, "figure.dpi": 150})
@@ -45,6 +50,39 @@ def tex(x: float, dec: int = 3, signo: bool = False) -> str:
     s = f"{x:+.{dec}f}" if signo else f"{x:.{dec}f}"
     s = s.replace(".", "{,}").replace("-", "$-$").replace("+", "+")
     return s
+
+
+def h3_agregaciones(h3: dict) -> dict:
+    """Separa las dos agregaciones posibles de la puntuación de mutación de H3.
+
+    macro  = media no ponderada de las tasas por tarea (lo que reporta
+             resultados_h3.json en "puntuacion_C").
+    pooled = mutantes detectados / mutantes evaluados sobre el total.
+
+    Los dos valores NO coinciden y el artículo cita solo el macro. Esta función
+    existe para que la diferencia quede explícita y verificable.
+    """
+    filas = [f for f in h3.get("por_tarea", []) if f.get("no_equivalentes", 0) > 0]
+    detectados = sum(f["detectados_C"] for f in h3.get("por_tarea", []))
+    evaluados = sum(f["no_equivalentes"] for f in h3.get("por_tarea", []))
+    macro = (
+        sum(f["detectados_C"] / f["no_equivalentes"] for f in filas) / len(filas)
+        if filas
+        else float("nan")
+    )
+    pooled = detectados / evaluados if evaluados else float("nan")
+    totales = h3.get("totales", {})
+    return {
+        "macro": macro,
+        "pooled": pooled,
+        "detectados": detectados,
+        "no_equivalentes": evaluados,
+        "n_tareas": len(filas),
+        "reportado": h3.get("puntuacion_C"),
+        "mutantes": totales.get("mutantes"),
+        "equivalentes": totales.get("equivalentes"),
+        "indeterminados": totales.get("indeterminados"),
+    }
 
 
 def tasas_por_tarea(filas: list[dict], modelo: str | None, condicion: str) -> np.ndarray:
@@ -63,7 +101,7 @@ def ic_media(x: np.ndarray, rng: np.random.Generator) -> tuple[float, float, flo
     return float(x.mean()), float(np.quantile(boot, 0.025)), float(np.quantile(boot, 0.975))
 
 
-def figura_tasas(filas: list[dict], rng: np.random.Generator) -> None:
+def figura_tasas(filas: list[dict], rng: np.random.Generator) -> tuple[float, float]:
     modelos = sorted({r["modelo"] for r in filas})
     etiquetas = {m: m.replace("opencode-go/", "") for m in modelos}
     fig, ax = plt.subplots(figsize=(3.5, 2.4))
@@ -80,13 +118,15 @@ def figura_tasas(filas: list[dict], rng: np.random.Generator) -> None:
                label=etiquetas[m], color=["#4C72B0", "#DD8452"][i], alpha=0.9)
     ax.set_xticks(x, [f"{c}\n" + {"A": "una pasada", "B": "comprobación de ejecución", "C": "verificación"}[c]
                       for c in CONDICIONES], fontsize=7)
-    ax.set_ylim(0.85, 1.03)
+    ax.set_ylim(0.0, 1.03)
     ax.set_ylabel("pass@1 (held-out)")
     ax.legend(frameon=False, fontsize=7, loc="upper left", ncol=2)
     ax.set_title("Resolución por condición y modelo (IC95%)", fontsize=8)
     fig.tight_layout()
     fig.savefig(FIG / "tasas.pdf")
+    limites = ax.get_ylim()
     plt.close(fig)
+    return limites
 
 
 def figura_diferencias(res: dict) -> None:
@@ -114,26 +154,43 @@ def figura_diferencias(res: dict) -> None:
     plt.close(fig)
 
 
-def figura_categorias(filas: list[dict]) -> None:
+def figura_categorias(filas: list[dict], salida: Path | None = None) -> dict:
+    """Figura exploratoria por categoría con escala de color anclada en 0.
+
+    Devuelve la matriz usada y los límites de la escala para que las pruebas
+    puedan comprobar que no se trunca el eje ni se tocan los datos.
+    """
     categorias = sorted({r["categoria"] for r in filas})
     M = np.zeros((len(categorias), len(CONDICIONES)))
     for i, cat in enumerate(categorias):
         for j, c in enumerate(CONDICIONES):
             s = [r for r in filas if r["categoria"] == cat and r["condicion"] == c]
             M[i, j] = np.mean([int(r["resuelta_heldout"]) for r in s])
-    fig, ax = plt.subplots(figsize=(3.5, 3.0))
-    im = ax.imshow(M, cmap="Blues", vmin=0.5, vmax=1.0, aspect="auto")
+    fig, ax = plt.subplots(figsize=(3.5, 3.3))
+    im = ax.imshow(M, cmap="Blues", vmin=CAT_VMIN, vmax=CAT_VMAX, aspect="auto")
     for i in range(len(categorias)):
         for j in range(len(CONDICIONES)):
             ax.text(j, i, f"{M[i, j]:.2f}".replace(".", ","), ha="center", va="center", fontsize=6,
-                    color="white" if M[i, j] > 0.8 else "black")
+                    color="white" if M[i, j] > 0.6 else "black")
     ax.set_xticks(range(len(CONDICIONES)), CONDICIONES)
     ax.set_yticks(range(len(categorias)), [c.replace("_", "-") for c in categorias], fontsize=6)
     ax.set_title("Exploratorio: tasa por categoría (ambos modelos)", fontsize=8)
-    fig.colorbar(im, ax=ax, fraction=0.04)
+    cbar = fig.colorbar(im, ax=ax, fraction=0.04, ticks=[0.0, 0.25, 0.5, 0.75, 1.0])
+    cbar.ax.set_yticklabels(["0,00", "0,25", "0,50", "0,75", "1,00"], fontsize=6)
+    fig.text(0.02, 0.01, "Escala de color 0–1 (sin truncar); valor exacto anotado en cada celda.",
+             fontsize=5, ha="left", va="bottom")
     fig.tight_layout()
-    fig.savefig(FIG / "categorias.pdf")
+    destino = salida if salida is not None else FIG / "categorias.pdf"
+    fig.savefig(destino)
     plt.close(fig)
+    return {
+        "categorias": categorias,
+        "condiciones": list(CONDICIONES),
+        "matriz": M,
+        "vmin": CAT_VMIN,
+        "vmax": CAT_VMAX,
+        "salida": str(destino),
+    }
 
 
 def figura_tokens(llamadas: dict[tuple, dict]) -> None:
@@ -154,11 +211,11 @@ def tabla_h1(res: dict) -> None:
     p = res["pooled"]
     L = ["\\begin{tabular}{lccc}", "\\toprule",
          "Comparación & Diferencia & IC95\\% & p (Holm) \\\\", "\\midrule"]
-    L.append(f"C $-$ B (primaria) & {tex(p['C-B']['media'], signo=True)} & "
-             f"[{tex(p['C-B']['ic_lo'], signo=True)}; {tex(p['C-B']['ic_hi'], signo=True)}] & --- \\\\")
+    L.append(f"C $-$ B (primaria) & {tex(p['C-B']['media'], 4, signo=True)} & "
+             f"[{tex(p['C-B']['ic_lo'], 4, signo=True)}; {tex(p['C-B']['ic_hi'], 4, signo=True)}] & --- \\\\")
     for k, nombre in (("C-A", "C $-$ A"), ("B-A", "B $-$ A")):
-        L.append(f"{nombre} & {tex(p[k]['media'], signo=True)} & "
-                 f"[{tex(p[k]['ic_lo'], signo=True)}; {tex(p[k]['ic_hi'], signo=True)}] & "
+        L.append(f"{nombre} & {tex(p[k]['media'], 4, signo=True)} & "
+                 f"[{tex(p[k]['ic_lo'], 4, signo=True)}; {tex(p[k]['ic_hi'], 4, signo=True)}] & "
                  f"{tex(p[k]['p_holm'], 3)} \\\\")
     L += ["\\bottomrule", "\\end{tabular}"]
     (TAB / "h1.tex").write_text("\n".join(L) + "\n", encoding="utf-8")
@@ -194,18 +251,27 @@ def tabla_costo(comp: dict) -> None:
     (TAB / "costo.tex").write_text("\n".join(L) + "\n", encoding="utf-8")
 
 
-def tabla_h3(h3: dict) -> None:
+def tabla_h3(h3: dict, salida: Path | None = None) -> dict:
+    """Tabla de H3. Etiqueta explícitamente la agregación reportada (macro).
+
+    Devuelve las dos agregaciones para que las pruebas puedan comprobar que el
+    valor impreso es el macro y que el pooled se conoce y difiere.
+    """
     t = h3["totales"]
+    ag = h3_agregaciones(h3)
     L = ["\\begin{tabular}{lc}", "\\toprule", "Medida & Valor \\\\", "\\midrule",
          f"Mutantes generados & {t['mutantes']} \\\\",
          f"Equivalentes excluidos & {t['equivalentes']} \\\\",
-         f"No equivalentes evaluados & {t['no_equivalentes']} \\\\",
-         f"Puntuación de la suite de C & {tex(h3['puntuacion_C'])} \\\\",
+         f"Evaluados (incluye {t['indeterminados']} indeterminados) & {t['no_equivalentes']} \\\\",
+         f"C (media macro por tarea) & {tex(h3['puntuacion_C'])} \\\\",
+         f"C (agregado por mutantes) & {tex(ag['pooled'])} \\\\",
          f"Línea base de B (solo ejecución) & {tex(h3['puntuacion_B'])} \\\\",
          f"Diferencia C $-$ B [IC95\\%] & {tex(h3['diferencia'], signo=True)} "
          f"[{tex(h3['ic_lo'], signo=True)}; {tex(h3['ic_hi'], signo=True)}] \\\\",
          "\\bottomrule", "\\end{tabular}"]
-    (TAB / "h3.tex").write_text("\n".join(L) + "\n", encoding="utf-8")
+    destino = salida if salida is not None else TAB / "h3.tex"
+    destino.write_text("\n".join(L) + "\n", encoding="utf-8")
+    return ag
 
 
 def main() -> int:

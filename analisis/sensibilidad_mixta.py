@@ -84,6 +84,18 @@ def diferencia_prob(coef: float, tasa_b: float) -> float:
     return float(p_c - tasa_b)
 
 
+def lectura_sensibilidad(m: dict, g: dict, dp_m: float, dp_g: float) -> str:
+    """Describe por separado el tamaño puntual y la incertidumbre de ambos modelos."""
+    if m["ic_lo"] > 0 and g["ic_lo"] > 0:
+        evidencia = "Ambos IC95% del coeficiente C frente a B excluyen cero."
+    elif g["ic_lo"] <= 0:
+        evidencia = "El IC95% de GEE incluye cero; GEE no confirma una diferencia positiva."
+    else:
+        evidencia = "El IC95% del modelo mixto incluye cero; este no confirma una diferencia positiva."
+    return (f"- Las diferencias puntuales aproximadas son {dp_m:+.3f} (mixto) y {dp_g:+.3f} "
+            f"(GEE); ninguna alcanza 0,10. {evidencia}")
+
+
 def main() -> int:
     df = datos()
     tasa_b = float(df.loc[df["condicion"] == "B", "y"].mean())
@@ -100,7 +112,7 @@ def main() -> int:
          f"| Mixto bayesiano (efecto aleatorio por tarea, VB) | {m['coef_C_vs_B']:+.3f} | [{m['ic_lo']:+.3f}, {m['ic_hi']:+.3f}] | {dp_m:+.3f} | {'sí' if dp_m >= 0.10 and m['ic_lo'] > 0 else 'no'} |",
          f"| GEE logístico, intercambiable por tarea | {g['coef_C_vs_B']:+.3f} | [{g['ic_lo']:+.3f}, {g['ic_hi']:+.3f}] | {dp_g:+.3f} | {'sí' if dp_g >= 0.10 and g['ic_lo'] > 0 else 'no'} |",
          "", "## Lectura", "",
-         "- Ambos modelos confirman la conclusión de H1: C supera a B de forma pequeña, y no alcanza 10 puntos.",
+         lectura_sensibilidad(m, g, dp_m, dp_g),
          "- El modelo mixto es bayesiano aproximado (desviación D-41). El GEE es la comprobación frecuentista.",
          f"- GEE: p = {g['p']:.3g} para C frente a B.",
          ""]

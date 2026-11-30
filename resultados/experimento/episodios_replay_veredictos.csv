@@ -1,0 +1,1201 @@
+tarea,condicion,modelo,repeticion,viejo,nuevo,truncado,detalle_guardado,detalle_nuevo
+A1,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A1,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A2,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.016, p = 0.901, alpha = 0.01","chi2 = 0.016, p = 0.901, alpha = 0.01"
+A3,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A3,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.129, p = 0.719, alpha = 0.01","chi2 = 0.129, p = 0.719, alpha = 0.01"
+A4,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A4,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.969, p = 0.325, alpha = 0.01","chi2 = 0.969, p = 0.325, alpha = 0.01"
+A5,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+A5,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.035, p = 0.851, alpha = 0.01","chi2 = 0.035, p = 0.851, alpha = 0.01"
+B1,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B1,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,A,opencode-go/claude-haiku-5-5,1,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+B2,A,opencode-go/claude-haiku-5-5,2,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+B2,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B2,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B3,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,A,opencode-go/claude-haiku-5-5,1,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+B4,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,A,opencode-go/claude-haiku-5-5,3,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+B4,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B4,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,B,opencode-go/gpt-6-luna,3,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+B5,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+B5,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,A,opencode-go/gpt-6-luna,0,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+C1,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,A,opencode-go/claude-haiku-5-5,3,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01",estado con probabilidad esperada nula observado: 16384 conteos (101=16384)
+C1,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,B,opencode-go/claude-haiku-5-5,2,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01",estado con probabilidad esperada nula observado: 16384 conteos (101=16384)
+C1,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C1,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,A,opencode-go/gpt-6-luna,1,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+C2,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,A,opencode-go/claude-haiku-5-5,1,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+C2,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,B,opencode-go/claude-haiku-5-5,3,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+C2,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C2,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,A,opencode-go/claude-haiku-5-5,0,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+C3,A,opencode-go/claude-haiku-5-5,1,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+C3,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,B,opencode-go/claude-haiku-5-5,1,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+C3,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C3,C,opencode-go/claude-haiku-5-5,2,0,0,1,episodio truncado; no resuelto,estado con probabilidad esperada nula observado: 16384 conteos (01011=16384)
+C3,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,A,opencode-go/claude-haiku-5-5,3,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+C4,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,B,opencode-go/claude-haiku-5-5,2,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+C4,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C4,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,B,opencode-go/claude-haiku-5-5,0,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+C5,B,opencode-go/claude-haiku-5-5,1,0,0,0,"chi2 = 16384.000, p = 0, alpha = 0.01","chi2 = 16384.000, p = 0, alpha = 0.01"
+C5,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+C5,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 0.353, p = 0.553, alpha = 0.01","chi2 = 0.353, p = 0.553, alpha = 0.01"
+D1,A,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,A,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,A,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,A,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,B,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,B,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,B,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,B,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,C,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,C,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,C,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,C,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,A,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,A,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,A,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,A,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,B,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,B,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,B,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,B,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,C,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,C,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,C,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D1,C,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,A,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,A,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,A,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,A,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,B,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,B,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,B,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,B,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,C,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,C,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,C,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,C,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,A,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,A,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,A,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,A,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,B,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,B,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,B,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,B,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,C,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,C,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,C,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D2,C,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+D3,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D3,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 5.753, p = 0.569, alpha = 0.01","chi2 = 5.753, p = 0.569, alpha = 0.01"
+D4,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D4,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 9.290, p = 0.862, alpha = 0.01","chi2 = 9.290, p = 0.862, alpha = 0.01"
+D5,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+D5,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 3.257, p = 0.0711, alpha = 0.01","chi2 = 3.257, p = 0.0711, alpha = 0.01"
+E1,A,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,A,opencode-go/gpt-6-luna,1,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,A,opencode-go/gpt-6-luna,2,0,0,0,referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08)
+E1,A,opencode-go/gpt-6-luna,3,0,0,0,referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08)
+E1,B,opencode-go/gpt-6-luna,0,0,0,0,referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08)
+E1,B,opencode-go/gpt-6-luna,1,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,B,opencode-go/gpt-6-luna,2,0,0,0,referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08)
+E1,B,opencode-go/gpt-6-luna,3,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,C,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,C,opencode-go/gpt-6-luna,1,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,C,opencode-go/gpt-6-luna,2,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,C,opencode-go/gpt-6-luna,3,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,A,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,A,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,A,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,A,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,B,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,B,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,B,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,B,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,C,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,C,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,C,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E1,C,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,A,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,A,opencode-go/gpt-6-luna,1,0,0,0,referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08)
+E2,A,opencode-go/gpt-6-luna,2,0,0,0,referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08)
+E2,A,opencode-go/gpt-6-luna,3,0,0,0,referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08)
+E2,B,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,B,opencode-go/gpt-6-luna,1,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,B,opencode-go/gpt-6-luna,2,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,B,opencode-go/gpt-6-luna,3,0,0,0,referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 1.732e+00 (tolerancia 1e-08)
+E2,C,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,C,opencode-go/gpt-6-luna,1,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,C,opencode-go/gpt-6-luna,2,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,C,opencode-go/gpt-6-luna,3,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,A,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,A,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,A,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,A,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,B,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,B,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,B,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,B,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,C,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,C,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,C,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E2,C,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.429e-16 (tolerancia 1e-08)
+E3,A,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,A,opencode-go/gpt-6-luna,1,0,0,0,referencia independiente: distancia módulo fase global = 3.116e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 3.116e+00 (tolerancia 1e-08)
+E3,A,opencode-go/gpt-6-luna,2,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,A,opencode-go/gpt-6-luna,3,0,0,0,referencia independiente: distancia módulo fase global = 3.116e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 3.116e+00 (tolerancia 1e-08)
+E3,B,opencode-go/gpt-6-luna,0,0,0,0,referencia independiente: distancia módulo fase global = 3.116e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 3.116e+00 (tolerancia 1e-08)
+E3,B,opencode-go/gpt-6-luna,1,0,0,0,referencia independiente: distancia módulo fase global = 3.116e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 3.116e+00 (tolerancia 1e-08)
+E3,B,opencode-go/gpt-6-luna,2,0,0,0,referencia independiente: distancia módulo fase global = 3.116e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 3.116e+00 (tolerancia 1e-08)
+E3,B,opencode-go/gpt-6-luna,3,0,0,0,referencia independiente: distancia módulo fase global = 3.116e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 3.116e+00 (tolerancia 1e-08)
+E3,C,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,C,opencode-go/gpt-6-luna,1,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,C,opencode-go/gpt-6-luna,2,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,C,opencode-go/gpt-6-luna,3,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,A,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,A,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,A,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,A,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,B,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,B,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,B,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,B,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,C,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,C,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,C,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E3,C,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 2.212e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.213e-15 (tolerancia 1e-08)
+E4,A,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E4,A,opencode-go/gpt-6-luna,1,1,1,0,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E4,A,opencode-go/gpt-6-luna,2,0,0,0,referencia independiente: distancia módulo fase global = 4.851e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 4.851e+00 (tolerancia 1e-08)
+E4,A,opencode-go/gpt-6-luna,3,0,0,0,referencia independiente: distancia módulo fase global = 4.851e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 4.851e+00 (tolerancia 1e-08)
+E4,B,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E4,B,opencode-go/gpt-6-luna,1,1,1,0,referencia independiente: distancia módulo fase global = 7.002e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.002e-15 (tolerancia 1e-08)
+E4,B,opencode-go/gpt-6-luna,2,1,1,0,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E4,B,opencode-go/gpt-6-luna,3,0,0,0,referencia independiente: distancia módulo fase global = 4.851e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 4.851e+00 (tolerancia 1e-08)
+E4,C,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E4,C,opencode-go/gpt-6-luna,1,0,1,1,episodio truncado; no resuelto,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E4,C,opencode-go/gpt-6-luna,2,1,1,0,referencia independiente: distancia módulo fase global = 7.002e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.002e-15 (tolerancia 1e-08)
+E4,C,opencode-go/gpt-6-luna,3,1,1,0,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E4,A,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E4,A,opencode-go/claude-haiku-5-5,1,0,0,0,referencia independiente: distancia módulo fase global = 4.851e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 4.851e+00 (tolerancia 1e-08)
+E4,A,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E4,A,opencode-go/claude-haiku-5-5,3,0,0,0,referencia independiente: distancia módulo fase global = 4.851e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 4.851e+00 (tolerancia 1e-08)
+E4,B,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E4,B,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E4,B,opencode-go/claude-haiku-5-5,2,0,0,0,referencia independiente: distancia módulo fase global = 4.851e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 4.851e+00 (tolerancia 1e-08)
+E4,B,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 7.002e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.002e-15 (tolerancia 1e-08)
+E4,C,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 7.002e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.002e-15 (tolerancia 1e-08)
+E4,C,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E4,C,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 7.002e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.002e-15 (tolerancia 1e-08)
+E4,C,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 7.016e-15 (tolerancia 1e-08)
+E5,A,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 2.074e-19 (tolerancia 1e-08)
+E5,A,opencode-go/gpt-6-luna,1,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,A,opencode-go/gpt-6-luna,2,1,1,0,referencia independiente: distancia módulo fase global = 5.837e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.837e-14 (tolerancia 1e-08)
+E5,A,opencode-go/gpt-6-luna,3,0,0,0,referencia independiente: distancia módulo fase global = 1.054e+01 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 1.054e+01 (tolerancia 1e-08)
+E5,B,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,B,opencode-go/gpt-6-luna,1,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,B,opencode-go/gpt-6-luna,2,0,0,0,referencia independiente: distancia módulo fase global = 1.054e+01 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 1.054e+01 (tolerancia 1e-08)
+E5,B,opencode-go/gpt-6-luna,3,0,0,0,referencia independiente: distancia módulo fase global = 1.054e+01 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 1.054e+01 (tolerancia 1e-08)
+E5,C,opencode-go/gpt-6-luna,0,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,C,opencode-go/gpt-6-luna,1,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,C,opencode-go/gpt-6-luna,2,1,1,0,referencia independiente: distancia módulo fase global = 5.837e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.837e-14 (tolerancia 1e-08)
+E5,C,opencode-go/gpt-6-luna,3,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,A,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,A,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,A,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,A,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,B,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 5.837e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.837e-14 (tolerancia 1e-08)
+E5,B,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,B,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,B,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,C,opencode-go/claude-haiku-5-5,0,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,C,opencode-go/claude-haiku-5-5,1,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,C,opencode-go/claude-haiku-5-5,2,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+E5,C,opencode-go/claude-haiku-5-5,3,1,1,0,referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08),referencia independiente: distancia módulo fase global = 5.839e-14 (tolerancia 1e-08)
+F1,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,B,opencode-go/gpt-6-luna,1,0,0,0,"chi2 = 10964.031, p = 0, alpha = 0.01","chi2 = 10964.031, p = 0, alpha = 0.01"
+F1,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F1,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 2.699, p = 0.911, alpha = 0.01","chi2 = 2.699, p = 0.911, alpha = 0.01"
+F2,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F2,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 4.170, p = 0.76, alpha = 0.01","chi2 = 4.170, p = 0.76, alpha = 0.01"
+F3,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F3,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 2.184, p = 0.949, alpha = 0.01","chi2 = 2.184, p = 0.949, alpha = 0.01"
+F4,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,C,opencode-go/gpt-6-luna,0,0,1,1,episodio truncado; no resuelto,"chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,C,opencode-go/claude-haiku-5-5,0,0,1,1,episodio truncado; no resuelto,"chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F4,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 4.479, p = 0.723, alpha = 0.01","chi2 = 4.479, p = 0.723, alpha = 0.01"
+F5,A,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,A,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,A,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,A,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,B,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,B,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,B,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,B,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,C,opencode-go/gpt-6-luna,0,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,C,opencode-go/gpt-6-luna,1,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,C,opencode-go/gpt-6-luna,2,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,C,opencode-go/gpt-6-luna,3,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,A,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,A,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,A,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,A,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,B,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,B,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,B,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,B,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,C,opencode-go/claude-haiku-5-5,0,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,C,opencode-go/claude-haiku-5-5,1,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,C,opencode-go/claude-haiku-5-5,2,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+F5,C,opencode-go/claude-haiku-5-5,3,1,1,0,"chi2 = 228.123, p = 0.894, alpha = 0.01","chi2 = 228.123, p = 0.894, alpha = 0.01"
+G1,A,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,A,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,A,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,A,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,B,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,B,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,B,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,B,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,C,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,C,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,C,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,C,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,A,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,A,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,A,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,A,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,B,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,B,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,B,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,B,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,C,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,C,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,C,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G1,C,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,A,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,A,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,A,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,A,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,B,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,B,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,B,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,B,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,C,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,C,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,C,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,C,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,A,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,A,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,A,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,A,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,B,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,B,opencode-go/claude-haiku-5-5,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (01=16384)
+G2,B,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,B,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,C,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,C,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,C,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G2,C,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G3,A,opencode-go/gpt-6-luna,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,A,opencode-go/gpt-6-luna,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1101=16384)
+G3,A,opencode-go/gpt-6-luna,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,A,opencode-go/gpt-6-luna,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,B,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G3,B,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G3,B,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G3,B,opencode-go/gpt-6-luna,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,C,opencode-go/gpt-6-luna,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,C,opencode-go/gpt-6-luna,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,C,opencode-go/gpt-6-luna,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,C,opencode-go/gpt-6-luna,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,A,opencode-go/claude-haiku-5-5,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,A,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G3,A,opencode-go/claude-haiku-5-5,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,A,opencode-go/claude-haiku-5-5,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,B,opencode-go/claude-haiku-5-5,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,B,opencode-go/claude-haiku-5-5,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,B,opencode-go/claude-haiku-5-5,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,B,opencode-go/claude-haiku-5-5,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,C,opencode-go/claude-haiku-5-5,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,C,opencode-go/claude-haiku-5-5,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,C,opencode-go/claude-haiku-5-5,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G3,C,opencode-go/claude-haiku-5-5,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (1011=16384)
+G4,A,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G4,A,opencode-go/gpt-6-luna,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,A,opencode-go/gpt-6-luna,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,A,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G4,B,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G4,B,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G4,B,opencode-go/gpt-6-luna,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,B,opencode-go/gpt-6-luna,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,C,opencode-go/gpt-6-luna,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,C,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G4,C,opencode-go/gpt-6-luna,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,C,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+G4,A,opencode-go/claude-haiku-5-5,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,A,opencode-go/claude-haiku-5-5,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,A,opencode-go/claude-haiku-5-5,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,A,opencode-go/claude-haiku-5-5,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,B,opencode-go/claude-haiku-5-5,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,B,opencode-go/claude-haiku-5-5,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,B,opencode-go/claude-haiku-5-5,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,B,opencode-go/claude-haiku-5-5,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,C,opencode-go/claude-haiku-5-5,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,C,opencode-go/claude-haiku-5-5,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,C,opencode-go/claude-haiku-5-5,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G4,C,opencode-go/claude-haiku-5-5,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (110110=16384)
+G5,A,opencode-go/gpt-6-luna,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,A,opencode-go/gpt-6-luna,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,A,opencode-go/gpt-6-luna,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,A,opencode-go/gpt-6-luna,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,B,opencode-go/gpt-6-luna,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,B,opencode-go/gpt-6-luna,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,B,opencode-go/gpt-6-luna,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,B,opencode-go/gpt-6-luna,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,C,opencode-go/gpt-6-luna,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,C,opencode-go/gpt-6-luna,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,C,opencode-go/gpt-6-luna,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,C,opencode-go/gpt-6-luna,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,A,opencode-go/claude-haiku-5-5,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,A,opencode-go/claude-haiku-5-5,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,A,opencode-go/claude-haiku-5-5,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,A,opencode-go/claude-haiku-5-5,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,B,opencode-go/claude-haiku-5-5,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,B,opencode-go/claude-haiku-5-5,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,B,opencode-go/claude-haiku-5-5,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,B,opencode-go/claude-haiku-5-5,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,C,opencode-go/claude-haiku-5-5,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,C,opencode-go/claude-haiku-5-5,1,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,C,opencode-go/claude-haiku-5-5,2,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+G5,C,opencode-go/claude-haiku-5-5,3,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (00101101=16384)
+H1,A,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,A,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,A,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,A,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,B,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,B,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,B,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,B,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,C,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,C,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,C,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,C,opencode-go/gpt-6-luna,3,1,0,0,una sola casilla con masa esperada,"estado con probabilidad esperada nula observado: 8217 conteos (110=4085, 111=4132)"
+H1,A,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,A,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,A,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,A,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,B,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,B,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,B,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,B,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,C,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,C,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,C,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H1,C,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,A,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,A,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,A,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,A,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,B,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,B,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,B,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,B,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,C,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,C,opencode-go/gpt-6-luna,1,1,0,0,una sola casilla con masa esperada,"estado con probabilidad esperada nula observado: 12252 conteos (101=8167, 110=4085)"
+H2,C,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,C,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,A,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,A,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,A,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,A,opencode-go/claude-haiku-5-5,3,1,0,0,una sola casilla con masa esperada,"estado con probabilidad esperada nula observado: 12252 conteos (101=8167, 110=4085)"
+H2,B,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,B,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,B,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,B,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,C,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,C,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,C,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H2,C,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,A,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,A,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,A,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,A,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,B,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,B,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,B,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,B,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,C,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,C,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,C,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,C,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,A,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,A,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,A,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,A,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,B,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,B,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,B,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,B,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,C,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,C,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,C,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H3,C,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,A,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,A,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,A,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,A,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,B,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,B,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,B,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,B,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,C,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,C,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,C,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,C,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,A,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,A,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,A,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,A,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,B,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,B,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,B,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,B,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,C,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,C,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,C,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H4,C,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,A,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,A,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,A,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,A,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,B,opencode-go/gpt-6-luna,0,1,0,0,una sola casilla con masa esperada,estado con probabilidad esperada nula observado: 16384 conteos (0000000=16384)
+H5,B,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,B,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,B,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,C,opencode-go/gpt-6-luna,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,C,opencode-go/gpt-6-luna,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,C,opencode-go/gpt-6-luna,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,C,opencode-go/gpt-6-luna,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,A,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,A,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,A,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,A,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,B,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,B,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,B,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,B,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,C,opencode-go/claude-haiku-5-5,0,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,C,opencode-go/claude-haiku-5-5,1,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,C,opencode-go/claude-haiku-5-5,2,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+H5,C,opencode-go/claude-haiku-5-5,3,1,1,0,una sola casilla con masa esperada,una sola casilla con masa esperada
+I1,A,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,A,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,A,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,A,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,B,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,B,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,B,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,B,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,C,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,C,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,C,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,C,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,A,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,A,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,A,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,A,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,B,opencode-go/claude-haiku-5-5,0,1,0,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),el código falló al ejecutarse: tiempo límite de 60 s
+I1,B,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,B,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,B,opencode-go/claude-haiku-5-5,3,1,0,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),el código falló al ejecutarse: tiempo límite de 60 s
+I1,C,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,C,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,C,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I1,C,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,A,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,A,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,A,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,A,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,B,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,B,opencode-go/gpt-6-luna,1,1,0,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),el código falló al ejecutarse: tiempo límite de 60 s
+I2,B,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,B,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,C,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,C,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,C,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,C,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,A,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,A,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,A,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,A,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,B,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,B,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,B,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,B,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,C,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,C,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,C,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I2,C,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+I3,A,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,A,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,A,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,A,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,B,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,B,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,B,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,B,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,C,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,C,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,C,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,C,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,A,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,A,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,A,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,A,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,B,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,B,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,B,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,B,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,C,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,C,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,C,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I3,C,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.401e-18 (tolerancia 1e-08)
+I4,A,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,A,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,A,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,A,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,B,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,B,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,B,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,B,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,C,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,C,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,C,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,C,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,A,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,A,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,A,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,A,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,B,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,B,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,B,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,B,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,C,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,C,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,C,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I4,C,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 2.168e-19 (tolerancia 1e-08)
+I5,A,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,A,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,A,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,A,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,B,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,B,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,B,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,B,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,C,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,C,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,C,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,C,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,A,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,A,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,A,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,A,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,B,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,B,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,B,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,B,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,C,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,C,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,C,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+I5,C,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.003e-20 (tolerancia 1e-08)
+J1,A,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,A,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,A,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,A,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,B,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,B,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,B,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,B,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,C,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,C,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,C,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,C,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,A,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,A,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,A,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,A,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,B,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,B,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,B,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,B,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,C,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,C,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,C,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J1,C,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,A,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,A,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,A,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,A,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,B,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,B,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,B,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,B,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,C,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,C,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,C,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,C,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,A,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,A,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,A,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,A,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,B,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,B,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,B,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,B,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,C,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,C,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,C,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J2,C,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J3,A,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,A,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,A,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,A,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,B,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,B,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,B,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,B,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,C,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,C,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,C,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,C,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,A,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,A,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,A,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,A,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,B,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,B,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,B,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,B,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,C,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,C,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,C,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J3,C,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 3.994e-19 (tolerancia 1e-08)
+J4,A,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,A,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,A,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,A,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,B,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,B,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,B,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,B,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,C,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,C,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,C,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,C,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,A,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,A,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,A,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,A,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,B,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,B,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,B,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,B,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,C,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,C,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,C,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J4,C,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,A,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,A,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,A,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,A,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,B,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,B,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,B,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,B,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,C,opencode-go/gpt-6-luna,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,C,opencode-go/gpt-6-luna,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,C,opencode-go/gpt-6-luna,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,C,opencode-go/gpt-6-luna,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,A,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,A,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,A,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,A,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,B,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,B,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,B,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,B,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,C,opencode-go/claude-haiku-5-5,0,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,C,opencode-go/claude-haiku-5-5,1,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,C,opencode-go/claude-haiku-5-5,2,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)
+J5,C,opencode-go/claude-haiku-5-5,3,1,1,0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08)

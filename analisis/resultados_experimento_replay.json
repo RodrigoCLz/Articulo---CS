@@ -1,0 +1,356 @@
+{
+  "modelos": {
+    "opencode-go/claude-haiku-5-5": {
+      "C-B": {
+        "media": 0.04,
+        "ic_lo": 0.01,
+        "ic_hi": 0.08
+      },
+      "C-A": {
+        "media": 0.045,
+        "ic_lo": 0.005,
+        "ic_hi": 0.09
+      },
+      "B-A": {
+        "media": 0.005,
+        "ic_lo": -0.04,
+        "ic_hi": 0.05
+      },
+      "H1_apoyo": false,
+      "tasa": {
+        "A": 0.885,
+        "B": 0.89,
+        "C": 0.93
+      }
+    },
+    "opencode-go/gpt-6-luna": {
+      "C-B": {
+        "media": 0.035,
+        "ic_lo": -0.025,
+        "ic_hi": 0.1
+      },
+      "C-A": {
+        "media": 0.04,
+        "ic_lo": -0.005,
+        "ic_hi": 0.09
+      },
+      "B-A": {
+        "media": 0.005,
+        "ic_lo": -0.04,
+        "ic_hi": 0.055
+      },
+      "H1_apoyo": false,
+      "tasa": {
+        "A": 0.89,
+        "B": 0.895,
+        "C": 0.93
+      }
+    }
+  },
+  "pooled": {
+    "C-B": {
+      "media": 0.0375,
+      "ic_lo": 0.0025,
+      "ic_hi": 0.0725,
+      "p": 0.0474
+    },
+    "C-A": {
+      "media": 0.0425,
+      "ic_lo": 0.01,
+      "ic_hi": 0.0775,
+      "p": 0.007,
+      "p_holm": 0.014
+    },
+    "B-A": {
+      "media": 0.005,
+      "ic_lo": -0.025,
+      "ic_hi": 0.0375,
+      "p": 0.8378,
+      "p_holm": 0.8378
+    },
+    "H1_apoyo": false
+  },
+  "n_episodios": 1200,
+  "H1_soporte": "no apoyada",
+  "H2": {
+    "opencode-go/claude-haiku-5-5": {
+      "razon": 1.016732824427481,
+      "ic_lo": 0.8883660584815888,
+      "ic_hi": 1.2062603305785125,
+      "H2_apoyo": true
+    },
+    "opencode-go/gpt-6-luna": {
+      "razon": 1.0882805290679791,
+      "ic_lo": 0.7656836461126005,
+      "ic_hi": 1.3726851851851851,
+      "H2_apoyo": true
+    },
+    "agregado": {
+      "razon": 1.0395558639833449,
+      "ic_lo": 0.9110996474937667,
+      "ic_hi": 1.3688734860413767,
+      "H2_apoyo": true
+    }
+  },
+  "truncados": {
+    "opencode-go/claude-haiku-5-5|A": 0,
+    "opencode-go/claude-haiku-5-5|B": 0,
+    "opencode-go/claude-haiku-5-5|C": 2,
+    "opencode-go/gpt-6-luna|A": 0,
+    "opencode-go/gpt-6-luna|B": 0,
+    "opencode-go/gpt-6-luna|C": 2
+  },
+  "coste_usd": 1.1766,
+  "complementarias": {
+    "pass_k": {
+      "opencode-go/claude-haiku-5-5|A|1": {
+        "media": 0.885,
+        "ic_lo": 0.81,
+        "ic_hi": 0.95
+      },
+      "opencode-go/claude-haiku-5-5|A|2": {
+        "media": 0.9366666666666668,
+        "ic_lo": 0.8733333333333333,
+        "ic_hi": 0.9866666666666666
+      },
+      "opencode-go/claude-haiku-5-5|A|4": {
+        "media": 0.96,
+        "ic_lo": 0.9,
+        "ic_hi": 1.0
+      },
+      "opencode-go/claude-haiku-5-5|B|1": {
+        "media": 0.89,
+        "ic_lo": 0.815,
+        "ic_hi": 0.955
+      },
+      "opencode-go/claude-haiku-5-5|B|2": {
+        "media": 0.9333333333333335,
+        "ic_lo": 0.8566666666666667,
+        "ic_hi": 0.9933333333333333
+      },
+      "opencode-go/claude-haiku-5-5|B|4": {
+        "media": 0.94,
+        "ic_lo": 0.86,
+        "ic_hi": 1.0
+      },
+      "opencode-go/claude-haiku-5-5|C|1": {
+        "media": 0.93,
+        "ic_lo": 0.855,
+        "ic_hi": 0.99
+      },
+      "opencode-go/claude-haiku-5-5|C|2": {
+        "media": 0.94,
+        "ic_lo": 0.86,
+        "ic_hi": 1.0
+      },
+      "opencode-go/claude-haiku-5-5|C|4": {
+        "media": 0.94,
+        "ic_lo": 0.86,
+        "ic_hi": 1.0
+      },
+      "opencode-go/gpt-6-luna|A|1": {
+        "media": 0.89,
+        "ic_lo": 0.815,
+        "ic_hi": 0.955
+      },
+      "opencode-go/gpt-6-luna|A|2": {
+        "media": 0.9366666666666665,
+        "ic_lo": 0.8733333333333334,
+        "ic_hi": 0.9866666666666666
+      },
+      "opencode-go/gpt-6-luna|A|4": {
+        "media": 0.96,
+        "ic_lo": 0.9,
+        "ic_hi": 1.0
+      },
+      "opencode-go/gpt-6-luna|B|1": {
+        "media": 0.895,
+        "ic_lo": 0.825,
+        "ic_hi": 0.955
+      },
+      "opencode-go/gpt-6-luna|B|2": {
+        "media": 0.95,
+        "ic_lo": 0.8866666666666667,
+        "ic_hi": 0.9933333333333334
+      },
+      "opencode-go/gpt-6-luna|B|4": {
+        "media": 0.96,
+        "ic_lo": 0.9,
+        "ic_hi": 1.0
+      },
+      "opencode-go/gpt-6-luna|C|1": {
+        "media": 0.93,
+        "ic_lo": 0.865,
+        "ic_hi": 0.98
+      },
+      "opencode-go/gpt-6-luna|C|2": {
+        "media": 0.9566666666666666,
+        "ic_lo": 0.8966666666666666,
+        "ic_hi": 1.0
+      },
+      "opencode-go/gpt-6-luna|C|4": {
+        "media": 0.96,
+        "ic_lo": 0.9,
+        "ic_hi": 1.0
+      },
+      "agregado|A|1": {
+        "media": 0.8875,
+        "ic_lo": 0.82,
+        "ic_hi": 0.945
+      },
+      "agregado|A|2": {
+        "media": 0.9428571428571427,
+        "ic_lo": 0.8842857142857145,
+        "ic_hi": 0.9871428571428572
+      },
+      "agregado|A|4": {
+        "media": 0.9654285714285714,
+        "ic_lo": 0.9154285714285715,
+        "ic_hi": 0.9997142857142858
+      },
+      "agregado|B|1": {
+        "media": 0.8925,
+        "ic_lo": 0.8325,
+        "ic_hi": 0.9425
+      },
+      "agregado|B|2": {
+        "media": 0.9542857142857143,
+        "ic_lo": 0.9028571428571429,
+        "ic_hi": 0.9914285714285715
+      },
+      "agregado|B|4": {
+        "media": 0.9740000000000001,
+        "ic_lo": 0.9294285714285715,
+        "ic_hi": 0.9997142857142858
+      },
+      "agregado|C|1": {
+        "media": 0.93,
+        "ic_lo": 0.8625,
+        "ic_hi": 0.985
+      },
+      "agregado|C|2": {
+        "media": 0.9485714285714286,
+        "ic_lo": 0.88,
+        "ic_hi": 0.9992857142857143
+      },
+      "agregado|C|4": {
+        "media": 0.9557142857142857,
+        "ic_lo": 0.8957142857142857,
+        "ic_hi": 1.0
+      }
+    },
+    "iteraciones": {
+      "opencode-go/claude-haiku-5-5|A": {
+        "media": 1.0,
+        "maximo": 1,
+        "episodios_con_reintento": 0,
+        "n": 200,
+        "llamadas": 200
+      },
+      "opencode-go/claude-haiku-5-5|B": {
+        "media": 1.0,
+        "maximo": 1,
+        "episodios_con_reintento": 0,
+        "n": 200,
+        "llamadas": 200
+      },
+      "opencode-go/claude-haiku-5-5|C": {
+        "media": 1.08,
+        "maximo": 5,
+        "episodios_con_reintento": 10,
+        "n": 200,
+        "llamadas": 216
+      },
+      "opencode-go/gpt-6-luna|A": {
+        "media": 1.0,
+        "maximo": 1,
+        "episodios_con_reintento": 0,
+        "n": 200,
+        "llamadas": 200
+      },
+      "opencode-go/gpt-6-luna|B": {
+        "media": 1.0,
+        "maximo": 1,
+        "episodios_con_reintento": 0,
+        "n": 200,
+        "llamadas": 200
+      },
+      "opencode-go/gpt-6-luna|C": {
+        "media": 1.07,
+        "maximo": 5,
+        "episodios_con_reintento": 8,
+        "n": 200,
+        "llamadas": 214
+      }
+    },
+    "tokens": {
+      "A|entrada": {
+        "mediana": 134.5,
+        "media": 141.52
+      },
+      "A|salida": {
+        "mediana": 808.5,
+        "media": 1082.8225
+      },
+      "A|razonamiento": {
+        "mediana": 516.0,
+        "media": 767.1975
+      },
+      "A|total": {
+        "mediana": 1496.5,
+        "media": 1991.54
+      },
+      "B|entrada": {
+        "mediana": 134.5,
+        "media": 141.52
+      },
+      "B|salida": {
+        "mediana": 863.5,
+        "media": 1043.52
+      },
+      "B|razonamiento": {
+        "mediana": 516.0,
+        "media": 732.4525
+      },
+      "B|total": {
+        "mediana": 1545.0,
+        "media": 1917.4925
+      },
+      "C|entrada": {
+        "mediana": 137.0,
+        "media": 171.595
+      },
+      "C|salida": {
+        "mediana": 897.0,
+        "media": 1251.87
+      },
+      "C|razonamiento": {
+        "mediana": 543.0,
+        "media": 914.415
+      },
+      "C|total": {
+        "mediana": 1622.0,
+        "media": 2337.88
+      }
+    },
+    "costo": {
+      "A": {
+        "coste_usd": 0.375657,
+        "resueltas": 355,
+        "usd_por_resuelta": 0.0010581887323943663
+      },
+      "B": {
+        "coste_usd": 0.360857,
+        "resueltas": 357,
+        "usd_por_resuelta": 0.0010108039215686274
+      },
+      "C": {
+        "coste_usd": 0.440119,
+        "resueltas": 372,
+        "usd_por_resuelta": 0.0011831155913978495
+      }
+    },
+    "llamadas_consistentes": true,
+    "llamadas_total": 1230
+  }
+}
