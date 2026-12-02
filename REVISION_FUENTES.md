@@ -1,21 +1,12 @@
-# NOTAS — Fase 0: revisión de fuentes
+# Revisión de fuentes — Fase 0
 
 Actualizado: 2026-11-21.
 
-Criterio: solo se afirma lo que se puede comprobar en un texto completo (`md/`) o en
-Crossref/arXiv. Lo que no tiene texto completo se marca `[VERIFICAR]`.
-
-Advertencia sobre versiones: varias fuentes se usan desde su **preprint en arXiv** porque
-la versión publicada no es de acceso abierto. Antes de citar cualquier número o frase,
-hay que comparar con la versión publicada. Esas fuentes van marcadas como *(preprint)*.
 
 ## 1. Cómo se verificó
 
 - **Metadatos y DOI:** Crossref (`api.crossref.org`), arXiv (`export.arxiv.org`) y Unpaywall
   (para saber si hay copia de acceso abierto).
-- **Texto completo:** `md/<carpeta>/*.md`, generado con `./convertir`.
-- **Chen et al. 2021:** texto completo revisado; el estimador insesgado de pass@k está en la **ecuación (1)**.
-
 ## 2. Fuentes con texto completo
 
 ### 2.1 Pruebas y verificación de programas cuánticos
@@ -59,7 +50,7 @@ hay que comparar con la versión publicada. Esas fuentes van marcadas como *(pre
 | Ali & Yue, "Quantum Software Testing: A Brief Introduction" (ICSE-C 2023, pp. 332–333) | 10.1109/ICSE-Companion58688.2023.00093 | DOI y autores verificados (Shaukat Ali, Tao Yue). Texto no disponible: es un artículo de dos páginas sin copia abierta. **Equivalente parcial:** el artículo de ERCIM News 128 (pp. 13–15), de Yue, Arcaini y Ali (ver sección 4). | Subir el PDF si se quiere citar ese artículo. Mientras tanto, citar ERCIM para lo que leímos allí. |
 | SBDAC | 10.1109/VLSITSA64674.2025.11046530 | **El DOI no existe en Crossref (404).** Búsqueda bibliográfica sin resultados. | Confirmar el nombre completo de la venue o el DOI correcto. **No citar.** |
 
-**Resumen:** de las 19 fuentes de la lista, 17 tienen texto completo (16 más Wei et al.).
+**Resumen:** de las 21 fuentes de la lista, 19 tienen texto completo y 2 no (Ali & Yue y SBDAC).
 Ali & Yue tiene un equivalente parcial en ERCIM. SBDAC sigue sin identificar.
 
 ## 4. Fuentes adicionales de la biblioteca
@@ -74,7 +65,7 @@ Ali & Yue tiene un equivalente parcial en ERCIM. SBDAC sigue sin identificar.
 - **Quantum-RAG (paper 2), PennyCoder (paper 5), Quantum-aware LLM survey (paper 9):** contexto de trabajo previo; uso secundario.
 - **Ket (paper 11), UML (papers 3 y 7):** fuera de alcance; solo contexto.
 
-## 5. Hallazgos que afectan al diseño (para DECISIONES.md)
+## 5. Hallazgos que afectan al diseño
 
 1. **Prueba estadística de distribución.** Quito usa Wilcoxon de una muestra; QuSBT usa chi-cuadrado. Nuestra elección (chi-cuadrado con 8192 shots, α = 0,01 y Bonferroni) debe justificarse frente a Wilcoxon y registrarse.
 2. **Evaluador como bucle (FunSearch).** Nuestra condición C es análoga a FunSearch, pero con un evaluador de corrección y no de puntuación. Hay que citarlo como antecedente y explicar la diferencia.
@@ -98,18 +89,3 @@ Ali & Yue tiene un equivalente parcial en ERCIM. SBDAC sigue sin identificar.
 | Métricas | Chen 2021 (pass@k), paper 1 (dimensiones), paper 4 (Process Fidelity) |
 | Amenazas a la validez | ERCIM (ruido), Chang (contaminación), Wang TSE (oráculo) |
 
-## 7. Búsqueda de novedad (pendiente, fuera de este entorno)
-
-Scopus y WoS requieren acceso institucional. Registrar aquí cadenas, fechas y resultados:
-
-- [ ] Scopus: `[pendiente]`
-- [ ] WoS: `[pendiente]`
-- Cobertura de preprints: limitada (arXiv no revisado de forma sistemática).
-
-## 8. Pendientes de Fase 0
-
-- Subir Ali & Yue (ICSE-C 2023) si se quiere citar ese artículo concreto (opcional, hay equivalente en ERCIM).
-- Confirmar el DOI o la venue de SBDAC (pendiente, no citar).
-- Confirmar los autores de QuSBT y AutoQ (Wei et al. ya confirmados).
-- Confirmar la licencia de QmutPy (Fortunato et al.), citada en QuraTest pero no verificada.
-- Comparar cada preprint con su versión publicada antes de citar cifras.

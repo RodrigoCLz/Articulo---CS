@@ -205,7 +205,7 @@ Regla: ningún cambio a una decisión aprobada se aplica después de congelar el
 
 ### D-23 · Alcance de fuentes: solo lo que se puede verificar
 - **Fecha:** 2026-11-21
-- **Motivo:** la Fase 0 solo afirma contenido de fuentes con texto completo. Las demás quedan como `[VERIFICAR]` (ver NOTAS.md).
+- **Motivo:** la Fase 0 solo afirma contenido de fuentes con texto completo. Las demás quedan como `[VERIFICAR]` (ver REVISION_FUENTES.md).
 - **Estado:** REGISTRO DE CAMBIO del plan original (que pedía usar las fuentes en su totalidad).
 
 ### D-24 · DOI manual en `aportes.json`
