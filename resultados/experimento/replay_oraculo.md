@@ -4,7 +4,7 @@ Este reanálisis es **post hoc**. Conserva `episodios.csv` y `analisis/resultado
 
 ## Procedencia y reproducción
 
-- Veredictos brutos: `resultados/experimento/episodios_replay_veredictos.csv`, copia de `/tmp/replay-chi2/episodios_replay.csv` (SHA-256 `09bda33107a00dbd3fdb1c1213373a622923afd1d5219a454f701df394c7eeff0572`).
+- Veredictos: `resultados/experimento/episodios_replay_veredictos.csv`, copia de `/tmp/replay-chi2/episodios_replay.csv` (SHA-256 original `09bda33107a00dbd3fdb1c1213373a622923afd1d5219a454f701df394c7eeff0572`). Columnas: `viejo` (veredicto histórico), `nuevo` (veredicto bruto del oráculo corregido, que puede ser 1 en un truncado) y `nuevo_final` (veredicto que cuenta, con los cuatro truncados en 0). Usa `nuevo_final`; `reanalizar_oraculo` aplica la misma regla. Al añadir `nuevo_final` el SHA-256 del archivo cambió a `01e47ee36d2728f7edd20eb9a6ba3aec51c36dcd268831761b406cea1591c7f0`.
 - H3 recalculado con el oráculo corregido: `analisis/resultados_h3_replay.json`, copia de `/tmp/replay-chi2/h3_replay.json` (SHA-256 `eea998c027cc3a50add3433da6a37118d0ebb83c53679ff29f91e98d2cbfacc0`).
 - El CSV bruto de veredictos reevalúa también los episodios truncados, algo que **no hacía el experimento**. `analisis/reanalizar_oraculo.py` conserva como no resueltos los cuatro truncados antes de calcular cualquier tasa; tres aprobaciones del replay bruto quedan descartadas.
 - Semillas: bootstrap confirmatorio `20261121`, métricas complementarias `20261122`, figuras `20261123`; 10 000 remuestreos. Entorno verificado: Python 3.12, NumPy 2.5.4, Matplotlib 3.11.2, pandas 3.1.1 y statsmodels 0.15.0. El ajuste mixto usa la semilla NumPy `20261121`.
@@ -18,7 +18,7 @@ SOURCE_DATE_EPOCH=0 OPENBLAS_NUM_THREADS=1 python -m analisis.reanalizar_oraculo
   --output /tmp/replay-oraculo-verificado
 ```
 
-El comando genera el CSV completo, los análisis confirmatorio, complementario, exploratorio y de sensibilidad, las cuatro figuras y las cuatro tablas en el directorio temporal. `SOURCE_DATE_EPOCH=0` fija la fecha interna de los PDF para que sus bytes sean reproducibles. Los archivos integrados en el repositorio son esas salidas con sufijo `_replay`.
+El comando genera el CSV completo, los análisis confirmatorio, complementario, exploratorio y de sensibilidad, las cuatro figuras y las cuatro tablas en el directorio temporal. `SOURCE_DATE_EPOCH=0` fija la fecha interna de los PDF para que sus bytes sean reproducibles. El script escribe nombres sin sufijo. Los archivos del repositorio son esas salidas renombradas con `_replay`: `analisis.md` → `analisis_replay.md`, `exploratorio_categorias.md` → `exploratorio_categorias_replay.md`, `sensibilidad.md` → `sensibilidad_replay.md`, `episodios.csv` → `episodios_replay.csv`, `resultados_experimento.json` → `analisis/resultados_experimento_replay.json`, `resultados_h3.json` → `analisis/resultados_h3_replay.json`, y las figuras y tablas `*.pdf`/`*.tex` con el mismo nombre más `_replay`. `h3_replay.md` lo genera `analisis/h3_mutantes.py` con el JSON de replay, no `reanalizar_oraculo`. Comparación byte a byte con la salida regenerada: CSV de episodios, JSON de análisis, JSON de H3, tablas y markdown idénticos; las cuatro figuras, idénticas en píxeles.
 
 ## Resultados verificados
 

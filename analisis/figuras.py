@@ -116,14 +116,14 @@ def figura_tasas(filas: list[dict], rng: np.random.Generator) -> tuple[float, fl
             errs_hi.append(hi - mu)
         ax.bar(x + (i - 0.5) * ancho, medias, ancho, yerr=[errs_lo, errs_hi], capsize=2,
                label=etiquetas[m], color=["#4C72B0", "#DD8452"][i], alpha=0.9)
-    ax.set_xticks(x, [f"{c}\n" + {"A": "una pasada", "B": "comprobación de ejecución", "C": "verificación"}[c]
+    ax.set_xticks(x, [f"{c}\n" + {"A": "una pasada", "B": "comprobación\nde ejecución", "C": "verificación"}[c]
                       for c in CONDICIONES], fontsize=7)
     ax.set_ylim(0.0, 1.03)
     ax.set_ylabel("pass@1 (held-out)")
-    ax.legend(frameon=False, fontsize=7, loc="upper left", ncol=2)
+    ax.legend(frameon=False, fontsize=7, loc="upper center", bbox_to_anchor=(0.5, -0.32), ncol=2)
     ax.set_title("Resolución por condición y modelo (IC95%)", fontsize=8)
     fig.tight_layout()
-    fig.savefig(FIG / "tasas.pdf")
+    fig.savefig(FIG / "tasas.pdf", bbox_inches="tight")
     limites = ax.get_ylim()
     plt.close(fig)
     return limites
