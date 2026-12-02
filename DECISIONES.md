@@ -334,6 +334,12 @@ Regla: ningún cambio a una decisión aprobada se aplica después de congelar el
 - **Figuras y tablas:** `analisis/figuras.py` genera `paper/figuras/*.pdf` y `paper/tablas/*.tex`. El artículo las incluye con `\input` e `\includegraphics`.
 - **Estado:** APLICADA; pendiente de aprobación del usuario para las desviaciones.
 
+### D-44 · Motivo de la omisión de comprobaciones estáticas y aserciones dinámicas en C (2026-12-02)
+- **Motivo:** el usuario indicó que las comprobaciones estáticas y las aserciones dinámicas previstas en `PREREGISTRO.md` (§3 y §8) no se implementaron por limitaciones de tiempo.
+- **Consecuencia:** C es una versión reducida del diseño preregistrado. Así se declara en la sección de metodología y en las limitaciones del artículo (`paper/articulo.tex`).
+- **Alcance:** no cambia datos ni resultados. Es solo la explicación de la desviación, que ya estaba declarada como hallazgo en D-43.
+- **Estado:** APLICADA por instrucción del usuario.
+
 ## Pendientes para congelar `prereg-v1`
 
 | ID | Punto | Quién |
