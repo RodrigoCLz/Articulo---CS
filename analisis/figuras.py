@@ -154,6 +154,9 @@ def figura_diferencias(res: dict) -> None:
     plt.close(fig)
 
 
+ETIQUETA_CATEGORIA = {"qaoa": "QAOA-ZZ (variante)"}
+
+
 def figura_categorias(filas: list[dict], salida: Path | None = None) -> dict:
     """Figura exploratoria por categoría con escala de color anclada en 0.
 
@@ -173,7 +176,8 @@ def figura_categorias(filas: list[dict], salida: Path | None = None) -> dict:
             ax.text(j, i, f"{M[i, j]:.2f}".replace(".", ","), ha="center", va="center", fontsize=6,
                     color="white" if M[i, j] > 0.6 else "black")
     ax.set_xticks(range(len(CONDICIONES)), CONDICIONES)
-    ax.set_yticks(range(len(categorias)), [c.replace("_", "-") for c in categorias], fontsize=6)
+    ax.set_yticks(range(len(categorias)),
+                  [ETIQUETA_CATEGORIA.get(c, c.replace("_", "-")) for c in categorias], fontsize=6)
     ax.set_title("Exploratorio: tasa por categoría (ambos modelos)", fontsize=8)
     cbar = fig.colorbar(im, ax=ax, fraction=0.04, ticks=[0.0, 0.25, 0.5, 0.75, 1.0])
     cbar.ax.set_yticklabels(["0,00", "0,25", "0,50", "0,75", "1,00"], fontsize=6)

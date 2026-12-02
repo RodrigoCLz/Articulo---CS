@@ -26,7 +26,7 @@ TOPE_CONTROL_USD = 6.0
 SEED_BUCLE = 20261121
 SALIDA = Path(__file__).resolve().parent.parent / "resultados" / "piloto"
 
-# Precios de lista por millón de tokens, catálogo de OpenCode Go (2026-11-21):
+# Precios de lista por millón de tokens, OpenCode Console (pago por uso), página oficial consultada el 2026-12-01:
 # (entrada, salida, lectura caché, escritura caché) en tramo base y en tramo alto.
 PRECIOS = {
     MODELOS[0]: {"base": (0.10, 0.50, 0.01, 0.125), "alto": (0.20, 0.75, 0.02, 0.25), "umbral": 272_000},
