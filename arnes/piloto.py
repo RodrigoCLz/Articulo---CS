@@ -35,7 +35,9 @@ PRECIOS = {
 
 
 def coste_llamada(r: Registro) -> float:
-    p = PRECIOS[r.modelo]
+    p = PRECIOS.get(r.modelo)
+    if p is None:
+        return 0.0
     contexto = r.tokens_entrada + r.tokens_cache_lectura + r.tokens_cache_escritura
     ent, sal, lec, esc = p["alto"] if contexto > p["umbral"] else p["base"]
     return (

@@ -1,11 +1,11 @@
-"""Suite reservada (PREREGISTRO §8, D-11).
+"""Suite reservada (PREREGISTRO §8, D-11, B2).
 
 Diferencias con las pruebas del bucle:
 - semilla y número de shots distintos en las tareas de distribución;
 - en las tareas de QFT, una referencia independiente: la DFT (con bit-reversal si no hay swaps),
   calculada a partir de su definición matemática y no del circuito de referencia.
-Las tareas variacionales y QAOA no tienen referencia independiente; se evalúan con la referencia
-de la tarea, marcadas como "sin referencia independiente" (limitación declarada).
+- `evaluar_heldout_niveles` expone separadamente Nivel 1 (`spec`, derivado solo de la
+  especificación) y Nivel 2 (`referencia`, cota superior por circuito de referencia).
 """
 
 from __future__ import annotations
@@ -13,8 +13,9 @@ from __future__ import annotations
 import numpy as np
 from qiskit.quantum_info import Operator
 
-from arnes.evaluador import ErrorCodigo, cargar_codigo, evaluar
+from arnes.evaluador import ErrorCodigo, cargar_codigo, cargar_primitiva, evaluar
 from arnes.verificacion import Resultado, equivalencia_unitarias
+from arnes.verificacion_especificacion import verificar_codigo_especificacion, verificar_primitiva
 from tareas.catalogo import Tarea
 
 SEED_RESERVADA = 424242
@@ -27,6 +28,7 @@ _QFT = {
     "E3": (3, True, False),
     "E4": (4, True, True),
     "E5": (6, True, False),
+    "N1": (4, True, False),
 }
 
 
@@ -53,7 +55,15 @@ def referencia_independiente(tarea_id: str) -> np.ndarray | None:
     return U if swaps else _bit_reversal(n) @ U
 
 
-def evaluar_heldout(tarea: Tarea, codigo: str) -> Resultado:
+def evaluar_heldout(tarea: Tarea, codigo: str, *, noise_model=None) -> Resultado:
+    if tarea.criterio == "primitiva":
+        try:
+            datos = cargar_primitiva(codigo)
+        except ErrorCodigo as e:
+            return Resultado("reservada", False, f"el código falló al ejecutarse: {e}")
+        r = verificar_primitiva(tarea, datos)
+        return Resultado("reservada", r.aprobada, r.detalle, r.valor)
+
     try:
         circuito = cargar_codigo(codigo)
     except ErrorCodigo as e:
@@ -67,7 +77,28 @@ def evaluar_heldout(tarea: Tarea, codigo: str) -> Resultado:
         if ref is not None:
             r = equivalencia_unitarias(ref, Operator(circuito).data)
             return Resultado("reservada", r.aprobada, f"referencia independiente: {r.detalle}", r.valor)
-        r = evaluar(tarea, circuito, seed=SEED_RESERVADA)
+        r = evaluar(tarea, circuito, seed=SEED_RESERVADA, noise_model=noise_model)
         return Resultado("reservada", r.aprobada, f"sin referencia independiente: {r.detalle}", r.valor)
-    r = evaluar(tarea, circuito, seed=SEED_RESERVADA, shots=SHOTS_RESERVADA)
+    r = evaluar(tarea, circuito, seed=SEED_RESERVADA, shots=SHOTS_RESERVADA, noise_model=noise_model)
     return Resultado("reservada", r.aprobada, r.detalle, r.valor)
+
+
+def evaluar_heldout_niveles(tarea: Tarea, codigo: str, *, noise_model=None) -> dict[str, Resultado]:
+    """Evalúa independientemente Nivel 1 (`spec`) y Nivel 2 (`referencia`, cota superior)."""
+    r_spec = verificar_codigo_especificacion(
+        tarea,
+        codigo,
+        seed=SEED_RESERVADA + 7,
+        shots=SHOTS_RESERVADA,
+        noise_model=noise_model,
+    )
+    r_ref = evaluar_heldout(tarea, codigo, noise_model=noise_model)
+    return {
+        "spec": r_spec,
+        "referencia": Resultado(
+            r_ref.nombre,
+            r_ref.aprobada,
+            f"cota superior (referencia): {r_ref.detalle}",
+            r_ref.valor,
+        ),
+    }

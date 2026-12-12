@@ -18,6 +18,22 @@ ALPHA_PROGRAMA = 0.01
 MIN_ESPERADO = 5.0
 PROB_NULA = 1e-12
 MAX_QUBITS_EQUIVALENCIA = 8
+PUERTAS_1Q_RUIDO = ("h", "x", "y", "z", "rx", "ry", "rz", "sx", "p", "s", "sdg", "t", "tdg", "u")
+PUERTAS_2Q_RUIDO = ("cx", "cz", "cp", "rzz", "swap")
+
+
+def construir_modelo_ruido(p1: float = 0.001, p2: float = 0.01):
+    """Construye un modelo de ruido despolarizante reproducible (PREREGISTRO §10, D-08)."""
+    if not (0.0 <= p1 <= 1.0 and 0.0 <= p2 <= 1.0):
+        raise ValueError("las tasas de ruido deben estar en [0, 1]")
+    from qiskit_aer.noise import NoiseModel, depolarizing_error
+
+    modelo = NoiseModel()
+    if p1 > 0.0:
+        modelo.add_all_qubit_quantum_error(depolarizing_error(p1, 1), list(PUERTAS_1Q_RUIDO))
+    if p2 > 0.0:
+        modelo.add_all_qubit_quantum_error(depolarizing_error(p2, 2), list(PUERTAS_2Q_RUIDO))
+    return modelo
 
 
 @dataclass(frozen=True)
