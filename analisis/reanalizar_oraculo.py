@@ -86,17 +86,17 @@ def ejecutar(replay: Path, h3: Path, output: Path) -> None:
     ae.SALIDA_H3 = ana / "resultados_h3.json"
     ae.main()
 
-    fig.cargar = lambda: filas
+    fig.cargar = lambda ruta=None: filas
     fig.SALIDA_JSON = ae.SALIDA_JSON
     fig.h3_datos = ae.h3_datos
     fig.FIG, fig.TAB = figdir, tabdir
     fig.main()
 
-    ec.cargar = lambda: filas
+    ec.cargar = lambda ruta=None: filas
     ec.SALIDA = exp / "exploratorio_categorias.md"
     ec.main()
 
-    sm.cargar = lambda: filas
+    sm.cargar = lambda ruta=None: filas
     sm.SALIDA = exp / "sensibilidad.md"
     np.random.seed(ae.SEED)
     sm.main()

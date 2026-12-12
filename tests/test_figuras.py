@@ -191,3 +191,80 @@ def test_episodios_completos_y_condiciones_balanceadas():
         assert sum(1 for r in filas if r["condicion"] == condicion) == 400
     # B nunca reintentó: es la desviación que el artículo declara.
     assert max(int(r["iteraciones"]) for r in filas if r["condicion"] == "B") == 1
+
+
+# --- Generalización Ronda 2: B_tok, C_spec, C_ref y 3+ modelos -------------
+
+
+def test_figuras_y_tablas_soportan_condiciones_extendidas_y_tres_modelos(tmp_path, monkeypatch):
+    import numpy as np
+    import analisis.figuras as figuras
+    from analisis.analizar_experimento import analizar, complementarias
+
+    modelos = ("opencode-go/m1", "opencode-go/m2", "openai/m3")
+    condiciones = ("A", "B", "B_tok", "C_spec", "C_ref")
+    categorias = ("algoritmos_avanzados", "circuitos_dinamicos", "primitivas_v2", "sintesis_transpilacion")
+    filas_ext = []
+    llamadas = {}
+    for t_idx in range(8):
+        cat = categorias[t_idx % len(categorias)]
+        tarea = f"K{t_idx + 1}"
+        for m in modelos:
+            for c in condiciones:
+                for rep in range(4):
+                    ok = 1 if (c in ("C_spec", "C_ref") or (t_idx + rep) % 2 == 0) else 0
+                    filas_ext.append({
+                        "tarea": tarea,
+                        "categoria": cat,
+                        "tamano": "grande",
+                        "criterio": "distribucion",
+                        "condicion": c,
+                        "modelo": m,
+                        "repeticion": str(rep),
+                        "iteraciones": "2" if c.startswith("C") else "1",
+                        "resuelta_bucle": str(ok),
+                        "resuelta_heldout": str(ok),
+                        "truncado": "0",
+                        "tokens_total": "1400",
+                        "coste_usd": "0.002",
+                        "detalle_heldout": "ok" if ok else "fallo",
+                    })
+                    llamadas[(tarea, c, str(rep), m)] = {
+                        "entrada": 300,
+                        "salida": 700,
+                        "razonamiento": 400,
+                        "llamadas": 2 if c.startswith("C") else 1,
+                    }
+
+    figdir = tmp_path / "figuras"
+    tabdir = tmp_path / "tablas"
+    figdir.mkdir()
+    tabdir.mkdir()
+    monkeypatch.setattr(figuras, "FIG", figdir)
+    monkeypatch.setattr(figuras, "TAB", tabdir)
+
+    res_ext = analizar(filas_ext)
+    comp_ext = complementarias(filas_ext, llamadas)
+    rng = np.random.default_rng(20261123)
+
+    ylim = figuras.figura_tasas(filas_ext, rng)
+    assert ylim[0] == 0.0 and ylim[1] >= 1.0
+    assert (figdir / "tasas.pdf").read_bytes()[:4] == b"%PDF"
+
+    figuras.figura_diferencias(res_ext)
+    assert (figdir / "diferencias.pdf").read_bytes()[:4] == b"%PDF"
+
+    info_cat = figuras.figura_categorias(filas_ext, salida=figdir / "categorias.pdf")
+    assert info_cat["condiciones"] == list(condiciones)
+    assert info_cat["matriz"].shape == (4, 5)
+    assert (figdir / "categorias.pdf").read_bytes()[:4] == b"%PDF"
+
+    figuras.figura_tokens(llamadas)
+    assert (figdir / "tokens.pdf").read_bytes()[:4] == b"%PDF"
+
+    figuras.tabla_h1(res_ext)
+    figuras.tabla_pass(comp_ext)
+    figuras.tabla_costo(comp_ext)
+    assert "C\\_spec" in (tabdir / "h1.tex").read_text(encoding="utf-8")
+    assert "B\\_tok" in (tabdir / "pass.tex").read_text(encoding="utf-8")
+    assert "C\\_ref" in (tabdir / "costo.tex").read_text(encoding="utf-8")
