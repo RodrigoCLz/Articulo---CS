@@ -49,6 +49,10 @@ _SISTEMA_COPILOT = (
     "Return only the requested Python code in a single ```python block "
     "without invoking external tools or inspecting files."
 )
+_DIRECTIVA_SIN_HERRAMIENTAS = (
+    "IMPORTANTE: Responde directamente en un solo turno con el código Python solicitado. "
+    "No ejecutes comandos, no uses herramientas ni leas/escribas archivos."
+)
 _FALLBACK_COPILOT = "/usr/local/bin/copilot"
 _FALLBACK_CODEX = "/usr/local/bin/codex"
 _PREFERIDO_OPENCODE = "/home/bunuelo/.opencode/bin/opencode"
@@ -92,6 +96,13 @@ def _resolver_opencode_binario() -> str | None:
     if os.path.isfile(_PREFERIDO_OPENCODE) and os.access(_PREFERIDO_OPENCODE, os.X_OK):
         return _PREFERIDO_OPENCODE
     return _resolver_binario("opencode", _FALLBACK_OPENCODE)
+
+
+def _envolver_prompt_sin_herramientas(prompt: str) -> str:
+    """Antepone una directiva estricta de un solo turno sin herramientas para CLIs agénticos."""
+    if _DIRECTIVA_SIN_HERRAMIENTAS in prompt:
+        return prompt
+    return f"{_DIRECTIVA_SIN_HERRAMIENTAS}\n\n{prompt}"
 
 
 def _env_opencode_aislado() -> dict[str, str]:
@@ -450,7 +461,11 @@ class TransportePluggable:
                 "--output-format", "json",
                 "--usage-output-file", str(ruta_usage),
             ]
-            if variante and variante in _ESFUERZOS_COPILOT:
+            if (
+                variante
+                and variante in _ESFUERZOS_COPILOT
+                and nombre_modelo.strip().lower() not in ("auto", "copilot/auto")
+            ):
                 cmd.extend(["--reasoning-effort", variante])
 
             t0 = time.perf_counter()
@@ -575,6 +590,8 @@ class TransportePluggable:
         )
         env = _env_opencode_aislado()
 
+        prompt_enviado = _envolver_prompt_sin_herramientas(prompt)
+
         with tempfile.TemporaryDirectory(prefix="opencode_cli_") as tmp_dir:
             cmd = [
                 bin_opencode,
@@ -586,7 +603,7 @@ class TransportePluggable:
             ]
             if variante:
                 cmd.extend(["--variant", variante])
-            cmd.append(prompt)
+            cmd.append(prompt_enviado)
 
             t0 = time.perf_counter()
             try:
@@ -663,6 +680,8 @@ class TransportePluggable:
         if not bin_codex:
             raise ErrorTransporte("el binario `codex` no está disponible en PATH ni en /usr/local/bin/codex")
 
+        prompt_enviado = _envolver_prompt_sin_herramientas(prompt)
+
         with tempfile.TemporaryDirectory(prefix="codex_cli_") as tmp_raiz:
             raiz = Path(tmp_raiz)
             dir_trabajo = raiz / "work"
@@ -673,13 +692,15 @@ class TransportePluggable:
                 bin_codex,
                 "exec",
                 "-m", nombre_modelo,
+                "--sandbox", "read-only",
+                "-c", 'approval_policy="never"',
                 "--ignore-user-config",
                 "--ephemeral",
                 "--skip-git-repo-check",
                 "--json",
                 "-C", str(dir_trabajo),
                 "-o", str(ruta_msg),
-                prompt,
+                prompt_enviado,
             ]
 
             t0 = time.perf_counter()

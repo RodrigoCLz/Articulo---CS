@@ -189,7 +189,7 @@ def test_copilot_cli_invocacion_aislada_y_parseo_jsonl_y_usage(monkeypatch):
     assert "--sync-session=off" in cmd
     assert cmd[cmd.index("--available-tools") + 1] == ""
     assert cmd[cmd.index("--output-format") + 1] == "json"
-    assert cmd[cmd.index("--reasoning-effort") + 1] == "medium"
+    assert "--reasoning-effort" not in cmd
     for srv in ("codegraph", "context7", "engram"):
         pares = [(cmd[i], cmd[i + 1]) for i in range(len(cmd) - 1) if cmd[i] == "--disable-mcp-server"]
         assert ("--disable-mcp-server", srv) in pares
@@ -220,6 +220,32 @@ def test_copilot_cli_error_salida_no_cero_lanza_error_transporte(monkeypatch):
     tr = T.TransportePluggable()
     with pytest.raises(T.ErrorTransporte, match="copilot"):
         tr.enviar("copilot/auto", "medium", "hola")
+
+
+def test_copilot_cli_incluye_reasoning_effort_solo_en_modelos_no_auto(monkeypatch):
+    comandos = []
+
+    class _Proc:
+        returncode = 0
+        stderr = ""
+        stdout = "\n".join([
+            json.dumps({"type": "assistant.message", "data": {"model": "gpt-5", "content": "ok"}}),
+            json.dumps({"type": "result", "exitCode": 0}),
+        ])
+
+    def _fake_run(cmd, **kw):
+        comandos.append(list(cmd))
+        return _Proc()
+
+    monkeypatch.setattr(T.shutil, "which", lambda name: "/usr/local/bin/copilot" if name == "copilot" else None)
+    monkeypatch.setattr(T.subprocess, "run", _fake_run)
+
+    tr = T.TransportePluggable()
+    tr.enviar("copilot/auto", "medium", "p1")
+    tr.enviar("copilot/gpt-5", "medium", "p2")
+
+    assert "--reasoning-effort" not in comandos[0]
+    assert comandos[1][comandos[1].index("--reasoning-effort") + 1] == "medium"
 
 
 def test_opencode_cli_parsea_eventos_json_y_tokens(monkeypatch):
@@ -260,6 +286,8 @@ def test_opencode_cli_parsea_eventos_json_y_tokens(monkeypatch):
     assert "--format" in cmd and cmd[cmd.index("--format") + 1] == "json"
     assert "--pure" in cmd
     assert cmd[cmd.index("--model") + 1] == "opencode/big-pickle"
+    assert cmd[-1].startswith(T._DIRECTIVA_SIN_HERRAMIENTAS)
+    assert "Prepare Bell" in cmd[-1]
     assert "def build()" in r.texto
     assert r.tokens_entrada == 420
     assert r.tokens_salida == 35
@@ -400,11 +428,15 @@ def test_version_codex_cli_y_codex_exec_aislado(monkeypatch):
     r = tr.enviar("codex/gpt-6-luna", "medium", "Build Bell")
     cmd = captura["cmd"]
     assert cmd[:4] == ["/usr/local/bin/codex", "exec", "-m", "gpt-6-luna"]
+    assert cmd[cmd.index("--sandbox") + 1] == "read-only"
+    assert cmd[cmd.index("-c") + 1] == 'approval_policy="never"'
     assert "--ignore-user-config" in cmd
     assert "--ephemeral" in cmd
     assert "--skip-git-repo-check" in cmd
     assert "--json" in cmd
     assert "-C" in cmd and "-o" in cmd
+    assert cmd[-1].startswith(T._DIRECTIVA_SIN_HERRAMIENTAS)
+    assert "Build Bell" in cmd[-1]
     assert captura["stdin"] == T.subprocess.DEVNULL
     assert "return 'ok'" in r.texto
     assert r.modelo_resuelto == "gpt-6-luna"
