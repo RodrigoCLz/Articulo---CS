@@ -1,0 +1,2128 @@
+{
+  "modelos": {
+    "codex/gpt-6-luna": {
+      "C_spec-B_tok": {
+        "media": 0.058823529411764705,
+        "ic_lo": 0.0,
+        "ic_hi": 0.14705882352941177
+      },
+      "C_spec-B": {
+        "media": 0.23529411764705882,
+        "ic_lo": 0.08823529411764706,
+        "ic_hi": 0.38235294117647056
+      },
+      "C_ref-B_tok": {
+        "media": 0.058823529411764705,
+        "ic_lo": 0.0,
+        "ic_hi": 0.14705882352941177
+      },
+      "C_spec-A": {
+        "media": 0.20588235294117646,
+        "ic_lo": 0.029411764705882353,
+        "ic_hi": 0.4117647058823529
+      },
+      "C_ref-C_spec": {
+        "media": 0.0,
+        "ic_lo": 0.0,
+        "ic_hi": 0.0
+      },
+      "B_tok-B": {
+        "media": 0.17647058823529413,
+        "ic_lo": 0.058823529411764705,
+        "ic_hi": 0.3235294117647059
+      },
+      "H1_apoyo": false,
+      "tasa": {
+        "A": 0.7647058823529411,
+        "B": 0.7352941176470589,
+        "B_tok": 0.9117647058823529,
+        "C_spec": 0.9705882352941176,
+        "C_ref": 0.9705882352941176
+      }
+    },
+    "copilot/auto": {
+      "C_spec-B_tok": {
+        "media": 0.058823529411764705,
+        "ic_lo": 0.0,
+        "ic_hi": 0.14705882352941177
+      },
+      "C_spec-B": {
+        "media": 0.0,
+        "ic_lo": 0.0,
+        "ic_hi": 0.0
+      },
+      "C_ref-B_tok": {
+        "media": 0.058823529411764705,
+        "ic_lo": 0.0,
+        "ic_hi": 0.14705882352941177
+      },
+      "C_spec-A": {
+        "media": 0.029411764705882353,
+        "ic_lo": 0.0,
+        "ic_hi": 0.08823529411764706
+      },
+      "C_ref-C_spec": {
+        "media": 0.0,
+        "ic_lo": 0.0,
+        "ic_hi": 0.0
+      },
+      "B_tok-B": {
+        "media": -0.058823529411764705,
+        "ic_lo": -0.14705882352941177,
+        "ic_hi": 0.0
+      },
+      "H1_apoyo": false,
+      "tasa": {
+        "A": 0.9705882352941176,
+        "B": 1.0,
+        "B_tok": 0.9411764705882353,
+        "C_spec": 1.0,
+        "C_ref": 1.0
+      }
+    }
+  },
+  "pooled": {
+    "C_spec-B_tok": {
+      "media": 0.058823529411764705,
+      "ic_lo": 0.0,
+      "ic_hi": 0.1323529411764706,
+      "p": 0.0754
+    },
+    "C_spec-B": {
+      "media": 0.11764705882352941,
+      "ic_lo": 0.058823529411764705,
+      "ic_hi": 0.19117647058823528,
+      "p": 0.0,
+      "p_holm": 0.0
+    },
+    "C_ref-B_tok": {
+      "media": 0.058823529411764705,
+      "ic_lo": 0.0,
+      "ic_hi": 0.1323529411764706,
+      "p": 0.078,
+      "p_holm": 0.23399999999999999
+    },
+    "C_spec-A": {
+      "media": 0.11764705882352941,
+      "ic_lo": 0.029411764705882353,
+      "ic_hi": 0.23529411764705882,
+      "p": 0.0218,
+      "p_holm": 0.0872
+    },
+    "C_ref-C_spec": {
+      "media": 0.0,
+      "ic_lo": 0.0,
+      "ic_hi": 0.0,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    "B_tok-B": {
+      "media": 0.058823529411764705,
+      "ic_lo": -0.014705882352941176,
+      "ic_hi": 0.14705882352941177,
+      "p": 0.1668,
+      "p_holm": 0.3336
+    },
+    "H1_apoyo": false
+  },
+  "n_episodios": 340,
+  "H1_soporte": "no apoyada",
+  "H2": {
+    "codex/gpt-6-luna": {
+      "razon": 0.4992909124836723,
+      "ic_lo": 0.28456229773749564,
+      "ic_hi": 0.49972262218648517,
+      "H2_apoyo": true
+    },
+    "copilot/auto": {
+      "razon": 0.496448,
+      "ic_lo": 0.4808496942388156,
+      "ic_hi": 0.5650515786183182,
+      "H2_apoyo": true
+    },
+    "agregado": {
+      "razon": 0.49895404012630884,
+      "ic_lo": 0.29588766972427777,
+      "ic_hi": 0.5009254689042448,
+      "H2_apoyo": true
+    }
+  },
+  "truncados": {
+    "codex/gpt-6-luna|A": 0,
+    "codex/gpt-6-luna|B": 0,
+    "codex/gpt-6-luna|B_tok": 0,
+    "codex/gpt-6-luna|C_spec": 0,
+    "codex/gpt-6-luna|C_ref": 0,
+    "copilot/auto|A": 0,
+    "copilot/auto|B": 0,
+    "copilot/auto|B_tok": 0,
+    "copilot/auto|C_spec": 0,
+    "copilot/auto|C_ref": 0
+  },
+  "coste_usd": 0.0,
+  "condiciones": [
+    "A",
+    "B",
+    "B_tok",
+    "C_spec",
+    "C_ref"
+  ],
+  "par_primario": "C_spec-B_tok",
+  "pares_secundarios": [
+    "C_spec-B",
+    "C_ref-B_tok",
+    "C_spec-A",
+    "C_ref-C_spec",
+    "B_tok-B"
+  ],
+  "analisis_primario": {
+    "metodo": "bootstrap pareado sobre tareas",
+    "variante_efecto_fijo": "bootstrap pareado sobre tareas con modelo como efecto fijo",
+    "protocolo": "PREREGISTRO §6, D-03, D-17",
+    "par_primario": "C_spec-B_tok",
+    "umbral_absoluto_h1": 0.1,
+    "umbral_relativo_rrr": 0.5,
+    "semilla_legacy": 20261121,
+    "semilla_efecto_fijo": 20261123,
+    "semilla_rrr": 20261124,
+    "n_boot": 10000
+  },
+  "modelo_efecto_fijo": {
+    "C_spec-B_tok": {
+      "par": "C_spec-B_tok",
+      "modelos": [
+        "codex/gpt-6-luna",
+        "copilot/auto"
+      ],
+      "modelo_referencia": "codex/gpt-6-luna",
+      "n_tareas": 17,
+      "delta_fe": 0.058823529411764705,
+      "ic_lo": 0.0,
+      "ic_hi": 0.1323529411764706,
+      "p": 0.0778,
+      "tasa_a_fe": 0.9852941176470589,
+      "tasa_b_fe": 0.9264705882352942,
+      "H1_apoyo": false,
+      "por_modelo": {
+        "codex/gpt-6-luna": {
+          "delta": 0.058823529411764705,
+          "ic_lo": 0.0,
+          "ic_hi": 0.14705882352941177,
+          "p": 0.249,
+          "tasa_a": 0.9705882352941176,
+          "tasa_b": 0.9117647058823529,
+          "H1_apoyo": false
+        },
+        "copilot/auto": {
+          "delta": 0.058823529411764705,
+          "ic_lo": 0.0,
+          "ic_hi": 0.14705882352941177,
+          "p": 0.2426,
+          "tasa_a": 1.0,
+          "tasa_b": 0.9411764705882353,
+          "H1_apoyo": false
+        }
+      },
+      "efectos_fijos_modelo": {
+        "codex/gpt-6-luna": {
+          "efecto_base_vs_ref": 0.0,
+          "tasa_base": 0.9117647058823529,
+          "tasa_tratamiento": 0.9705882352941176
+        },
+        "copilot/auto": {
+          "efecto_base_vs_ref": 0.02941176470588236,
+          "tasa_base": 0.9411764705882353,
+          "tasa_tratamiento": 1.0
+        }
+      },
+      "interaccion_modelo_condicion": {
+        "contrastes": {
+          "copilot/auto - codex/gpt-6-luna": {
+            "diferencia": 0.0,
+            "ic_lo": -0.08823529411764706,
+            "ic_hi": 0.08823529411764706,
+            "p": 1.0,
+            "excluye_cero": false,
+            "p_holm": 1.0
+          }
+        },
+        "dispersion_q": 0.0,
+        "p_omnibus": 1.0,
+        "interaccion_detectada": false
+      }
+    },
+    "C_spec-B": {
+      "par": "C_spec-B",
+      "modelos": [
+        "codex/gpt-6-luna",
+        "copilot/auto"
+      ],
+      "modelo_referencia": "codex/gpt-6-luna",
+      "n_tareas": 17,
+      "delta_fe": 0.11764705882352941,
+      "ic_lo": 0.04411764705882353,
+      "ic_hi": 0.19117647058823528,
+      "p": 0.0002,
+      "tasa_a_fe": 0.9852941176470589,
+      "tasa_b_fe": 0.8676470588235294,
+      "H1_apoyo": true,
+      "por_modelo": {
+        "codex/gpt-6-luna": {
+          "delta": 0.23529411764705882,
+          "ic_lo": 0.08823529411764706,
+          "ic_hi": 0.38235294117647056,
+          "p": 0.0002,
+          "tasa_a": 0.9705882352941176,
+          "tasa_b": 0.7352941176470589,
+          "H1_apoyo": true
+        },
+        "copilot/auto": {
+          "delta": 0.0,
+          "ic_lo": 0.0,
+          "ic_hi": 0.0,
+          "p": 1.0,
+          "tasa_a": 1.0,
+          "tasa_b": 1.0,
+          "H1_apoyo": false
+        }
+      },
+      "efectos_fijos_modelo": {
+        "codex/gpt-6-luna": {
+          "efecto_base_vs_ref": 0.0,
+          "tasa_base": 0.7352941176470589,
+          "tasa_tratamiento": 0.9705882352941176
+        },
+        "copilot/auto": {
+          "efecto_base_vs_ref": 0.2647058823529411,
+          "tasa_base": 1.0,
+          "tasa_tratamiento": 1.0
+        }
+      },
+      "interaccion_modelo_condicion": {
+        "contrastes": {
+          "copilot/auto - codex/gpt-6-luna": {
+            "diferencia": -0.23529411764705882,
+            "ic_lo": -0.38235294117647056,
+            "ic_hi": -0.08823529411764706,
+            "p": 0.0002,
+            "excluye_cero": true,
+            "p_holm": 0.0002
+          }
+        },
+        "dispersion_q": 0.02768166089965398,
+        "p_omnibus": 0.0024,
+        "interaccion_detectada": true
+      }
+    },
+    "C_ref-B_tok": {
+      "par": "C_ref-B_tok",
+      "modelos": [
+        "codex/gpt-6-luna",
+        "copilot/auto"
+      ],
+      "modelo_referencia": "codex/gpt-6-luna",
+      "n_tareas": 17,
+      "delta_fe": 0.058823529411764705,
+      "ic_lo": 0.0,
+      "ic_hi": 0.1323529411764706,
+      "p": 0.0686,
+      "tasa_a_fe": 0.9852941176470589,
+      "tasa_b_fe": 0.9264705882352942,
+      "H1_apoyo": false,
+      "por_modelo": {
+        "codex/gpt-6-luna": {
+          "delta": 0.058823529411764705,
+          "ic_lo": 0.0,
+          "ic_hi": 0.14705882352941177,
+          "p": 0.235,
+          "tasa_a": 0.9705882352941176,
+          "tasa_b": 0.9117647058823529,
+          "H1_apoyo": false
+        },
+        "copilot/auto": {
+          "delta": 0.058823529411764705,
+          "ic_lo": 0.0,
+          "ic_hi": 0.14705882352941177,
+          "p": 0.2332,
+          "tasa_a": 1.0,
+          "tasa_b": 0.9411764705882353,
+          "H1_apoyo": false
+        }
+      },
+      "efectos_fijos_modelo": {
+        "codex/gpt-6-luna": {
+          "efecto_base_vs_ref": 0.0,
+          "tasa_base": 0.9117647058823529,
+          "tasa_tratamiento": 0.9705882352941176
+        },
+        "copilot/auto": {
+          "efecto_base_vs_ref": 0.02941176470588236,
+          "tasa_base": 0.9411764705882353,
+          "tasa_tratamiento": 1.0
+        }
+      },
+      "interaccion_modelo_condicion": {
+        "contrastes": {
+          "copilot/auto - codex/gpt-6-luna": {
+            "diferencia": 0.0,
+            "ic_lo": -0.08823529411764706,
+            "ic_hi": 0.08823529411764706,
+            "p": 1.0,
+            "excluye_cero": false,
+            "p_holm": 1.0
+          }
+        },
+        "dispersion_q": 0.0,
+        "p_omnibus": 1.0,
+        "interaccion_detectada": false
+      }
+    },
+    "C_spec-A": {
+      "par": "C_spec-A",
+      "modelos": [
+        "codex/gpt-6-luna",
+        "copilot/auto"
+      ],
+      "modelo_referencia": "codex/gpt-6-luna",
+      "n_tareas": 17,
+      "delta_fe": 0.11764705882352941,
+      "ic_lo": 0.029411764705882353,
+      "ic_hi": 0.23529411764705882,
+      "p": 0.0208,
+      "tasa_a_fe": 0.9852941176470589,
+      "tasa_b_fe": 0.8676470588235294,
+      "H1_apoyo": true,
+      "por_modelo": {
+        "codex/gpt-6-luna": {
+          "delta": 0.20588235294117646,
+          "ic_lo": 0.058823529411764705,
+          "ic_hi": 0.4117647058823529,
+          "p": 0.0208,
+          "tasa_a": 0.9705882352941176,
+          "tasa_b": 0.7647058823529411,
+          "H1_apoyo": true
+        },
+        "copilot/auto": {
+          "delta": 0.029411764705882353,
+          "ic_lo": 0.0,
+          "ic_hi": 0.08823529411764706,
+          "p": 0.7098,
+          "tasa_a": 1.0,
+          "tasa_b": 0.9705882352941176,
+          "H1_apoyo": false
+        }
+      },
+      "efectos_fijos_modelo": {
+        "codex/gpt-6-luna": {
+          "efecto_base_vs_ref": 0.0,
+          "tasa_base": 0.7647058823529411,
+          "tasa_tratamiento": 0.9705882352941176
+        },
+        "copilot/auto": {
+          "efecto_base_vs_ref": 0.20588235294117652,
+          "tasa_base": 0.9705882352941176,
+          "tasa_tratamiento": 1.0
+        }
+      },
+      "interaccion_modelo_condicion": {
+        "contrastes": {
+          "copilot/auto - codex/gpt-6-luna": {
+            "diferencia": -0.1764705882352941,
+            "ic_lo": -0.3529411764705882,
+            "ic_hi": -0.029411764705882353,
+            "p": 0.0208,
+            "excluye_cero": true,
+            "p_holm": 0.0208
+          }
+        },
+        "dispersion_q": 0.01557093425605536,
+        "p_omnibus": 0.0438,
+        "interaccion_detectada": true
+      }
+    },
+    "C_ref-C_spec": {
+      "par": "C_ref-C_spec",
+      "modelos": [
+        "codex/gpt-6-luna",
+        "copilot/auto"
+      ],
+      "modelo_referencia": "codex/gpt-6-luna",
+      "n_tareas": 17,
+      "delta_fe": 0.0,
+      "ic_lo": 0.0,
+      "ic_hi": 0.0,
+      "p": 1.0,
+      "tasa_a_fe": 0.9852941176470589,
+      "tasa_b_fe": 0.9852941176470589,
+      "H1_apoyo": false,
+      "por_modelo": {
+        "codex/gpt-6-luna": {
+          "delta": 0.0,
+          "ic_lo": 0.0,
+          "ic_hi": 0.0,
+          "p": 1.0,
+          "tasa_a": 0.9705882352941176,
+          "tasa_b": 0.9705882352941176,
+          "H1_apoyo": false
+        },
+        "copilot/auto": {
+          "delta": 0.0,
+          "ic_lo": 0.0,
+          "ic_hi": 0.0,
+          "p": 1.0,
+          "tasa_a": 1.0,
+          "tasa_b": 1.0,
+          "H1_apoyo": false
+        }
+      },
+      "efectos_fijos_modelo": {
+        "codex/gpt-6-luna": {
+          "efecto_base_vs_ref": 0.0,
+          "tasa_base": 0.9705882352941176,
+          "tasa_tratamiento": 0.9705882352941176
+        },
+        "copilot/auto": {
+          "efecto_base_vs_ref": 0.02941176470588236,
+          "tasa_base": 1.0,
+          "tasa_tratamiento": 1.0
+        }
+      },
+      "interaccion_modelo_condicion": {
+        "contrastes": {
+          "copilot/auto - codex/gpt-6-luna": {
+            "diferencia": 0.0,
+            "ic_lo": 0.0,
+            "ic_hi": 0.0,
+            "p": 1.0,
+            "excluye_cero": false,
+            "p_holm": 1.0
+          }
+        },
+        "dispersion_q": 0.0,
+        "p_omnibus": 1.0,
+        "interaccion_detectada": false
+      }
+    },
+    "B_tok-B": {
+      "par": "B_tok-B",
+      "modelos": [
+        "codex/gpt-6-luna",
+        "copilot/auto"
+      ],
+      "modelo_referencia": "codex/gpt-6-luna",
+      "n_tareas": 17,
+      "delta_fe": 0.05882352941176471,
+      "ic_lo": -0.014705882352941176,
+      "ic_hi": 0.1323529411764706,
+      "p": 0.1762,
+      "tasa_a_fe": 0.9264705882352942,
+      "tasa_b_fe": 0.8676470588235294,
+      "H1_apoyo": false,
+      "por_modelo": {
+        "codex/gpt-6-luna": {
+          "delta": 0.17647058823529413,
+          "ic_lo": 0.058823529411764705,
+          "ic_hi": 0.3235294117647059,
+          "p": 0.0042,
+          "tasa_a": 0.9117647058823529,
+          "tasa_b": 0.7352941176470589,
+          "H1_apoyo": true
+        },
+        "copilot/auto": {
+          "delta": -0.058823529411764705,
+          "ic_lo": -0.14705882352941177,
+          "ic_hi": 0.0,
+          "p": 0.2352,
+          "tasa_a": 0.9411764705882353,
+          "tasa_b": 1.0,
+          "H1_apoyo": false
+        }
+      },
+      "efectos_fijos_modelo": {
+        "codex/gpt-6-luna": {
+          "efecto_base_vs_ref": 0.0,
+          "tasa_base": 0.7352941176470589,
+          "tasa_tratamiento": 0.9117647058823529
+        },
+        "copilot/auto": {
+          "efecto_base_vs_ref": 0.2647058823529411,
+          "tasa_base": 1.0,
+          "tasa_tratamiento": 0.9411764705882353
+        }
+      },
+      "interaccion_modelo_condicion": {
+        "contrastes": {
+          "copilot/auto - codex/gpt-6-luna": {
+            "diferencia": -0.23529411764705882,
+            "ic_lo": -0.4117647058823529,
+            "ic_hi": -0.08823529411764705,
+            "p": 0.0006,
+            "excluye_cero": true,
+            "p_holm": 0.0006
+          }
+        },
+        "dispersion_q": 0.02768166089965398,
+        "p_omnibus": 0.0069,
+        "interaccion_detectada": true
+      }
+    }
+  },
+  "rrr": {
+    "C_spec-B_tok": {
+      "par": "C_spec-B_tok",
+      "umbral_rrr": 0.5,
+      "pooled": {
+        "tasa_a": 0.9852941176470589,
+        "tasa_b": 0.9264705882352942,
+        "margen": 0.07352941176470584,
+        "delta": 0.05882352941176472,
+        "rrr": 0.8000000000000006,
+        "ic_lo": 0.06875000000000167,
+        "ic_hi": 1.0,
+        "p": 0.050085832575987074,
+        "umbral_rrr": 0.5,
+        "evaluable": true,
+        "RRR_apoyo": true,
+        "boot_validos": 9903
+      },
+      "modelo_efecto_fijo": {
+        "tasa_a": 0.9852941176470589,
+        "tasa_b": 0.9264705882352942,
+        "margen": 0.07352941176470584,
+        "delta": 0.05882352941176472,
+        "rrr": 0.8000000000000006,
+        "ic_lo": 0.06875000000000117,
+        "ic_hi": 1.0,
+        "p": 0.050085832575987074,
+        "umbral_rrr": 0.5,
+        "evaluable": true,
+        "RRR_apoyo": true,
+        "boot_validos": 9903
+      },
+      "por_modelo": {
+        "codex/gpt-6-luna": {
+          "tasa_a": 0.9705882352941176,
+          "tasa_b": 0.9117647058823529,
+          "margen": 0.08823529411764708,
+          "delta": 0.05882352941176472,
+          "rrr": 0.6666666666666666,
+          "ic_lo": 0.0,
+          "ic_hi": 1.0,
+          "p": 0.16912222452791034,
+          "umbral_rrr": 0.5,
+          "evaluable": true,
+          "RRR_apoyo": false,
+          "boot_validos": 9638
+        },
+        "copilot/auto": {
+          "tasa_a": 1.0,
+          "tasa_b": 0.9411764705882353,
+          "margen": 0.05882352941176472,
+          "delta": 0.05882352941176472,
+          "rrr": 1.0,
+          "ic_lo": 1.0,
+          "ic_hi": 1.0,
+          "p": 0.0,
+          "umbral_rrr": 0.5,
+          "evaluable": true,
+          "RRR_apoyo": true,
+          "boot_validos": 8807
+        }
+      },
+      "RRR_soporte_por_modelo": "parcial"
+    },
+    "C_spec-B": {
+      "par": "C_spec-B",
+      "umbral_rrr": 0.5,
+      "pooled": {
+        "tasa_a": 0.9852941176470589,
+        "tasa_b": 0.8676470588235294,
+        "margen": 0.13235294117647056,
+        "delta": 0.11764705882352944,
+        "rrr": 0.8888888888888893,
+        "ic_lo": 0.6923076923076922,
+        "ic_hi": 1.0,
+        "p": 0.0,
+        "umbral_rrr": 0.5,
+        "evaluable": true,
+        "RRR_apoyo": true,
+        "boot_validos": 9999
+      },
+      "modelo_efecto_fijo": {
+        "tasa_a": 0.9852941176470589,
+        "tasa_b": 0.8676470588235294,
+        "margen": 0.13235294117647056,
+        "delta": 0.11764705882352944,
+        "rrr": 0.8888888888888893,
+        "ic_lo": 0.6923076923076922,
+        "ic_hi": 1.0,
+        "p": 0.0,
+        "umbral_rrr": 0.5,
+        "evaluable": true,
+        "RRR_apoyo": true,
+        "boot_validos": 9999
+      },
+      "por_modelo": {
+        "codex/gpt-6-luna": {
+          "tasa_a": 0.9705882352941176,
+          "tasa_b": 0.7352941176470589,
+          "margen": 0.2647058823529411,
+          "delta": 0.23529411764705876,
+          "rrr": 0.8888888888888888,
+          "ic_lo": 0.6923076923076922,
+          "ic_hi": 1.0,
+          "p": 0.0,
+          "umbral_rrr": 0.5,
+          "evaluable": true,
+          "RRR_apoyo": true,
+          "boot_validos": 9999
+        },
+        "copilot/auto": {
+          "tasa_a": 1.0,
+          "tasa_b": 1.0,
+          "margen": 0.0,
+          "delta": 0.0,
+          "rrr": null,
+          "ic_lo": null,
+          "ic_hi": null,
+          "p": null,
+          "umbral_rrr": 0.5,
+          "evaluable": false,
+          "RRR_apoyo": false,
+          "boot_validos": 0
+        }
+      },
+      "RRR_soporte_por_modelo": "parcial"
+    },
+    "C_ref-B_tok": {
+      "par": "C_ref-B_tok",
+      "umbral_rrr": 0.5,
+      "pooled": {
+        "tasa_a": 0.9852941176470589,
+        "tasa_b": 0.9264705882352942,
+        "margen": 0.07352941176470584,
+        "delta": 0.05882352941176472,
+        "rrr": 0.8000000000000006,
+        "ic_lo": 0.0,
+        "ic_hi": 1.0,
+        "p": 0.05285540704738761,
+        "umbral_rrr": 0.5,
+        "evaluable": true,
+        "RRR_apoyo": false,
+        "boot_validos": 9876
+      },
+      "modelo_efecto_fijo": {
+        "tasa_a": 0.9852941176470589,
+        "tasa_b": 0.9264705882352942,
+        "margen": 0.07352941176470584,
+        "delta": 0.05882352941176472,
+        "rrr": 0.8000000000000006,
+        "ic_lo": 0.0,
+        "ic_hi": 1.0,
+        "p": 0.05285540704738761,
+        "umbral_rrr": 0.5,
+        "evaluable": true,
+        "RRR_apoyo": false,
+        "boot_validos": 9876
+      },
+      "por_modelo": {
+        "codex/gpt-6-luna": {
+          "tasa_a": 0.9705882352941176,
+          "tasa_b": 0.9117647058823529,
+          "margen": 0.08823529411764708,
+          "delta": 0.05882352941176472,
+          "rrr": 0.6666666666666666,
+          "ic_lo": 0.0,
+          "ic_hi": 1.0,
+          "p": 0.17625637290604515,
+          "umbral_rrr": 0.5,
+          "evaluable": true,
+          "RRR_apoyo": false,
+          "boot_validos": 9611
+        },
+        "copilot/auto": {
+          "tasa_a": 1.0,
+          "tasa_b": 0.9411764705882353,
+          "margen": 0.05882352941176472,
+          "delta": 0.05882352941176472,
+          "rrr": 1.0,
+          "ic_lo": 1.0,
+          "ic_hi": 1.0,
+          "p": 0.0,
+          "umbral_rrr": 0.5,
+          "evaluable": true,
+          "RRR_apoyo": true,
+          "boot_validos": 8860
+        }
+      },
+      "RRR_soporte_por_modelo": "parcial"
+    },
+    "C_spec-A": {
+      "par": "C_spec-A",
+      "umbral_rrr": 0.5,
+      "pooled": {
+        "tasa_a": 0.9852941176470589,
+        "tasa_b": 0.8676470588235294,
+        "margen": 0.13235294117647056,
+        "delta": 0.11764705882352944,
+        "rrr": 0.8888888888888893,
+        "ic_lo": 0.5,
+        "ic_hi": 1.0,
+        "p": 0.015642234031886092,
+        "umbral_rrr": 0.5,
+        "evaluable": true,
+        "RRR_apoyo": true,
+        "boot_validos": 9973
+      },
+      "modelo_efecto_fijo": {
+        "tasa_a": 0.9852941176470589,
+        "tasa_b": 0.8676470588235294,
+        "margen": 0.13235294117647056,
+        "delta": 0.11764705882352944,
+        "rrr": 0.8888888888888893,
+        "ic_lo": 0.5,
+        "ic_hi": 1.0,
+        "p": 0.015642234031886092,
+        "umbral_rrr": 0.5,
+        "evaluable": true,
+        "RRR_apoyo": true,
+        "boot_validos": 9973
+      },
+      "por_modelo": {
+        "codex/gpt-6-luna": {
+          "tasa_a": 0.9705882352941176,
+          "tasa_b": 0.7647058823529411,
+          "margen": 0.23529411764705888,
+          "delta": 0.20588235294117652,
+          "rrr": 0.875,
+          "ic_lo": 0.5,
+          "ic_hi": 1.0,
+          "p": 0.015642234031886092,
+          "umbral_rrr": 0.5,
+          "evaluable": true,
+          "RRR_apoyo": true,
+          "boot_validos": 9973
+        },
+        "copilot/auto": {
+          "tasa_a": 1.0,
+          "tasa_b": 0.9705882352941176,
+          "margen": 0.02941176470588236,
+          "delta": 0.02941176470588236,
+          "rrr": 1.0,
+          "ic_lo": 1.0,
+          "ic_hi": 1.0,
+          "p": 0.0,
+          "umbral_rrr": 0.5,
+          "evaluable": true,
+          "RRR_apoyo": true,
+          "boot_validos": 6393
+        }
+      },
+      "RRR_soporte_por_modelo": "fuerte"
+    },
+    "C_ref-C_spec": {
+      "par": "C_ref-C_spec",
+      "umbral_rrr": 0.5,
+      "pooled": {
+        "tasa_a": 0.9852941176470589,
+        "tasa_b": 0.9852941176470589,
+        "margen": 0.014705882352941124,
+        "delta": 0.0,
+        "rrr": 0.0,
+        "ic_lo": 0.0,
+        "ic_hi": 0.0,
+        "p": 1.0,
+        "umbral_rrr": 0.5,
+        "evaluable": true,
+        "RRR_apoyo": false,
+        "boot_validos": 6472
+      },
+      "modelo_efecto_fijo": {
+        "tasa_a": 0.9852941176470589,
+        "tasa_b": 0.9852941176470589,
+        "margen": 0.014705882352941124,
+        "delta": 0.0,
+        "rrr": 0.0,
+        "ic_lo": 0.0,
+        "ic_hi": 0.0,
+        "p": 1.0,
+        "umbral_rrr": 0.5,
+        "evaluable": true,
+        "RRR_apoyo": false,
+        "boot_validos": 6472
+      },
+      "por_modelo": {
+        "codex/gpt-6-luna": {
+          "tasa_a": 0.9705882352941176,
+          "tasa_b": 0.9705882352941176,
+          "margen": 0.02941176470588236,
+          "delta": 0.0,
+          "rrr": 0.0,
+          "ic_lo": 0.0,
+          "ic_hi": 0.0,
+          "p": 1.0,
+          "umbral_rrr": 0.5,
+          "evaluable": true,
+          "RRR_apoyo": false,
+          "boot_validos": 6472
+        },
+        "copilot/auto": {
+          "tasa_a": 1.0,
+          "tasa_b": 1.0,
+          "margen": 0.0,
+          "delta": 0.0,
+          "rrr": null,
+          "ic_lo": null,
+          "ic_hi": null,
+          "p": null,
+          "umbral_rrr": 0.5,
+          "evaluable": false,
+          "RRR_apoyo": false,
+          "boot_validos": 0
+        }
+      },
+      "RRR_soporte_por_modelo": "no apoyada"
+    },
+    "B_tok-B": {
+      "par": "B_tok-B",
+      "umbral_rrr": 0.5,
+      "pooled": {
+        "tasa_a": 0.9264705882352942,
+        "tasa_b": 0.8676470588235294,
+        "margen": 0.13235294117647056,
+        "delta": 0.05882352941176472,
+        "rrr": 0.44444444444444464,
+        "ic_lo": -0.14285714285714346,
+        "ic_hi": 0.8571428571428577,
+        "p": 0.16283256651330266,
+        "umbral_rrr": 0.5,
+        "evaluable": true,
+        "RRR_apoyo": false,
+        "boot_validos": 9998
+      },
+      "modelo_efecto_fijo": {
+        "tasa_a": 0.9264705882352942,
+        "tasa_b": 0.8676470588235294,
+        "margen": 0.13235294117647056,
+        "delta": 0.05882352941176472,
+        "rrr": 0.44444444444444464,
+        "ic_lo": -0.14285714285714224,
+        "ic_hi": 0.8571428571428578,
+        "p": 0.16283256651330266,
+        "umbral_rrr": 0.5,
+        "evaluable": true,
+        "RRR_apoyo": false,
+        "boot_validos": 9998
+      },
+      "por_modelo": {
+        "codex/gpt-6-luna": {
+          "tasa_a": 0.9117647058823529,
+          "tasa_b": 0.7352941176470589,
+          "margen": 0.2647058823529411,
+          "delta": 0.17647058823529405,
+          "rrr": 0.6666666666666665,
+          "ic_lo": 0.3333333333333333,
+          "ic_hi": 1.0,
+          "p": 0.004600920184036807,
+          "umbral_rrr": 0.5,
+          "evaluable": true,
+          "RRR_apoyo": true,
+          "boot_validos": 9998
+        },
+        "copilot/auto": {
+          "tasa_a": 0.9411764705882353,
+          "tasa_b": 1.0,
+          "margen": 0.0,
+          "delta": -0.05882352941176472,
+          "rrr": null,
+          "ic_lo": null,
+          "ic_hi": null,
+          "p": null,
+          "umbral_rrr": 0.5,
+          "evaluable": false,
+          "RRR_apoyo": false,
+          "boot_validos": 0
+        }
+      },
+      "RRR_soporte_por_modelo": "parcial"
+    }
+  },
+  "diagnostico_pass_k": {
+    "k_objetivo": 4,
+    "condiciones": [
+      "A",
+      "B",
+      "B_tok",
+      "C_spec",
+      "C_ref"
+    ],
+    "pares_evaluados": [
+      "C_spec-B_tok",
+      "C_spec-A",
+      "C_ref-B_tok",
+      "C_ref-A",
+      "C_spec-B"
+    ],
+    "por_ambito": {
+      "codex/gpt-6-luna": {
+        "condiciones": {
+          "A": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 2,
+            "n_por_tarea_max": 2,
+            "k_evaluado": 2,
+            "pass_1": 0.7647058823529411,
+            "pass_2": 0.8235294117647058,
+            "pass_k": 0.8235294117647058,
+            "resueltas_al_menos_una": 14,
+            "tasa_cobertura": 0.8235294117647058,
+            "resueltas_todas": 12,
+            "tasa_consistencia_total": 0.7058823529411765,
+            "parciales": 2,
+            "fallo_total_n": 3,
+            "tareas_fallo_total": [
+              "K2",
+              "K5",
+              "M4"
+            ],
+            "detalle_fallo_total": [
+              {
+                "tarea": "K2",
+                "categoria": "algoritmos_avanzados",
+                "criterio": "distribucion",
+                "n_episodios": 2,
+                "truncados": 0,
+                "iteraciones_media": 1.0
+              },
+              {
+                "tarea": "K5",
+                "categoria": "algoritmos_avanzados",
+                "criterio": "distribucion",
+                "n_episodios": 2,
+                "truncados": 0,
+                "iteraciones_media": 1.0
+              },
+              {
+                "tarea": "M4",
+                "categoria": "primitivas_v2",
+                "criterio": "primitiva",
+                "n_episodios": 2,
+                "truncados": 0,
+                "iteraciones_media": 1.0
+              }
+            ],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          },
+          "B": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 2,
+            "n_por_tarea_max": 2,
+            "k_evaluado": 2,
+            "pass_1": 0.7352941176470589,
+            "pass_2": 0.8823529411764706,
+            "pass_k": 0.8823529411764706,
+            "resueltas_al_menos_una": 15,
+            "tasa_cobertura": 0.8823529411764706,
+            "resueltas_todas": 10,
+            "tasa_consistencia_total": 0.5882352941176471,
+            "parciales": 5,
+            "fallo_total_n": 2,
+            "tareas_fallo_total": [
+              "K4",
+              "K5"
+            ],
+            "detalle_fallo_total": [
+              {
+                "tarea": "K4",
+                "categoria": "algoritmos_avanzados",
+                "criterio": "distribucion",
+                "n_episodios": 2,
+                "truncados": 0,
+                "iteraciones_media": 1.0
+              },
+              {
+                "tarea": "K5",
+                "categoria": "algoritmos_avanzados",
+                "criterio": "distribucion",
+                "n_episodios": 2,
+                "truncados": 0,
+                "iteraciones_media": 1.0
+              }
+            ],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          },
+          "B_tok": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 2,
+            "n_por_tarea_max": 2,
+            "k_evaluado": 2,
+            "pass_1": 0.9117647058823529,
+            "pass_2": 1.0,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 14,
+            "tasa_consistencia_total": 0.8235294117647058,
+            "parciales": 3,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          },
+          "C_spec": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 2,
+            "n_por_tarea_max": 2,
+            "k_evaluado": 2,
+            "pass_1": 0.9705882352941176,
+            "pass_2": 1.0,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 16,
+            "tasa_consistencia_total": 0.9411764705882353,
+            "parciales": 1,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          },
+          "C_ref": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 2,
+            "n_por_tarea_max": 2,
+            "k_evaluado": 2,
+            "pass_1": 0.9705882352941176,
+            "pass_2": 1.0,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 16,
+            "tasa_consistencia_total": 0.9411764705882353,
+            "parciales": 1,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          }
+        },
+        "comparaciones": {
+          "C_spec-B_tok": {
+            "tratamiento": "C_spec",
+            "linea_base": "B_tok",
+            "k_evaluado": 2,
+            "delta_pass_1": 0.058823529411764705,
+            "delta_pass_k": 0.0,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 0,
+            "delta_resueltas_todas": 2,
+            "tareas_nueva_cobertura": [],
+            "n_tareas_nueva_cobertura": 0,
+            "contribucion_pass_k_nueva_cobertura": 0.0,
+            "tareas_concentracion": [
+              "K2",
+              "K3"
+            ],
+            "n_tareas_concentracion": 2,
+            "aciertos_concentrados": 2,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          },
+          "C_spec-A": {
+            "tratamiento": "C_spec",
+            "linea_base": "A",
+            "k_evaluado": 2,
+            "delta_pass_1": 0.20588235294117646,
+            "delta_pass_k": 0.17647058823529413,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 3,
+            "delta_resueltas_todas": 4,
+            "tareas_nueva_cobertura": [
+              "K2",
+              "K5",
+              "M4"
+            ],
+            "n_tareas_nueva_cobertura": 3,
+            "contribucion_pass_k_nueva_cobertura": 0.1764705882352941,
+            "tareas_concentracion": [
+              "L2"
+            ],
+            "n_tareas_concentracion": 1,
+            "aciertos_concentrados": 1,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          },
+          "C_ref-B_tok": {
+            "tratamiento": "C_ref",
+            "linea_base": "B_tok",
+            "k_evaluado": 2,
+            "delta_pass_1": 0.058823529411764705,
+            "delta_pass_k": 0.0,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 0,
+            "delta_resueltas_todas": 2,
+            "tareas_nueva_cobertura": [],
+            "n_tareas_nueva_cobertura": 0,
+            "contribucion_pass_k_nueva_cobertura": 0.0,
+            "tareas_concentracion": [
+              "K2",
+              "K3"
+            ],
+            "n_tareas_concentracion": 2,
+            "aciertos_concentrados": 2,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          },
+          "C_ref-A": {
+            "tratamiento": "C_ref",
+            "linea_base": "A",
+            "k_evaluado": 2,
+            "delta_pass_1": 0.20588235294117646,
+            "delta_pass_k": 0.17647058823529413,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 3,
+            "delta_resueltas_todas": 4,
+            "tareas_nueva_cobertura": [
+              "K2",
+              "K5",
+              "M4"
+            ],
+            "n_tareas_nueva_cobertura": 3,
+            "contribucion_pass_k_nueva_cobertura": 0.1764705882352941,
+            "tareas_concentracion": [
+              "L2"
+            ],
+            "n_tareas_concentracion": 1,
+            "aciertos_concentrados": 1,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          },
+          "C_spec-B": {
+            "tratamiento": "C_spec",
+            "linea_base": "B",
+            "k_evaluado": 2,
+            "delta_pass_1": 0.23529411764705882,
+            "delta_pass_k": 0.11764705882352941,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 2,
+            "delta_resueltas_todas": 6,
+            "tareas_nueva_cobertura": [
+              "K4",
+              "K5"
+            ],
+            "n_tareas_nueva_cobertura": 2,
+            "contribucion_pass_k_nueva_cobertura": 0.11764705882352941,
+            "tareas_concentracion": [
+              "K1",
+              "K2",
+              "K3",
+              "L2",
+              "M3"
+            ],
+            "n_tareas_concentracion": 5,
+            "aciertos_concentrados": 5,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          }
+        }
+      },
+      "copilot/auto": {
+        "condiciones": {
+          "A": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 2,
+            "n_por_tarea_max": 2,
+            "k_evaluado": 2,
+            "pass_1": 0.9705882352941176,
+            "pass_2": 1.0,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 16,
+            "tasa_consistencia_total": 0.9411764705882353,
+            "parciales": 1,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          },
+          "B": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 2,
+            "n_por_tarea_max": 2,
+            "k_evaluado": 2,
+            "pass_1": 1.0,
+            "pass_2": 1.0,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 17,
+            "tasa_consistencia_total": 1.0,
+            "parciales": 0,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          },
+          "B_tok": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 2,
+            "n_por_tarea_max": 2,
+            "k_evaluado": 2,
+            "pass_1": 0.9411764705882353,
+            "pass_2": 1.0,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 15,
+            "tasa_consistencia_total": 0.8823529411764706,
+            "parciales": 2,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          },
+          "C_spec": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 2,
+            "n_por_tarea_max": 2,
+            "k_evaluado": 2,
+            "pass_1": 1.0,
+            "pass_2": 1.0,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 17,
+            "tasa_consistencia_total": 1.0,
+            "parciales": 0,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          },
+          "C_ref": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 2,
+            "n_por_tarea_max": 2,
+            "k_evaluado": 2,
+            "pass_1": 1.0,
+            "pass_2": 1.0,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 17,
+            "tasa_consistencia_total": 1.0,
+            "parciales": 0,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          }
+        },
+        "comparaciones": {
+          "C_spec-B_tok": {
+            "tratamiento": "C_spec",
+            "linea_base": "B_tok",
+            "k_evaluado": 2,
+            "delta_pass_1": 0.058823529411764705,
+            "delta_pass_k": 0.0,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 0,
+            "delta_resueltas_todas": 2,
+            "tareas_nueva_cobertura": [],
+            "n_tareas_nueva_cobertura": 0,
+            "contribucion_pass_k_nueva_cobertura": 0.0,
+            "tareas_concentracion": [
+              "K2",
+              "M3"
+            ],
+            "n_tareas_concentracion": 2,
+            "aciertos_concentrados": 2,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          },
+          "C_spec-A": {
+            "tratamiento": "C_spec",
+            "linea_base": "A",
+            "k_evaluado": 2,
+            "delta_pass_1": 0.029411764705882353,
+            "delta_pass_k": 0.0,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 0,
+            "delta_resueltas_todas": 1,
+            "tareas_nueva_cobertura": [],
+            "n_tareas_nueva_cobertura": 0,
+            "contribucion_pass_k_nueva_cobertura": 0.0,
+            "tareas_concentracion": [
+              "K2"
+            ],
+            "n_tareas_concentracion": 1,
+            "aciertos_concentrados": 1,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          },
+          "C_ref-B_tok": {
+            "tratamiento": "C_ref",
+            "linea_base": "B_tok",
+            "k_evaluado": 2,
+            "delta_pass_1": 0.058823529411764705,
+            "delta_pass_k": 0.0,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 0,
+            "delta_resueltas_todas": 2,
+            "tareas_nueva_cobertura": [],
+            "n_tareas_nueva_cobertura": 0,
+            "contribucion_pass_k_nueva_cobertura": 0.0,
+            "tareas_concentracion": [
+              "K2",
+              "M3"
+            ],
+            "n_tareas_concentracion": 2,
+            "aciertos_concentrados": 2,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          },
+          "C_ref-A": {
+            "tratamiento": "C_ref",
+            "linea_base": "A",
+            "k_evaluado": 2,
+            "delta_pass_1": 0.029411764705882353,
+            "delta_pass_k": 0.0,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 0,
+            "delta_resueltas_todas": 1,
+            "tareas_nueva_cobertura": [],
+            "n_tareas_nueva_cobertura": 0,
+            "contribucion_pass_k_nueva_cobertura": 0.0,
+            "tareas_concentracion": [
+              "K2"
+            ],
+            "n_tareas_concentracion": 1,
+            "aciertos_concentrados": 1,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          },
+          "C_spec-B": {
+            "tratamiento": "C_spec",
+            "linea_base": "B",
+            "k_evaluado": 2,
+            "delta_pass_1": 0.0,
+            "delta_pass_k": 0.0,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 0,
+            "delta_resueltas_todas": 0,
+            "tareas_nueva_cobertura": [],
+            "n_tareas_nueva_cobertura": 0,
+            "contribucion_pass_k_nueva_cobertura": 0.0,
+            "tareas_concentracion": [],
+            "n_tareas_concentracion": 0,
+            "aciertos_concentrados": 0,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          }
+        }
+      },
+      "agregado": {
+        "condiciones": {
+          "A": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 4,
+            "n_por_tarea_max": 4,
+            "k_evaluado": 4,
+            "pass_1": 0.8676470588235294,
+            "pass_2": 0.9509803921568628,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 12,
+            "tasa_consistencia_total": 0.7058823529411765,
+            "parciales": 5,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          },
+          "B": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 4,
+            "n_por_tarea_max": 4,
+            "k_evaluado": 4,
+            "pass_1": 0.8676470588235294,
+            "pass_2": 0.9803921568627452,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 10,
+            "tasa_consistencia_total": 0.5882352941176471,
+            "parciales": 7,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          },
+          "B_tok": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 4,
+            "n_por_tarea_max": 4,
+            "k_evaluado": 4,
+            "pass_1": 0.9264705882352942,
+            "pass_2": 0.9901960784313727,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 13,
+            "tasa_consistencia_total": 0.7647058823529411,
+            "parciales": 4,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          },
+          "C_spec": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 4,
+            "n_por_tarea_max": 4,
+            "k_evaluado": 4,
+            "pass_1": 0.9852941176470589,
+            "pass_2": 1.0,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 16,
+            "tasa_consistencia_total": 0.9411764705882353,
+            "parciales": 1,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          },
+          "C_ref": {
+            "n_tareas": 17,
+            "n_por_tarea_min": 4,
+            "n_por_tarea_max": 4,
+            "k_evaluado": 4,
+            "pass_1": 0.9852941176470589,
+            "pass_2": 1.0,
+            "pass_k": 1.0,
+            "resueltas_al_menos_una": 17,
+            "tasa_cobertura": 1.0,
+            "resueltas_todas": 16,
+            "tasa_consistencia_total": 0.9411764705882353,
+            "parciales": 1,
+            "fallo_total_n": 0,
+            "tareas_fallo_total": [],
+            "detalle_fallo_total": [],
+            "episodios_truncados": 0,
+            "tareas_con_truncados": []
+          }
+        },
+        "comparaciones": {
+          "C_spec-B_tok": {
+            "tratamiento": "C_spec",
+            "linea_base": "B_tok",
+            "k_evaluado": 4,
+            "delta_pass_1": 0.058823529411764705,
+            "delta_pass_k": 0.0,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 0,
+            "delta_resueltas_todas": 3,
+            "tareas_nueva_cobertura": [],
+            "n_tareas_nueva_cobertura": 0,
+            "contribucion_pass_k_nueva_cobertura": 0.0,
+            "tareas_concentracion": [
+              "K2",
+              "K3",
+              "M3"
+            ],
+            "n_tareas_concentracion": 3,
+            "aciertos_concentrados": 4,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          },
+          "C_spec-A": {
+            "tratamiento": "C_spec",
+            "linea_base": "A",
+            "k_evaluado": 4,
+            "delta_pass_1": 0.11764705882352941,
+            "delta_pass_k": 0.0,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 0,
+            "delta_resueltas_todas": 4,
+            "tareas_nueva_cobertura": [],
+            "n_tareas_nueva_cobertura": 0,
+            "contribucion_pass_k_nueva_cobertura": 0.0,
+            "tareas_concentracion": [
+              "K2",
+              "K5",
+              "L2",
+              "M4"
+            ],
+            "n_tareas_concentracion": 4,
+            "aciertos_concentrados": 8,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          },
+          "C_ref-B_tok": {
+            "tratamiento": "C_ref",
+            "linea_base": "B_tok",
+            "k_evaluado": 4,
+            "delta_pass_1": 0.058823529411764705,
+            "delta_pass_k": 0.0,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 0,
+            "delta_resueltas_todas": 3,
+            "tareas_nueva_cobertura": [],
+            "n_tareas_nueva_cobertura": 0,
+            "contribucion_pass_k_nueva_cobertura": 0.0,
+            "tareas_concentracion": [
+              "K2",
+              "K3",
+              "M3"
+            ],
+            "n_tareas_concentracion": 3,
+            "aciertos_concentrados": 4,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          },
+          "C_ref-A": {
+            "tratamiento": "C_ref",
+            "linea_base": "A",
+            "k_evaluado": 4,
+            "delta_pass_1": 0.11764705882352941,
+            "delta_pass_k": 0.0,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 0,
+            "delta_resueltas_todas": 4,
+            "tareas_nueva_cobertura": [],
+            "n_tareas_nueva_cobertura": 0,
+            "contribucion_pass_k_nueva_cobertura": 0.0,
+            "tareas_concentracion": [
+              "K2",
+              "K5",
+              "L2",
+              "M4"
+            ],
+            "n_tareas_concentracion": 4,
+            "aciertos_concentrados": 8,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          },
+          "C_spec-B": {
+            "tratamiento": "C_spec",
+            "linea_base": "B",
+            "k_evaluado": 4,
+            "delta_pass_1": 0.11764705882352941,
+            "delta_pass_k": 0.0,
+            "inversion_pass_k": false,
+            "delta_cobertura_ge_1": 0,
+            "delta_resueltas_todas": 6,
+            "tareas_nueva_cobertura": [],
+            "n_tareas_nueva_cobertura": 0,
+            "contribucion_pass_k_nueva_cobertura": 0.0,
+            "tareas_concentracion": [
+              "K1",
+              "K2",
+              "K3",
+              "K4",
+              "K5",
+              "L2",
+              "M3"
+            ],
+            "n_tareas_concentracion": 7,
+            "aciertos_concentrados": 8,
+            "contribucion_pass_k_concentracion": 0.0,
+            "tareas_perdida_cobertura": [],
+            "n_tareas_perdida_cobertura": 0,
+            "contribucion_pass_k_perdida_cobertura": 0.0,
+            "tareas_regresion_parcial": [],
+            "n_tareas_regresion_parcial": 0,
+            "tareas_regresion_con_truncados": [],
+            "contribucion_pass_k_regresion_parcial": 0.0,
+            "contribucion_pass_k_empate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "complementarias": {
+    "condiciones": [
+      "A",
+      "B",
+      "B_tok",
+      "C_spec",
+      "C_ref"
+    ],
+    "pass_k": {
+      "codex/gpt-6-luna|A|1": {
+        "media": 0.7647058823529411,
+        "ic_lo": 0.5588235294117647,
+        "ic_hi": 0.9411764705882353
+      },
+      "codex/gpt-6-luna|A|2": {
+        "media": 0.8235294117647058,
+        "ic_lo": 0.6470588235294118,
+        "ic_hi": 1.0
+      },
+      "codex/gpt-6-luna|B|1": {
+        "media": 0.7352941176470589,
+        "ic_lo": 0.5588235294117647,
+        "ic_hi": 0.8823529411764706
+      },
+      "codex/gpt-6-luna|B|2": {
+        "media": 0.8823529411764706,
+        "ic_lo": 0.7058823529411765,
+        "ic_hi": 1.0
+      },
+      "codex/gpt-6-luna|B_tok|1": {
+        "media": 0.9117647058823529,
+        "ic_lo": 0.8235294117647058,
+        "ic_hi": 1.0
+      },
+      "codex/gpt-6-luna|B_tok|2": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "codex/gpt-6-luna|C_spec|1": {
+        "media": 0.9705882352941176,
+        "ic_lo": 0.9117647058823529,
+        "ic_hi": 1.0
+      },
+      "codex/gpt-6-luna|C_spec|2": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "codex/gpt-6-luna|C_ref|1": {
+        "media": 0.9705882352941176,
+        "ic_lo": 0.9117647058823529,
+        "ic_hi": 1.0
+      },
+      "codex/gpt-6-luna|C_ref|2": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "copilot/auto|A|1": {
+        "media": 0.9705882352941176,
+        "ic_lo": 0.9117647058823529,
+        "ic_hi": 1.0
+      },
+      "copilot/auto|A|2": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "copilot/auto|B|1": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "copilot/auto|B|2": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "copilot/auto|B_tok|1": {
+        "media": 0.9411764705882353,
+        "ic_lo": 0.8529411764705882,
+        "ic_hi": 1.0
+      },
+      "copilot/auto|B_tok|2": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "copilot/auto|C_spec|1": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "copilot/auto|C_spec|2": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "copilot/auto|C_ref|1": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "copilot/auto|C_ref|2": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "agregado|A|1": {
+        "media": 0.8676470588235294,
+        "ic_lo": 0.75,
+        "ic_hi": 0.9705882352941176
+      },
+      "agregado|A|2": {
+        "media": 0.9509803921568628,
+        "ic_lo": 0.8823529411764706,
+        "ic_hi": 1.0
+      },
+      "agregado|A|4": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "agregado|B|1": {
+        "media": 0.8676470588235294,
+        "ic_lo": 0.7794117647058824,
+        "ic_hi": 0.9411764705882353
+      },
+      "agregado|B|2": {
+        "media": 0.9803921568627452,
+        "ic_lo": 0.9509803921568628,
+        "ic_hi": 1.0
+      },
+      "agregado|B|4": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "agregado|B_tok|1": {
+        "media": 0.9264705882352942,
+        "ic_lo": 0.8529411764705882,
+        "ic_hi": 0.9852941176470589
+      },
+      "agregado|B_tok|2": {
+        "media": 0.9901960784313727,
+        "ic_lo": 0.9705882352941176,
+        "ic_hi": 1.0
+      },
+      "agregado|B_tok|4": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "agregado|C_spec|1": {
+        "media": 0.9852941176470589,
+        "ic_lo": 0.9558823529411765,
+        "ic_hi": 1.0
+      },
+      "agregado|C_spec|2": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "agregado|C_spec|4": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "agregado|C_ref|1": {
+        "media": 0.9852941176470589,
+        "ic_lo": 0.9558823529411765,
+        "ic_hi": 1.0
+      },
+      "agregado|C_ref|2": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      },
+      "agregado|C_ref|4": {
+        "media": 1.0,
+        "ic_lo": 1.0,
+        "ic_hi": 1.0
+      }
+    },
+    "iteraciones": {
+      "codex/gpt-6-luna|A": {
+        "media": 1.0,
+        "maximo": 1,
+        "episodios_con_reintento": 0,
+        "n": 34,
+        "llamadas": 34
+      },
+      "codex/gpt-6-luna|B": {
+        "media": 1.088235294117647,
+        "maximo": 3,
+        "episodios_con_reintento": 2,
+        "n": 34,
+        "llamadas": 37
+      },
+      "codex/gpt-6-luna|B_tok": {
+        "media": 2.7058823529411766,
+        "maximo": 5,
+        "episodios_con_reintento": 34,
+        "n": 34,
+        "llamadas": 92
+      },
+      "codex/gpt-6-luna|C_spec": {
+        "media": 1.2647058823529411,
+        "maximo": 5,
+        "episodios_con_reintento": 4,
+        "n": 34,
+        "llamadas": 43
+      },
+      "codex/gpt-6-luna|C_ref": {
+        "media": 1.4411764705882353,
+        "maximo": 5,
+        "episodios_con_reintento": 9,
+        "n": 34,
+        "llamadas": 49
+      },
+      "copilot/auto|A": {
+        "media": 1.0,
+        "maximo": 1,
+        "episodios_con_reintento": 0,
+        "n": 34,
+        "llamadas": 34
+      },
+      "copilot/auto|B": {
+        "media": 1.0,
+        "maximo": 1,
+        "episodios_con_reintento": 0,
+        "n": 34,
+        "llamadas": 34
+      },
+      "copilot/auto|B_tok": {
+        "media": 2.0294117647058822,
+        "maximo": 3,
+        "episodios_con_reintento": 34,
+        "n": 34,
+        "llamadas": 69
+      },
+      "copilot/auto|C_spec": {
+        "media": 1.1176470588235294,
+        "maximo": 2,
+        "episodios_con_reintento": 4,
+        "n": 34,
+        "llamadas": 38
+      },
+      "copilot/auto|C_ref": {
+        "media": 1.0,
+        "maximo": 1,
+        "episodios_con_reintento": 0,
+        "n": 34,
+        "llamadas": 34
+      }
+    },
+    "tokens": {
+      "A|entrada": {
+        "mediana": 21620.5,
+        "media": 21635.279411764706
+      },
+      "A|salida": {
+        "mediana": 225.0,
+        "media": 306.25
+      },
+      "A|razonamiento": {
+        "mediana": 35.0,
+        "media": 159.85294117647058
+      },
+      "A|total": {
+        "mediana": 23573.0,
+        "media": 22101.382352941175
+      },
+      "B|entrada": {
+        "mediana": 21611.5,
+        "media": 23409.470588235294
+      },
+      "B|salida": {
+        "mediana": 221.0,
+        "media": 309.75
+      },
+      "B|razonamiento": {
+        "mediana": 28.0,
+        "media": 155.91176470588235
+      },
+      "B|total": {
+        "mediana": 23558.5,
+        "media": 23875.132352941175
+      },
+      "B_tok|entrada": {
+        "mediana": 45241.5,
+        "media": 57800.367647058825
+      },
+      "B_tok|salida": {
+        "mediana": 367.0,
+        "media": 578.2794117647059
+      },
+      "B_tok|razonamiento": {
+        "mediana": 118.5,
+        "media": 324.72058823529414
+      },
+      "B_tok|total": {
+        "mediana": 48579.0,
+        "media": 58703.367647058825
+      },
+      "C_spec|entrada": {
+        "mediana": 23414.0,
+        "media": 27170.191176470587
+      },
+      "C_spec|salida": {
+        "mediana": 241.5,
+        "media": 492.30882352941177
+      },
+      "C_spec|razonamiento": {
+        "mediana": 33.0,
+        "media": 307.9264705882353
+      },
+      "C_spec|total": {
+        "mediana": 28735.5,
+        "media": 27970.426470588234
+      },
+      "C_ref|entrada": {
+        "mediana": 21611.0,
+        "media": 30509.147058823528
+      },
+      "C_ref|salida": {
+        "mediana": 242.5,
+        "media": 392.6764705882353
+      },
+      "C_ref|razonamiento": {
+        "mediana": 40.5,
+        "media": 203.88235294117646
+      },
+      "C_ref|total": {
+        "mediana": 25685.5,
+        "media": 31105.70588235294
+      }
+    },
+    "costo": {
+      "A": {
+        "coste_usd": 0.0,
+        "resueltas": 59,
+        "usd_por_resuelta": 0.0
+      },
+      "B": {
+        "coste_usd": 0.0,
+        "resueltas": 59,
+        "usd_por_resuelta": 0.0
+      },
+      "B_tok": {
+        "coste_usd": 0.0,
+        "resueltas": 63,
+        "usd_por_resuelta": 0.0
+      },
+      "C_spec": {
+        "coste_usd": 0.0,
+        "resueltas": 67,
+        "usd_por_resuelta": 0.0
+      },
+      "C_ref": {
+        "coste_usd": 0.0,
+        "resueltas": 67,
+        "usd_por_resuelta": 0.0
+      }
+    },
+    "llamadas_consistentes": true,
+    "llamadas_total": 464
+  }
+}

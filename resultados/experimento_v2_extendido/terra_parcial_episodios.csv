@@ -1,0 +1,6 @@
+tarea,categoria,tamano,criterio,condicion,modelo,repeticion,iteraciones,resuelta_bucle,resuelta_heldout,truncado,tokens_total,coste_usd,detalle_heldout,resuelta_spec,resuelta_ref,latencia_ms_total
+K1,algoritmos_avanzados,M,distribucion,B,codex/gpt-5.6-terra,0,1,1,1,0,40229,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,11715.054
+K1,algoritmos_avanzados,M,distribucion,A,codex/gpt-5.6-terra,0,1,0,1,0,40732,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,17303.426
+K1,algoritmos_avanzados,M,distribucion,C_spec,codex/gpt-5.6-terra,0,1,1,1,0,40807,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,18821.464
+K1,algoritmos_avanzados,M,distribucion,C_ref,codex/gpt-5.6-terra,0,1,1,1,0,40952,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,21278.912
+K2,algoritmos_avanzados,M,distribucion,A,codex/gpt-5.6-terra,0,1,0,0,0,41189,0.0,"chi2 = 2590441.852, p = 0, alpha = 0.01",0,0,23040.308

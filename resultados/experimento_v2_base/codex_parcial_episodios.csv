@@ -1,0 +1,86 @@
+tarea,categoria,tamano,criterio,condicion,modelo,repeticion,iteraciones,resuelta_bucle,resuelta_heldout,truncado,tokens_total,coste_usd,detalle_heldout,resuelta_spec,resuelta_ref,latencia_ms_total
+A1,bell_ghz,S,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,39967,0.0,"chi2 = 0.016, p = 0.901, alpha = 0.01",1,1,5799.934
+A1,bell_ghz,S,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,39963,0.0,"chi2 = 0.016, p = 0.901, alpha = 0.01",1,1,6381.257
+A1,bell_ghz,S,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,39874,0.0,"chi2 = 0.016, p = 0.901, alpha = 0.01",1,1,6306.662
+A2,bell_ghz,S,distribucion,A,codex/gpt-6-luna,0,1,0,0,0,39966,0.0,"estado con probabilidad esperada nula observado: 16384 conteos (00=8200, 11=8184)",0,0,8377.675
+A1,bell_ghz,S,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,39967,0.0,"chi2 = 0.016, p = 0.901, alpha = 0.01",1,1,6000.5
+A1,bell_ghz,S,distribucion,B_tok,codex/gpt-6-luna,0,2,1,1,0,80018,0.0,"chi2 = 0.016, p = 0.901, alpha = 0.01",1,1,10857.971
+A2,bell_ghz,S,distribucion,B,codex/gpt-6-luna,0,1,1,0,0,39964,0.0,"estado con probabilidad esperada nula observado: 16384 conteos (00=8200, 11=8184)",0,0,6258.318
+A3,bell_ghz,M,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,39970,0.0,"chi2 = 0.129, p = 0.719, alpha = 0.01",1,1,6510.287
+A3,bell_ghz,M,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,39968,0.0,"chi2 = 0.129, p = 0.719, alpha = 0.01",1,1,9166.679
+A2,bell_ghz,S,distribucion,C_spec,codex/gpt-6-luna,0,2,1,1,0,79954,0.0,"chi2 = 0.016, p = 0.901, alpha = 0.01",1,1,11128.187
+A2,bell_ghz,S,distribucion,B_tok,codex/gpt-6-luna,0,2,1,0,0,80016,0.0,"estado con probabilidad esperada nula observado: 16384 conteos (00=8200, 11=8184)",0,0,13156.57
+A2,bell_ghz,S,distribucion,C_ref,codex/gpt-6-luna,0,2,1,1,0,80030,0.0,"chi2 = 0.016, p = 0.901, alpha = 0.01",1,1,11674.061
+A3,bell_ghz,M,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,39970,0.0,"chi2 = 0.129, p = 0.719, alpha = 0.01",1,1,5471.315
+A3,bell_ghz,M,distribucion,B_tok,codex/gpt-6-luna,0,2,1,1,0,80026,0.0,"chi2 = 0.129, p = 0.719, alpha = 0.01",1,1,10172.721
+A3,bell_ghz,M,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,39881,0.0,"chi2 = 0.129, p = 0.719, alpha = 0.01",1,1,8341.664
+A4,bell_ghz,M,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,39979,0.0,"chi2 = 0.969, p = 0.325, alpha = 0.01",1,1,5663.836
+A4,bell_ghz,M,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,39979,0.0,"chi2 = 0.969, p = 0.325, alpha = 0.01",1,1,5794.361
+A4,bell_ghz,M,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,39983,0.0,"chi2 = 0.969, p = 0.325, alpha = 0.01",1,1,5895.238
+A4,bell_ghz,M,distribucion,B_tok,codex/gpt-6-luna,0,2,1,1,0,80054,0.0,"chi2 = 0.969, p = 0.325, alpha = 0.01",1,1,10665.995
+A5,bell_ghz,L,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,39977,0.0,"chi2 = 0.035, p = 0.851, alpha = 0.01",1,1,5815.538
+A4,bell_ghz,M,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,39981,0.0,"chi2 = 0.969, p = 0.325, alpha = 0.01",1,1,8355.463
+A5,bell_ghz,L,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,39978,0.0,"chi2 = 0.035, p = 0.851, alpha = 0.01",1,1,8055.747
+A5,bell_ghz,L,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,39975,0.0,"chi2 = 0.035, p = 0.851, alpha = 0.01",1,1,6249.475
+A5,bell_ghz,L,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,39977,0.0,"chi2 = 0.035, p = 0.851, alpha = 0.01",1,1,6588.835
+A5,bell_ghz,L,distribucion,B_tok,codex/gpt-6-luna,0,2,1,1,0,80046,0.0,"chi2 = 0.035, p = 0.851, alpha = 0.01",1,1,11606.657
+B1,deutsch_jozsa,S,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,39913,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6906.59
+B1,deutsch_jozsa,S,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,40002,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,5842.201
+B1,deutsch_jozsa,S,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,40000,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,7044.19
+B2,deutsch_jozsa,S,distribucion,A,codex/gpt-6-luna,0,1,0,0,0,40010,0.0,"chi2 = 16384.000, p = 0, alpha = 0.01",1,0,6037.275
+B2,deutsch_jozsa,S,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,39985,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6171.509
+B1,deutsch_jozsa,S,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,40006,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,7640.537
+B2,deutsch_jozsa,S,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,39906,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,5896.903
+B3,deutsch_jozsa,M,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,39929,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6346.447
+B3,deutsch_jozsa,M,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,40017,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,8299.758
+B2,deutsch_jozsa,S,distribucion,C_spec,codex/gpt-6-luna,0,2,1,0,0,80103,0.0,"chi2 = 16384.000, p = 0, alpha = 0.01",1,0,12107.657
+B1,deutsch_jozsa,S,distribucion,B_tok,codex/gpt-6-luna,0,4,1,1,0,160618,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,24981.695
+B4,deutsch_jozsa,M,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,39980,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6326.748
+B3,deutsch_jozsa,M,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,39927,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,7468.32
+B4,deutsch_jozsa,M,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,39911,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,5428.141
+B3,deutsch_jozsa,M,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,40060,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,12154.245
+B3,deutsch_jozsa,M,distribucion,B_tok,codex/gpt-6-luna,0,3,1,1,0,120392,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,19382.607
+B2,deutsch_jozsa,S,distribucion,B_tok,codex/gpt-6-luna,0,5,1,0,0,200783,0.0,"chi2 = 16384.000, p = 0, alpha = 0.01",1,0,34431.966
+B5,deutsch_jozsa,L,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,40002,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6043.399
+B4,deutsch_jozsa,M,distribucion,C_spec,codex/gpt-6-luna,0,1,1,0,0,39954,0.0,"chi2 = 16384.000, p = 0, alpha = 0.01",1,0,6642.416
+B4,deutsch_jozsa,M,distribucion,B_tok,codex/gpt-6-luna,0,2,1,1,0,79955,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,10087.799
+B4,deutsch_jozsa,M,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,39886,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,8557.504
+B5,deutsch_jozsa,L,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,40054,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,8237.716
+B5,deutsch_jozsa,L,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,39934,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6016.44
+C1,bernstein_vazirani,S,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,40014,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6482.733
+B5,deutsch_jozsa,L,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,40068,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,7794.07
+C1,bernstein_vazirani,S,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,40061,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6600.51
+C1,bernstein_vazirani,S,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,40016,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6152.289
+C2,bernstein_vazirani,S,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,39989,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,5487.024
+C2,bernstein_vazirani,S,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,40002,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6332.972
+B5,deutsch_jozsa,L,distribucion,B_tok,codex/gpt-6-luna,0,3,1,1,0,120433,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,20614.759
+C1,bernstein_vazirani,S,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,40019,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,9410.004
+C2,bernstein_vazirani,S,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,39992,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,5762.754
+C2,bernstein_vazirani,S,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,39991,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,5584.321
+C1,bernstein_vazirani,S,distribucion,B_tok,codex/gpt-6-luna,0,3,1,1,0,120252,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,19367.628
+C3,bernstein_vazirani,M,distribucion,A,codex/gpt-6-luna,0,1,0,0,0,39971,0.0,"estado con probabilidad esperada nula observado: 16384 conteos (01011=8154, 11011=8230)",0,0,6603.467
+C3,bernstein_vazirani,M,distribucion,B,codex/gpt-6-luna,0,1,1,0,0,40026,0.0,"estado con probabilidad esperada nula observado: 16384 conteos (01011=8154, 11011=8230)",0,0,8761.258
+C3,bernstein_vazirani,M,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,40017,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6065.387
+C3,bernstein_vazirani,M,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,40035,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6109.332
+C4,bernstein_vazirani,M,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,39926,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6875.395
+C2,bernstein_vazirani,S,distribucion,B_tok,codex/gpt-6-luna,0,3,1,1,0,120136,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,20005.986
+C4,bernstein_vazirani,M,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,40041,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,7260.251
+C3,bernstein_vazirani,M,distribucion,B_tok,codex/gpt-6-luna,0,2,1,0,0,80026,0.0,"estado con probabilidad esperada nula observado: 16384 conteos (01011=8154, 11011=8230)",0,0,13009.917
+C4,bernstein_vazirani,M,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,40042,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6627.399
+C4,bernstein_vazirani,M,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,40055,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,7328.978
+C5,bernstein_vazirani,L,distribucion,A,codex/gpt-6-luna,0,1,0,0,0,40100,0.0,"estado con probabilidad esperada nula observado: 16384 conteos (01100110=8154, 11100110=8230)",0,0,8761.285
+C5,bernstein_vazirani,L,distribucion,B,codex/gpt-6-luna,0,1,1,0,0,40046,0.0,"estado con probabilidad esperada nula observado: 16384 conteos (01100110=8154, 11100110=8230)",0,0,6558.771
+C5,bernstein_vazirani,L,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,40033,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,6911.765
+C5,bernstein_vazirani,L,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,40090,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,7318.776
+D1,grover,S,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,39917,0.0,una sola casilla con masa esperada,1,1,6396.588
+C5,bernstein_vazirani,L,distribucion,B_tok,codex/gpt-6-luna,0,2,1,1,0,80187,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,15549.935
+D1,grover,S,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,40027,0.0,una sola casilla con masa esperada,1,1,7822.809
+D1,grover,S,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,40030,0.0,una sola casilla con masa esperada,1,1,7788.634
+C4,bernstein_vazirani,M,distribucion,B_tok,codex/gpt-6-luna,0,4,1,1,0,160840,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,29053.994
+D2,grover,S,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,39992,0.0,una sola casilla con masa esperada,1,1,7116.058
+D2,grover,S,distribucion,B,codex/gpt-6-luna,0,1,1,0,0,40036,0.0,"estado con probabilidad esperada nula observado: 12315 conteos (00=4085, 10=4098, 11=4132)",0,0,6237.221
+D1,grover,S,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,40030,0.0,una sola casilla con masa esperada,1,1,9526.461
+D3,grover,M,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,40034,0.0,"chi2 = 5.753, p = 0.569, alpha = 0.01",1,1,7811.101
+D2,grover,S,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,40064,0.0,una sola casilla con masa esperada,1,1,8017.949
+D3,grover,M,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,40128,0.0,"chi2 = 5.753, p = 0.569, alpha = 0.01",1,1,7754.16
+D2,grover,S,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,40085,0.0,una sola casilla con masa esperada,1,1,9056.183

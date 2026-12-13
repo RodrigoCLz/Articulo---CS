@@ -1,0 +1,341 @@
+tarea,categoria,tamano,criterio,condicion,modelo,repeticion,iteraciones,resuelta_bucle,resuelta_heldout,truncado,tokens_total,coste_usd,detalle_heldout,resuelta_spec,resuelta_ref,latencia_ms_total
+K1,algoritmos_avanzados,M,distribucion,A,codex/gpt-6-luna,1,1,0,1,0,40198,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,8727.876
+K1,algoritmos_avanzados,M,distribucion,B,codex/gpt-6-luna,0,1,1,0,0,40176,0.0,"chi2 = 15204.157, p = 0, alpha = 0.01",0,0,8271.269
+K1,algoritmos_avanzados,M,distribucion,B,codex/gpt-6-luna,1,1,1,1,0,40207,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,9030.716
+K1,algoritmos_avanzados,M,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,40178,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,9913.387
+K1,algoritmos_avanzados,M,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,40114,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,8836.272
+K1,algoritmos_avanzados,M,distribucion,C_ref,codex/gpt-6-luna,1,1,1,1,0,40097,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,8325.638
+K1,algoritmos_avanzados,M,distribucion,C_spec,codex/gpt-6-luna,1,1,1,1,0,40157,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,9733.488
+K1,algoritmos_avanzados,M,distribucion,C_ref,codex/gpt-6-luna,0,1,1,1,0,40229,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,9485.422
+K1,algoritmos_avanzados,M,distribucion,A,copilot/auto,0,1,0,1,0,4165,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,3389.0
+K1,algoritmos_avanzados,M,distribucion,B,copilot/auto,0,1,1,1,0,4164,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,3305.0
+K1,algoritmos_avanzados,M,distribucion,A,copilot/auto,1,1,0,1,0,4252,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,4264.0
+K1,algoritmos_avanzados,M,distribucion,B,copilot/auto,1,1,1,1,0,4192,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,3606.0
+K1,algoritmos_avanzados,M,distribucion,C_spec,copilot/auto,0,1,1,1,0,4414,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,4498.0
+K1,algoritmos_avanzados,M,distribucion,C_spec,copilot/auto,1,1,1,1,0,4624,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,5399.0
+K1,algoritmos_avanzados,M,distribucion,B_tok,codex/gpt-6-luna,1,5,1,1,0,202339,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,46218.795
+K1,algoritmos_avanzados,M,distribucion,B_tok,codex/gpt-6-luna,0,5,1,1,0,202113,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,46315.39
+K1,algoritmos_avanzados,M,distribucion,B_tok,copilot/auto,0,2,1,1,0,10006,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,15443.0
+K1,algoritmos_avanzados,M,distribucion,B_tok,copilot/auto,1,2,1,1,0,10082,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,11996.0
+K1,algoritmos_avanzados,M,distribucion,C_ref,copilot/auto,1,1,1,1,0,4249,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,4166.0
+K1,algoritmos_avanzados,M,distribucion,C_ref,copilot/auto,0,1,1,1,0,5031,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,7069.0
+K2,algoritmos_avanzados,M,distribucion,A,codex/gpt-6-luna,0,1,0,0,0,40168,0.0,"chi2 = 2590441.852, p = 0, alpha = 0.01",0,0,10183.928
+K2,algoritmos_avanzados,M,distribucion,A,codex/gpt-6-luna,1,1,0,0,0,40143,0.0,"chi2 = 690112.299, p = 0, alpha = 0.01",0,0,8272.761
+K2,algoritmos_avanzados,M,distribucion,B,codex/gpt-6-luna,0,1,1,1,0,40132,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,8084.922
+K2,algoritmos_avanzados,M,distribucion,B,codex/gpt-6-luna,1,1,1,0,0,40165,0.0,"chi2 = 2590441.852, p = 0, alpha = 0.01",0,0,8747.878
+K2,algoritmos_avanzados,M,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,40055,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,9456.839
+K2,algoritmos_avanzados,M,distribucion,B_tok,codex/gpt-6-luna,0,5,1,1,0,202410,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,45595.353
+K2,algoritmos_avanzados,M,distribucion,C_spec,codex/gpt-6-luna,1,3,1,1,0,120971,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,25707.938
+K2,algoritmos_avanzados,M,distribucion,A,copilot/auto,0,1,0,1,0,4324,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,4226.0
+K2,algoritmos_avanzados,M,distribucion,B_tok,codex/gpt-6-luna,1,5,1,0,0,202172,0.0,"chi2 = 2590441.852, p = 0, alpha = 0.01",0,0,48999.675
+K2,algoritmos_avanzados,M,distribucion,B,copilot/auto,1,1,1,1,0,4213,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,3723.0
+K2,algoritmos_avanzados,M,distribucion,B,copilot/auto,0,1,1,1,0,4593,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,6196.0
+K2,algoritmos_avanzados,M,distribucion,C_ref,codex/gpt-6-luna,0,3,1,1,0,121255,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,30147.952
+K2,algoritmos_avanzados,M,distribucion,A,copilot/auto,1,1,0,0,0,6198,0.0,"chi2 = 2590441.852, p = 0, alpha = 0.01",0,0,10254.0
+K2,algoritmos_avanzados,M,distribucion,C_ref,codex/gpt-6-luna,1,4,1,1,0,161365,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,38006.985
+K2,algoritmos_avanzados,M,distribucion,B_tok,copilot/auto,0,2,1,1,0,11603,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,20603.0
+K2,algoritmos_avanzados,M,distribucion,B_tok,copilot/auto,1,2,1,0,0,12711,0.0,"chi2 = 2590441.852, p = 0, alpha = 0.01",0,0,18946.0
+K2,algoritmos_avanzados,M,distribucion,C_ref,copilot/auto,0,1,1,1,0,4653,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,4733.0
+K2,algoritmos_avanzados,M,distribucion,C_spec,copilot/auto,1,2,1,1,0,16641,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,32603.0
+K2,algoritmos_avanzados,M,distribucion,C_spec,copilot/auto,0,2,1,1,0,17522,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,33204.0
+K2,algoritmos_avanzados,M,distribucion,C_ref,copilot/auto,1,1,1,1,0,11471,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,27383.0
+K3,algoritmos_avanzados,M,unitaria,A,codex/gpt-6-luna,0,1,0,1,0,40179,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,9536.515
+K3,algoritmos_avanzados,M,unitaria,A,codex/gpt-6-luna,1,1,0,1,0,40089,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,11248.2
+K3,algoritmos_avanzados,M,unitaria,B,codex/gpt-6-luna,0,1,1,1,0,40173,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,10456.734
+K3,algoritmos_avanzados,M,unitaria,B,codex/gpt-6-luna,1,1,1,0,0,40169,0.0,sin referencia independiente: distancia módulo fase global = 1.131e+01 (tolerancia 1e-08),0,0,7326.5
+K3,algoritmos_avanzados,M,unitaria,B_tok,codex/gpt-6-luna,0,2,1,0,0,80343,0.0,sin referencia independiente: distancia módulo fase global = 1.131e+01 (tolerancia 1e-08),0,0,12404.599
+K3,algoritmos_avanzados,M,unitaria,B_tok,codex/gpt-6-luna,1,2,1,1,0,80572,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,14752.317
+K3,algoritmos_avanzados,M,unitaria,C_spec,codex/gpt-6-luna,0,1,1,1,0,40173,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,10137.36
+K3,algoritmos_avanzados,M,unitaria,C_spec,codex/gpt-6-luna,1,1,1,1,0,40173,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,10201.739
+K3,algoritmos_avanzados,M,unitaria,C_ref,codex/gpt-6-luna,1,1,1,1,0,40083,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,7236.287
+K3,algoritmos_avanzados,M,unitaria,A,copilot/auto,0,1,0,1,0,3843,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,2068.0
+K3,algoritmos_avanzados,M,unitaria,C_ref,codex/gpt-6-luna,0,2,1,1,0,80544,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,14714.069
+K3,algoritmos_avanzados,M,unitaria,A,copilot/auto,1,1,0,1,0,3833,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,2084.0
+K3,algoritmos_avanzados,M,unitaria,B,copilot/auto,0,1,1,1,0,3905,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,2303.0
+K3,algoritmos_avanzados,M,unitaria,B,copilot/auto,1,1,1,1,0,3978,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,3457.0
+K3,algoritmos_avanzados,M,unitaria,B_tok,copilot/auto,0,2,1,1,0,7839,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,4461.0
+K3,algoritmos_avanzados,M,unitaria,C_spec,copilot/auto,0,1,1,1,0,3990,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,2754.0
+K3,algoritmos_avanzados,M,unitaria,B_tok,copilot/auto,1,2,1,1,0,8156,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,6108.0
+K3,algoritmos_avanzados,M,unitaria,C_ref,copilot/auto,0,1,1,1,0,3825,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,2904.0
+K3,algoritmos_avanzados,M,unitaria,C_ref,copilot/auto,1,1,1,1,0,3786,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,2614.0
+K3,algoritmos_avanzados,M,unitaria,C_spec,copilot/auto,1,2,1,1,0,9161,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,8677.0
+K4,algoritmos_avanzados,L,distribucion,A,codex/gpt-6-luna,0,1,0,1,0,40153,0.0,una sola casilla con masa esperada,1,1,10282.378
+K4,algoritmos_avanzados,L,distribucion,A,codex/gpt-6-luna,1,1,0,0,0,40283,0.0,estado con probabilidad esperada nula observado: 16384 conteos (0000000=16384),0,0,11917.673
+K4,algoritmos_avanzados,L,distribucion,B,codex/gpt-6-luna,0,1,1,0,0,40200,0.0,estado con probabilidad esperada nula observado: 16384 conteos (0110111=16384),0,0,9432.782
+K4,algoritmos_avanzados,L,distribucion,B,codex/gpt-6-luna,1,1,1,0,0,40196,0.0,estado con probabilidad esperada nula observado: 16384 conteos (0011111=16384),0,0,11889.102
+K4,algoritmos_avanzados,L,distribucion,B_tok,codex/gpt-6-luna,0,5,1,0,0,202403,0.0,estado con probabilidad esperada nula observado: 16384 conteos (0000000=16384),0,0,46157.208
+K4,algoritmos_avanzados,L,distribucion,B_tok,codex/gpt-6-luna,1,4,1,1,0,161513,0.0,una sola casilla con masa esperada,1,1,36690.264
+K4,algoritmos_avanzados,L,distribucion,C_spec,codex/gpt-6-luna,0,5,0,0,0,201999,0.0,estado con probabilidad esperada nula observado: 16384 conteos (0000000=16384),0,0,47191.894
+K4,algoritmos_avanzados,L,distribucion,C_spec,codex/gpt-6-luna,1,3,1,1,0,121166,0.0,una sola casilla con masa esperada,1,1,31608.511
+K4,algoritmos_avanzados,L,distribucion,A,copilot/auto,0,1,0,1,0,7192,0.0,una sola casilla con masa esperada,1,1,11579.0
+K4,algoritmos_avanzados,L,distribucion,A,copilot/auto,1,1,0,1,0,6166,0.0,una sola casilla con masa esperada,1,1,9121.0
+K4,algoritmos_avanzados,L,distribucion,C_ref,codex/gpt-6-luna,1,2,1,1,0,80807,0.0,una sola casilla con masa esperada,1,1,19207.257
+K4,algoritmos_avanzados,L,distribucion,B,copilot/auto,0,1,1,1,0,7229,0.0,una sola casilla con masa esperada,1,1,12379.0
+K4,algoritmos_avanzados,L,distribucion,B,copilot/auto,1,1,1,1,0,6860,0.0,una sola casilla con masa esperada,1,1,11194.0
+K4,algoritmos_avanzados,L,distribucion,C_ref,codex/gpt-6-luna,0,5,0,0,0,202407,0.0,estado con probabilidad esperada nula observado: 16384 conteos (0011011=16384),0,0,46556.362
+K4,algoritmos_avanzados,L,distribucion,B_tok,copilot/auto,0,2,1,1,0,11300,0.0,una sola casilla con masa esperada,1,1,15167.0
+K4,algoritmos_avanzados,L,distribucion,C_spec,copilot/auto,0,1,1,1,0,8419,0.0,una sola casilla con masa esperada,1,1,15906.0
+K4,algoritmos_avanzados,L,distribucion,C_spec,copilot/auto,1,1,1,1,0,6234,0.0,una sola casilla con masa esperada,1,1,9068.0
+K4,algoritmos_avanzados,L,distribucion,B_tok,copilot/auto,1,3,1,1,0,17292,0.0,una sola casilla con masa esperada,1,1,21963.0
+K4,algoritmos_avanzados,L,distribucion,C_ref,copilot/auto,0,1,1,1,0,5847,0.0,una sola casilla con masa esperada,1,1,8326.0
+K4,algoritmos_avanzados,L,distribucion,C_ref,copilot/auto,1,1,1,1,0,6449,0.0,una sola casilla con masa esperada,1,1,10015.0
+K5,algoritmos_avanzados,L,distribucion,A,codex/gpt-6-luna,0,1,0,0,0,40033,0.0,"estado con probabilidad esperada nula observado: 16384 conteos (000000000=65, 000000011=60, 000000101=63, 000000110=65)",0,0,7227.962
+K5,algoritmos_avanzados,L,distribucion,A,codex/gpt-6-luna,1,1,0,0,0,39954,0.0,"estado con probabilidad esperada nula observado: 16384 conteos (000000000=65, 000000011=60, 000000101=63, 000000110=65)",0,0,6737.0
+K5,algoritmos_avanzados,L,distribucion,B,codex/gpt-6-luna,0,1,1,0,0,39950,0.0,"estado con probabilidad esperada nula observado: 16384 conteos (000000000=65, 000000011=60, 000000101=63, 000000110=65)",0,0,5909.189
+K5,algoritmos_avanzados,L,distribucion,B,codex/gpt-6-luna,1,1,1,0,0,40035,0.0,"estado con probabilidad esperada nula observado: 16384 conteos (000000000=65, 000000011=60, 000000101=63, 000000110=65)",0,0,6425.062
+K5,algoritmos_avanzados,L,distribucion,B_tok,codex/gpt-6-luna,0,4,1,1,0,160498,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,25170.396
+K5,algoritmos_avanzados,L,distribucion,B_tok,codex/gpt-6-luna,1,4,1,1,0,160885,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,27920.35
+K5,algoritmos_avanzados,L,distribucion,C_spec,codex/gpt-6-luna,0,1,1,1,0,40029,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,6371.339
+K5,algoritmos_avanzados,L,distribucion,C_spec,codex/gpt-6-luna,1,1,1,1,0,40025,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,6336.997
+K5,algoritmos_avanzados,L,distribucion,C_ref,codex/gpt-6-luna,0,2,1,1,0,80126,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,14456.594
+K5,algoritmos_avanzados,L,distribucion,C_ref,codex/gpt-6-luna,1,2,1,1,0,80207,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,11716.803
+K5,algoritmos_avanzados,L,distribucion,A,copilot/auto,0,1,0,1,0,3689,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,1972.0
+K5,algoritmos_avanzados,L,distribucion,A,copilot/auto,1,1,0,1,0,3667,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,1907.0
+K5,algoritmos_avanzados,L,distribucion,B,copilot/auto,0,1,1,1,0,3832,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,2171.0
+K5,algoritmos_avanzados,L,distribucion,B,copilot/auto,1,1,1,1,0,3733,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,1796.0
+K5,algoritmos_avanzados,L,distribucion,B_tok,copilot/auto,0,2,1,1,0,7599,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,5754.0
+K5,algoritmos_avanzados,L,distribucion,B_tok,copilot/auto,1,2,1,1,0,7547,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,5107.0
+K5,algoritmos_avanzados,L,distribucion,C_spec,copilot/auto,0,1,1,1,0,3847,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,2132.0
+K5,algoritmos_avanzados,L,distribucion,C_spec,copilot/auto,1,1,1,1,0,3910,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,2216.0
+K5,algoritmos_avanzados,L,distribucion,C_ref,copilot/auto,0,1,1,1,0,3563,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,1338.0
+K5,algoritmos_avanzados,L,distribucion,C_ref,copilot/auto,1,1,1,1,0,3551,0.0,"chi2 = 214.469, p = 0.969, alpha = 0.01",1,1,2085.0
+L1,circuitos_dinamicos,S,dinamico,A,codex/gpt-6-luna,0,1,0,1,0,40042,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,14572.593
+L1,circuitos_dinamicos,S,dinamico,A,codex/gpt-6-luna,1,1,0,1,0,40038,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,12827.22
+L1,circuitos_dinamicos,S,dinamico,B,codex/gpt-6-luna,1,1,1,1,0,40032,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,5597.855
+L1,circuitos_dinamicos,S,dinamico,B,codex/gpt-6-luna,0,1,1,1,0,39949,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,8064.086
+L1,circuitos_dinamicos,S,dinamico,B_tok,codex/gpt-6-luna,0,2,1,1,0,80171,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,12488.977
+L1,circuitos_dinamicos,S,dinamico,B_tok,codex/gpt-6-luna,1,2,1,1,0,80167,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,10605.428
+L1,circuitos_dinamicos,S,dinamico,C_spec,codex/gpt-6-luna,1,1,1,1,0,39949,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,6125.646
+L1,circuitos_dinamicos,S,dinamico,C_spec,codex/gpt-6-luna,0,1,1,1,0,40034,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,8742.018
+L1,circuitos_dinamicos,S,dinamico,C_ref,codex/gpt-6-luna,0,1,1,1,0,40036,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,6332.77
+L1,circuitos_dinamicos,S,dinamico,C_ref,codex/gpt-6-luna,1,1,1,1,0,39949,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,6009.437
+L1,circuitos_dinamicos,S,dinamico,A,copilot/auto,0,1,0,1,0,3517,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,1851.0
+L1,circuitos_dinamicos,S,dinamico,A,copilot/auto,1,1,0,1,0,3539,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,1939.0
+L1,circuitos_dinamicos,S,dinamico,B,copilot/auto,1,1,1,1,0,3487,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,1891.0
+L1,circuitos_dinamicos,S,dinamico,B,copilot/auto,0,1,1,1,0,3562,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,1180.0
+L1,circuitos_dinamicos,S,dinamico,B_tok,copilot/auto,1,2,1,1,0,7085,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,3654.0
+L1,circuitos_dinamicos,S,dinamico,B_tok,copilot/auto,0,2,1,1,0,7077,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,3830.0
+L1,circuitos_dinamicos,S,dinamico,C_spec,copilot/auto,0,1,1,1,0,3509,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,1820.0
+L1,circuitos_dinamicos,S,dinamico,C_spec,copilot/auto,1,1,1,1,0,3531,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,1184.0
+L1,circuitos_dinamicos,S,dinamico,C_ref,copilot/auto,0,1,1,1,0,3559,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,1247.0
+L1,circuitos_dinamicos,S,dinamico,C_ref,copilot/auto,1,1,1,1,0,3543,0.0,"circuito dinámico L1: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,1376.0
+L2,circuitos_dinamicos,M,dinamico,A,codex/gpt-6-luna,1,1,0,0,0,40220,0.0,"teleportación dinámica: chi2 = 49152.000, p = 0, alpha = 0.01",0,0,9812.537
+L2,circuitos_dinamicos,M,dinamico,A,codex/gpt-6-luna,0,1,0,1,0,40241,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,10391.172
+L2,circuitos_dinamicos,M,dinamico,B,codex/gpt-6-luna,0,1,1,0,0,40197,0.0,"teleportación dinámica: chi2 = 49152.000, p = 0, alpha = 0.01",0,0,9823.765
+L2,circuitos_dinamicos,M,dinamico,B,codex/gpt-6-luna,1,1,1,1,0,40196,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,10142.053
+L2,circuitos_dinamicos,M,dinamico,B_tok,codex/gpt-6-luna,1,2,1,1,0,80376,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,15268.403
+L2,circuitos_dinamicos,M,dinamico,B_tok,codex/gpt-6-luna,0,2,1,1,0,80394,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,18250.781
+L2,circuitos_dinamicos,M,dinamico,C_spec,codex/gpt-6-luna,0,1,1,1,0,40231,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,9372.618
+L2,circuitos_dinamicos,M,dinamico,A,copilot/auto,0,1,0,1,0,3706,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,1929.0
+L2,circuitos_dinamicos,M,dinamico,C_spec,codex/gpt-6-luna,1,1,1,1,0,40216,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,8692.712
+L2,circuitos_dinamicos,M,dinamico,C_ref,codex/gpt-6-luna,0,1,1,1,0,40088,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,9152.261
+L2,circuitos_dinamicos,M,dinamico,A,copilot/auto,1,1,0,1,0,3759,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,2510.0
+L2,circuitos_dinamicos,M,dinamico,B,copilot/auto,1,1,1,1,0,3766,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,1983.0
+L2,circuitos_dinamicos,M,dinamico,B,copilot/auto,0,1,1,1,0,3868,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,3117.0
+L2,circuitos_dinamicos,M,dinamico,C_ref,codex/gpt-6-luna,1,2,1,1,0,80696,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,18702.635
+L2,circuitos_dinamicos,M,dinamico,C_spec,copilot/auto,0,1,1,1,0,3792,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,2053.0
+L2,circuitos_dinamicos,M,dinamico,B_tok,copilot/auto,0,2,1,1,0,7844,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,4800.0
+L2,circuitos_dinamicos,M,dinamico,B_tok,copilot/auto,1,2,1,1,0,7781,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,3993.0
+L2,circuitos_dinamicos,M,dinamico,C_ref,copilot/auto,0,1,1,1,0,3802,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,2544.0
+L2,circuitos_dinamicos,M,dinamico,C_spec,copilot/auto,1,1,1,1,0,3828,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,2720.0
+L2,circuitos_dinamicos,M,dinamico,C_ref,copilot/auto,1,1,1,1,0,3759,0.0,"teleportación dinámica: chi2 = 3.521, p = 0.0606, alpha = 0.01",1,1,2003.0
+L3,circuitos_dinamicos,M,dinamico,A,codex/gpt-6-luna,0,1,0,1,0,39992,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,7419.762
+L3,circuitos_dinamicos,M,dinamico,B,codex/gpt-6-luna,0,1,1,1,0,40083,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,6892.231
+L3,circuitos_dinamicos,M,dinamico,A,codex/gpt-6-luna,1,1,0,1,0,40087,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,7790.618
+L3,circuitos_dinamicos,M,dinamico,B,codex/gpt-6-luna,1,1,1,1,0,40083,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,7422.965
+L3,circuitos_dinamicos,M,dinamico,C_spec,codex/gpt-6-luna,0,1,1,1,0,39996,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,7143.5
+L3,circuitos_dinamicos,M,dinamico,B_tok,codex/gpt-6-luna,1,2,1,1,0,80255,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,11538.497
+L3,circuitos_dinamicos,M,dinamico,B_tok,codex/gpt-6-luna,0,2,1,1,0,80255,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,12367.147
+L3,circuitos_dinamicos,M,dinamico,A,copilot/auto,0,1,0,1,0,3625,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,2394.0
+L3,circuitos_dinamicos,M,dinamico,C_spec,codex/gpt-6-luna,1,1,1,1,0,40083,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,7189.422
+L3,circuitos_dinamicos,M,dinamico,C_ref,codex/gpt-6-luna,0,1,1,1,0,40085,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,7195.715
+L3,circuitos_dinamicos,M,dinamico,C_ref,codex/gpt-6-luna,1,1,1,1,0,40083,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,6859.693
+L3,circuitos_dinamicos,M,dinamico,A,copilot/auto,1,1,0,1,0,3740,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1663.0
+L3,circuitos_dinamicos,M,dinamico,B,copilot/auto,0,1,1,1,0,3639,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1470.0
+L3,circuitos_dinamicos,M,dinamico,B,copilot/auto,1,1,1,1,0,3675,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1573.0
+L3,circuitos_dinamicos,M,dinamico,C_spec,copilot/auto,1,1,1,1,0,3637,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1383.0
+L3,circuitos_dinamicos,M,dinamico,C_spec,copilot/auto,0,1,1,1,0,3747,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1663.0
+L3,circuitos_dinamicos,M,dinamico,C_ref,copilot/auto,0,1,1,1,0,3625,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1418.0
+L3,circuitos_dinamicos,M,dinamico,B_tok,copilot/auto,0,2,1,1,0,7405,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,3555.0
+L3,circuitos_dinamicos,M,dinamico,B_tok,copilot/auto,1,2,1,1,0,7442,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,4446.0
+L3,circuitos_dinamicos,M,dinamico,C_ref,copilot/auto,1,1,1,1,0,3642,0.0,"circuito dinámico L3: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,2047.0
+L4,circuitos_dinamicos,L,dinamico,A,codex/gpt-6-luna,0,1,0,1,0,40025,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,7069.419
+L4,circuitos_dinamicos,L,dinamico,A,codex/gpt-6-luna,1,1,0,1,0,40114,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,7042.884
+L4,circuitos_dinamicos,L,dinamico,B,codex/gpt-6-luna,0,1,1,1,0,40110,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,7890.579
+L4,circuitos_dinamicos,L,dinamico,B,codex/gpt-6-luna,1,1,1,1,0,40108,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,8319.733
+L4,circuitos_dinamicos,L,dinamico,C_spec,codex/gpt-6-luna,0,1,1,1,0,40112,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,6953.641
+L4,circuitos_dinamicos,L,dinamico,B_tok,codex/gpt-6-luna,0,2,1,1,0,80311,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,12335.33
+L4,circuitos_dinamicos,L,dinamico,C_ref,codex/gpt-6-luna,0,1,1,1,0,40110,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,8786.727
+L4,circuitos_dinamicos,L,dinamico,C_ref,codex/gpt-6-luna,1,1,1,1,0,40112,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,6522.701
+L4,circuitos_dinamicos,L,dinamico,A,copilot/auto,0,1,0,1,0,3735,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1719.0
+L4,circuitos_dinamicos,L,dinamico,A,copilot/auto,1,1,0,1,0,3653,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1564.0
+L4,circuitos_dinamicos,L,dinamico,B,copilot/auto,1,1,1,1,0,3710,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1738.0
+L4,circuitos_dinamicos,L,dinamico,B_tok,codex/gpt-6-luna,1,2,1,1,0,80224,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,22826.952
+L4,circuitos_dinamicos,L,dinamico,B,copilot/auto,0,1,1,1,0,3696,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,2235.0
+L4,circuitos_dinamicos,L,dinamico,C_spec,codex/gpt-6-luna,1,1,1,1,0,40110,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,21677.752
+L4,circuitos_dinamicos,L,dinamico,B_tok,copilot/auto,0,2,1,1,0,7404,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,2877.0
+L4,circuitos_dinamicos,L,dinamico,C_spec,copilot/auto,0,1,1,1,0,3731,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1839.0
+L4,circuitos_dinamicos,L,dinamico,B_tok,copilot/auto,1,2,1,1,0,7511,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,3811.0
+L4,circuitos_dinamicos,L,dinamico,C_ref,copilot/auto,0,1,1,1,0,3670,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1704.0
+L4,circuitos_dinamicos,L,dinamico,C_spec,copilot/auto,1,1,1,1,0,3644,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1603.0
+L4,circuitos_dinamicos,L,dinamico,C_ref,copilot/auto,1,1,1,1,0,3721,0.0,"circuito dinámico L4: chi2 = 1.189, p = 0.756, alpha = 0.01",1,1,1689.0
+M1,primitivas_v2,S,unitaria,A,codex/gpt-6-luna,0,1,0,1,0,40104,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,6842.473
+M1,primitivas_v2,S,unitaria,A,codex/gpt-6-luna,1,1,0,1,0,40003,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,6736.403
+M1,primitivas_v2,S,unitaria,B,codex/gpt-6-luna,0,1,1,1,0,39998,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,6979.408
+M1,primitivas_v2,S,unitaria,B,codex/gpt-6-luna,1,1,1,1,0,40071,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,6808.843
+M1,primitivas_v2,S,unitaria,C_spec,codex/gpt-6-luna,0,1,1,1,0,40106,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,6443.676
+M1,primitivas_v2,S,unitaria,B_tok,codex/gpt-6-luna,0,2,1,1,0,80234,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,11376.325
+M1,primitivas_v2,S,unitaria,B_tok,codex/gpt-6-luna,1,2,1,1,0,80197,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,11706.973
+M1,primitivas_v2,S,unitaria,C_spec,codex/gpt-6-luna,1,1,1,1,0,40065,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,6677.493
+M1,primitivas_v2,S,unitaria,C_ref,codex/gpt-6-luna,0,1,1,1,0,40067,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,6396.72
+M1,primitivas_v2,S,unitaria,A,copilot/auto,0,1,0,1,0,3788,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,1847.0
+M1,primitivas_v2,S,unitaria,B,copilot/auto,0,1,1,1,0,3781,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,1802.0
+M1,primitivas_v2,S,unitaria,A,copilot/auto,1,1,0,1,0,4121,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,3806.0
+M1,primitivas_v2,S,unitaria,B,copilot/auto,1,1,1,1,0,3954,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,2160.0
+M1,primitivas_v2,S,unitaria,C_ref,codex/gpt-6-luna,1,2,1,1,0,80348,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,14809.866
+M1,primitivas_v2,S,unitaria,C_spec,copilot/auto,0,1,1,1,0,3958,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,3101.0
+M1,primitivas_v2,S,unitaria,C_spec,copilot/auto,1,1,1,1,0,3883,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,2024.0
+M1,primitivas_v2,S,unitaria,B_tok,copilot/auto,0,2,1,1,0,7686,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,4284.0
+M1,primitivas_v2,S,unitaria,B_tok,copilot/auto,1,2,1,1,0,7943,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,4695.0
+M1,primitivas_v2,S,unitaria,C_ref,copilot/auto,0,1,1,1,0,4341,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,5477.0
+M1,primitivas_v2,S,unitaria,C_ref,copilot/auto,1,1,1,1,0,4027,0.0,sin referencia independiente: distancia módulo fase global = 0.000e+00 (tolerancia 1e-08),1,1,4214.0
+M2,primitivas_v2,M,unitaria,A,codex/gpt-6-luna,0,1,0,1,0,40178,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,7819.595
+M2,primitivas_v2,M,unitaria,B,codex/gpt-6-luna,1,1,1,1,0,40185,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,7497.454
+M2,primitivas_v2,M,unitaria,A,codex/gpt-6-luna,1,1,0,1,0,40187,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,9246.746
+M2,primitivas_v2,M,unitaria,B,codex/gpt-6-luna,0,1,1,1,0,40096,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,8125.393
+M2,primitivas_v2,M,unitaria,B_tok,codex/gpt-6-luna,1,2,1,1,0,80272,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,11600.396
+M2,primitivas_v2,M,unitaria,C_spec,codex/gpt-6-luna,0,1,1,1,0,40187,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,8654.859
+M2,primitivas_v2,M,unitaria,B_tok,codex/gpt-6-luna,0,2,1,1,0,80464,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,13843.195
+M2,primitivas_v2,M,unitaria,C_spec,codex/gpt-6-luna,1,1,1,1,0,40094,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,7408.308
+M2,primitivas_v2,M,unitaria,C_ref,codex/gpt-6-luna,0,1,1,1,0,40185,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,8440.191
+M2,primitivas_v2,M,unitaria,C_ref,codex/gpt-6-luna,1,1,1,1,0,40094,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,10534.595
+M2,primitivas_v2,M,unitaria,A,copilot/auto,0,1,0,1,0,3766,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,1963.0
+M2,primitivas_v2,M,unitaria,A,copilot/auto,1,1,0,1,0,3745,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,1888.0
+M2,primitivas_v2,M,unitaria,B,copilot/auto,0,1,1,1,0,3769,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,1873.0
+M2,primitivas_v2,M,unitaria,B,copilot/auto,1,1,1,1,0,3710,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,2138.0
+M2,primitivas_v2,M,unitaria,C_spec,copilot/auto,0,1,1,1,0,3759,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,1954.0
+M2,primitivas_v2,M,unitaria,C_spec,copilot/auto,1,1,1,1,0,3709,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,2109.0
+M2,primitivas_v2,M,unitaria,C_ref,copilot/auto,0,1,1,1,0,3705,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,1746.0
+M2,primitivas_v2,M,unitaria,B_tok,copilot/auto,0,2,1,1,0,7802,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,5036.0
+M2,primitivas_v2,M,unitaria,C_ref,copilot/auto,1,1,1,1,0,3758,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,1840.0
+M2,primitivas_v2,M,unitaria,B_tok,copilot/auto,1,2,1,1,0,7733,0.0,sin referencia independiente: distancia módulo fase global = 4.050e-18 (tolerancia 1e-08),1,1,3722.0
+M3,primitivas_v2,M,primitiva,A,codex/gpt-6-luna,0,1,0,1,0,40058,0.0,"StatevectorSampler V2: chi2 = 0.473, p = 0.492, alpha = 0.01",1,1,6099.337
+M3,primitivas_v2,M,primitiva,B,codex/gpt-6-luna,0,1,1,1,0,39971,0.0,"StatevectorSampler V2: chi2 = 4.785, p = 0.0287, alpha = 0.01",1,1,6769.354
+M3,primitivas_v2,M,primitiva,A,codex/gpt-6-luna,1,1,0,1,0,40062,0.0,"StatevectorSampler V2: chi2 = 0.009, p = 0.925, alpha = 0.01",1,1,8796.044
+M3,primitivas_v2,M,primitiva,C_spec,codex/gpt-6-luna,0,1,1,1,0,40058,0.0,"StatevectorSampler V2: chi2 = 1.485, p = 0.223, alpha = 0.01",1,1,6769.613
+M3,primitivas_v2,M,primitiva,B,codex/gpt-6-luna,1,1,1,0,0,39969,0.0,"StatevectorSampler V2: chi2 = 6.728, p = 0.00949, alpha = 0.01",1,1,10205.684
+M3,primitivas_v2,M,primitiva,B_tok,codex/gpt-6-luna,1,2,1,1,0,80212,0.0,"StatevectorSampler V2: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,11906.033
+M3,primitivas_v2,M,primitiva,B_tok,codex/gpt-6-luna,0,2,1,1,0,80125,0.0,"StatevectorSampler V2: chi2 = 0.009, p = 0.925, alpha = 0.01",1,1,12110.014
+M3,primitivas_v2,M,primitiva,C_spec,codex/gpt-6-luna,1,1,1,1,0,40060,0.0,"StatevectorSampler V2: chi2 = 0.165, p = 0.685, alpha = 0.01",1,1,7456.119
+M3,primitivas_v2,M,primitiva,C_ref,codex/gpt-6-luna,0,1,1,1,0,40056,0.0,"StatevectorSampler V2: chi2 = 0.562, p = 0.453, alpha = 0.01",1,1,6808.039
+M3,primitivas_v2,M,primitiva,A,copilot/auto,0,1,0,1,0,3811,0.0,"StatevectorSampler V2: chi2 = 1.723, p = 0.189, alpha = 0.01",1,1,1920.0
+M3,primitivas_v2,M,primitiva,A,copilot/auto,1,1,0,1,0,3659,0.0,"StatevectorSampler V2: chi2 = 0.316, p = 0.574, alpha = 0.01",1,1,1483.0
+M3,primitivas_v2,M,primitiva,C_ref,codex/gpt-6-luna,1,1,1,1,0,40060,0.0,"StatevectorSampler V2: chi2 = 0.431, p = 0.512, alpha = 0.01",1,1,6618.612
+M3,primitivas_v2,M,primitiva,B,copilot/auto,0,1,1,1,0,3743,0.0,"StatevectorSampler V2: chi2 = 1.410, p = 0.235, alpha = 0.01",0,1,2891.0
+M3,primitivas_v2,M,primitiva,B,copilot/auto,1,1,1,1,0,3831,0.0,"StatevectorSampler V2: chi2 = 0.024, p = 0.876, alpha = 0.01",1,1,2744.0
+M3,primitivas_v2,M,primitiva,C_spec,copilot/auto,0,1,1,1,0,3745,0.0,"StatevectorSampler V2: chi2 = 0.610, p = 0.435, alpha = 0.01",1,1,1694.0
+M3,primitivas_v2,M,primitiva,C_spec,copilot/auto,1,1,1,1,0,3800,0.0,"StatevectorSampler V2: chi2 = 4.649, p = 0.0311, alpha = 0.01",1,1,1908.0
+M3,primitivas_v2,M,primitiva,C_ref,copilot/auto,0,1,1,1,0,3858,0.0,"StatevectorSampler V2: chi2 = 0.517, p = 0.472, alpha = 0.01",1,1,1899.0
+M3,primitivas_v2,M,primitiva,B_tok,copilot/auto,1,2,1,1,0,7357,0.0,"StatevectorSampler V2: chi2 = 1.806, p = 0.179, alpha = 0.01",1,1,2497.0
+M3,primitivas_v2,M,primitiva,B_tok,copilot/auto,0,2,1,0,0,7565,0.0,"StatevectorSampler V2: chi2 = 6.728, p = 0.00949, alpha = 0.01",1,1,4247.0
+M3,primitivas_v2,M,primitiva,C_ref,copilot/auto,1,1,1,1,0,3787,0.0,"StatevectorSampler V2: chi2 = 0.141, p = 0.708, alpha = 0.01",1,1,1892.0
+M4,primitivas_v2,L,primitiva,A,codex/gpt-6-luna,0,1,0,0,0,40247,0.0,el código falló al ejecutarse: ValueError: Length of () inconsistent with last dimension of [0.4 0.3],0,0,8534.273
+M4,primitivas_v2,L,primitiva,A,codex/gpt-6-luna,1,1,0,0,0,40146,0.0,el código falló al ejecutarse: ValueError: Length of () inconsistent with last dimension of [0.4 0.3],0,0,10120.794
+M4,primitivas_v2,L,primitiva,B_tok,codex/gpt-6-luna,1,2,1,1,0,80570,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,13161.049
+M4,primitivas_v2,L,primitiva,B,codex/gpt-6-luna,0,2,1,1,0,80681,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,17286.702
+M4,primitivas_v2,L,primitiva,B_tok,codex/gpt-6-luna,0,2,1,1,0,80584,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,17326.969
+M4,primitivas_v2,L,primitiva,C_spec,codex/gpt-6-luna,1,1,1,1,0,40245,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,12870.092
+M4,primitivas_v2,L,primitiva,C_spec,codex/gpt-6-luna,0,2,1,1,0,80628,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,18106.081
+M4,primitivas_v2,L,primitiva,A,copilot/auto,0,1,0,1,0,4277,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,3460.0
+M4,primitivas_v2,L,primitiva,C_ref,codex/gpt-6-luna,0,1,1,1,0,40262,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,8959.407
+M4,primitivas_v2,L,primitiva,C_ref,codex/gpt-6-luna,1,1,1,1,0,40160,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,8145.266
+M4,primitivas_v2,L,primitiva,A,copilot/auto,1,1,0,1,0,4145,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,3120.0
+M4,primitivas_v2,L,primitiva,B,codex/gpt-6-luna,1,3,1,1,0,121225,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,28631.152
+M4,primitivas_v2,L,primitiva,B,copilot/auto,0,1,1,1,0,4427,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,3743.0
+M4,primitivas_v2,L,primitiva,B,copilot/auto,1,1,1,1,0,4477,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,4012.0
+M4,primitivas_v2,L,primitiva,C_spec,copilot/auto,1,1,1,1,0,4244,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,3659.0
+M4,primitivas_v2,L,primitiva,B_tok,copilot/auto,0,2,1,1,0,8438,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,6511.0
+M4,primitivas_v2,L,primitiva,C_ref,copilot/auto,0,1,1,1,0,4442,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,3866.0
+M4,primitivas_v2,L,primitiva,C_spec,copilot/auto,0,2,1,1,0,8308,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,5120.0
+M4,primitivas_v2,L,primitiva,B_tok,copilot/auto,1,2,1,1,0,8696,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,7512.0
+M4,primitivas_v2,L,primitiva,C_ref,copilot/auto,1,1,1,1,0,4196,0.0,StatevectorEstimator V2: |1.863283 - 1.863283| = 6.661e-16 (tol 1e-06),1,1,3228.0
+N1,sintesis_transpilacion,S,unitaria,A,codex/gpt-6-luna,0,1,0,1,0,39977,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,4906.611
+N1,sintesis_transpilacion,S,unitaria,A,codex/gpt-6-luna,1,1,0,1,0,39979,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,5731.268
+N1,sintesis_transpilacion,S,unitaria,B,codex/gpt-6-luna,0,1,1,1,0,39888,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,5880.408
+N1,sintesis_transpilacion,S,unitaria,B,codex/gpt-6-luna,1,1,1,1,0,39900,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,6320.032
+N1,sintesis_transpilacion,S,unitaria,C_spec,codex/gpt-6-luna,0,1,1,1,0,39977,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,8293.199
+N1,sintesis_transpilacion,S,unitaria,B_tok,codex/gpt-6-luna,0,2,1,1,0,79866,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,10715.701
+N1,sintesis_transpilacion,S,unitaria,B_tok,codex/gpt-6-luna,1,2,1,1,0,80064,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,11589.933
+N1,sintesis_transpilacion,S,unitaria,C_spec,codex/gpt-6-luna,1,1,1,1,0,39991,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,7402.173
+N1,sintesis_transpilacion,S,unitaria,C_ref,codex/gpt-6-luna,0,1,1,1,0,39900,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,5140.558
+N1,sintesis_transpilacion,S,unitaria,C_ref,codex/gpt-6-luna,1,1,1,1,0,39977,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,5615.813
+N1,sintesis_transpilacion,S,unitaria,A,copilot/auto,0,1,0,1,0,3602,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,2639.0
+N1,sintesis_transpilacion,S,unitaria,A,copilot/auto,1,1,0,1,0,3474,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,1991.0
+N1,sintesis_transpilacion,S,unitaria,B,copilot/auto,0,1,1,1,0,3522,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,1226.0
+N1,sintesis_transpilacion,S,unitaria,B,copilot/auto,1,1,1,1,0,3512,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,2239.0
+N1,sintesis_transpilacion,S,unitaria,C_spec,copilot/auto,0,1,1,1,0,3617,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,1651.0
+N1,sintesis_transpilacion,S,unitaria,C_spec,copilot/auto,1,1,1,1,0,3505,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,2010.0
+N1,sintesis_transpilacion,S,unitaria,B_tok,copilot/auto,0,2,1,1,0,7370,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,3565.0
+N1,sintesis_transpilacion,S,unitaria,C_ref,copilot/auto,0,1,1,1,0,3565,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,2200.0
+N1,sintesis_transpilacion,S,unitaria,B_tok,copilot/auto,1,2,1,1,0,7286,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,4344.0
+N1,sintesis_transpilacion,S,unitaria,C_ref,copilot/auto,1,1,1,1,0,3478,0.0,referencia independiente: distancia módulo fase global = 6.999e-15 (tolerancia 1e-08),1,1,2080.0
+N2,sintesis_transpilacion,M,unitaria,A,codex/gpt-6-luna,0,1,0,1,0,39969,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,6324.603
+N2,sintesis_transpilacion,M,unitaria,B,codex/gpt-6-luna,0,1,1,1,0,40058,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,6092.549
+N2,sintesis_transpilacion,M,unitaria,A,codex/gpt-6-luna,1,1,0,1,0,40058,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,7156.266
+N2,sintesis_transpilacion,M,unitaria,B,codex/gpt-6-luna,1,1,1,1,0,40056,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,6731.773
+N2,sintesis_transpilacion,M,unitaria,C_spec,codex/gpt-6-luna,0,1,1,1,0,40054,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,6206.729
+N2,sintesis_transpilacion,M,unitaria,B_tok,codex/gpt-6-luna,1,2,1,1,0,80202,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,10621.53
+N2,sintesis_transpilacion,M,unitaria,C_spec,codex/gpt-6-luna,1,1,1,1,0,40056,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,7155.648
+N2,sintesis_transpilacion,M,unitaria,B_tok,codex/gpt-6-luna,0,2,1,1,0,80206,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,14101.242
+N2,sintesis_transpilacion,M,unitaria,C_ref,codex/gpt-6-luna,0,1,1,1,0,40058,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,8338.007
+N2,sintesis_transpilacion,M,unitaria,C_ref,codex/gpt-6-luna,1,1,1,1,0,40048,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,7131.477
+N2,sintesis_transpilacion,M,unitaria,A,copilot/auto,0,1,0,1,0,3805,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,3447.0
+N2,sintesis_transpilacion,M,unitaria,A,copilot/auto,1,1,0,1,0,3835,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,2116.0
+N2,sintesis_transpilacion,M,unitaria,B,copilot/auto,0,1,1,1,0,4219,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,2959.0
+N2,sintesis_transpilacion,M,unitaria,B,copilot/auto,1,1,1,1,0,4006,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,2614.0
+N2,sintesis_transpilacion,M,unitaria,C_spec,copilot/auto,0,1,1,1,0,4102,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,3263.0
+N2,sintesis_transpilacion,M,unitaria,C_spec,copilot/auto,1,1,1,1,0,4145,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,2876.0
+N2,sintesis_transpilacion,M,unitaria,C_ref,copilot/auto,0,1,1,1,0,4052,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,2900.0
+N2,sintesis_transpilacion,M,unitaria,B_tok,copilot/auto,0,2,1,1,0,7984,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,5413.0
+N2,sintesis_transpilacion,M,unitaria,B_tok,copilot/auto,1,2,1,1,0,8001,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,5876.0
+N2,sintesis_transpilacion,M,unitaria,C_ref,copilot/auto,1,1,1,1,0,4346,0.0,sin referencia independiente: distancia módulo fase global = 1.325e-15 (tolerancia 1e-08),1,1,4595.0
+N3,sintesis_transpilacion,M,transpilado,A,codex/gpt-6-luna,0,1,0,1,0,40071,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,8308.738
+N3,sintesis_transpilacion,M,transpilado,A,codex/gpt-6-luna,1,1,0,1,0,40063,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,8298.808
+N3,sintesis_transpilacion,M,transpilado,B,codex/gpt-6-luna,1,1,1,1,0,40152,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,7804.261
+N3,sintesis_transpilacion,M,transpilado,B,codex/gpt-6-luna,0,1,1,1,0,40160,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,10537.368
+N3,sintesis_transpilacion,M,transpilado,C_spec,codex/gpt-6-luna,1,1,1,1,0,40158,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,8879.875
+N3,sintesis_transpilacion,M,transpilado,C_spec,codex/gpt-6-luna,0,1,1,1,0,40165,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,10418.691
+N3,sintesis_transpilacion,M,transpilado,B_tok,codex/gpt-6-luna,0,2,1,1,0,80416,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,15225.765
+N3,sintesis_transpilacion,M,transpilado,B_tok,codex/gpt-6-luna,1,2,1,1,0,80426,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,14547.258
+N3,sintesis_transpilacion,M,transpilado,C_ref,codex/gpt-6-luna,0,1,1,1,0,40155,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,7739.924
+N3,sintesis_transpilacion,M,transpilado,C_ref,codex/gpt-6-luna,1,1,1,1,0,40162,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,8423.611
+N3,sintesis_transpilacion,M,transpilado,A,copilot/auto,0,1,0,1,0,4407,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,4243.0
+N3,sintesis_transpilacion,M,transpilado,A,copilot/auto,1,1,0,1,0,3869,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,2911.0
+N3,sintesis_transpilacion,M,transpilado,B,copilot/auto,0,1,1,1,0,3882,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,2811.0
+N3,sintesis_transpilacion,M,transpilado,B,copilot/auto,1,1,1,1,0,3834,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,2352.0
+N3,sintesis_transpilacion,M,transpilado,C_spec,copilot/auto,0,1,1,1,0,3628,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,1985.0
+N3,sintesis_transpilacion,M,transpilado,B_tok,copilot/auto,0,2,1,1,0,7669,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,4164.0
+N3,sintesis_transpilacion,M,transpilado,C_ref,copilot/auto,0,1,1,1,0,3748,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,1934.0
+N3,sintesis_transpilacion,M,transpilado,C_spec,copilot/auto,1,1,1,1,0,3842,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,2180.0
+N3,sintesis_transpilacion,M,transpilado,C_ref,copilot/auto,1,1,1,1,0,3865,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,2362.0
+N3,sintesis_transpilacion,M,transpilado,B_tok,copilot/auto,1,2,1,1,0,7540,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,3567.0
+N4,sintesis_transpilacion,L,transpilado,A,codex/gpt-6-luna,0,1,0,1,0,40167,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,8653.652
+N4,sintesis_transpilacion,L,transpilado,A,codex/gpt-6-luna,1,1,0,1,0,40165,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,8639.972
+N4,sintesis_transpilacion,L,transpilado,B,codex/gpt-6-luna,0,1,1,1,0,40169,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,8316.476
+N4,sintesis_transpilacion,L,transpilado,B,codex/gpt-6-luna,1,1,1,1,0,40165,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,8341.15
+N4,sintesis_transpilacion,L,transpilado,C_spec,codex/gpt-6-luna,0,1,1,1,0,40163,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,10108.161
+N4,sintesis_transpilacion,L,transpilado,C_ref,codex/gpt-6-luna,0,1,1,1,0,40082,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,10253.816
+N4,sintesis_transpilacion,L,transpilado,C_ref,codex/gpt-6-luna,1,1,1,1,0,40164,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,7892.085
+N4,sintesis_transpilacion,L,transpilado,C_spec,codex/gpt-6-luna,1,1,1,1,0,40162,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,10629.324
+N4,sintesis_transpilacion,L,transpilado,B_tok,codex/gpt-6-luna,0,3,1,1,0,120846,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,27187.537
+N4,sintesis_transpilacion,L,transpilado,A,copilot/auto,0,1,0,1,0,4095,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,2905.0
+N4,sintesis_transpilacion,L,transpilado,B,copilot/auto,0,1,1,1,0,3970,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,2710.0
+N4,sintesis_transpilacion,L,transpilado,B,copilot/auto,1,1,1,1,0,3865,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,2644.0
+N4,sintesis_transpilacion,L,transpilado,A,copilot/auto,1,1,0,1,0,4321,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,4158.0
+N4,sintesis_transpilacion,L,transpilado,B_tok,codex/gpt-6-luna,1,4,1,1,0,161275,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,39878.241
+N4,sintesis_transpilacion,L,transpilado,B_tok,copilot/auto,0,2,1,1,0,7777,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,4547.0
+N4,sintesis_transpilacion,L,transpilado,C_spec,copilot/auto,0,1,1,1,0,3884,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,2392.0
+N4,sintesis_transpilacion,L,transpilado,C_spec,copilot/auto,1,1,1,1,0,3917,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,2557.0
+N4,sintesis_transpilacion,L,transpilado,C_ref,copilot/auto,0,1,1,1,0,4078,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,3032.0
+N4,sintesis_transpilacion,L,transpilado,B_tok,copilot/auto,1,2,1,1,0,7938,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,4901.0
+N4,sintesis_transpilacion,L,transpilado,C_ref,copilot/auto,1,1,1,1,0,4139,0.0,"chi2 = 0.353, p = 0.553, alpha = 0.01",1,1,3127.0

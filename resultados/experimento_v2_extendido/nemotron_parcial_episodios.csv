@@ -1,0 +1,17 @@
+tarea,categoria,tamano,criterio,condicion,modelo,repeticion,iteraciones,resuelta_bucle,resuelta_heldout,truncado,tokens_total,coste_usd,detalle_heldout,resuelta_spec,resuelta_ref,latencia_ms_total
+K1,algoritmos_avanzados,M,distribucion,A,opencode/nemotron-3.5-super-vl-free,1,1,0,1,0,47064,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,45124.031
+K1,algoritmos_avanzados,M,distribucion,A,opencode/nemotron-3.5-super-vl-free,0,1,0,1,0,45689,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,54128.824
+K1,algoritmos_avanzados,M,distribucion,B,opencode/nemotron-3.5-super-vl-free,1,1,1,1,0,48720,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,82395.888
+K1,algoritmos_avanzados,M,distribucion,C_spec,opencode/nemotron-3.5-super-vl-free,1,1,1,1,0,45535,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,55684.239
+K1,algoritmos_avanzados,M,distribucion,B,opencode/nemotron-3.5-super-vl-free,0,2,1,1,0,92469,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,121160.425
+K1,algoritmos_avanzados,M,distribucion,B_tok,opencode/nemotron-3.5-super-vl-free,0,3,1,1,0,132460,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,158406.907
+K1,algoritmos_avanzados,M,distribucion,C_ref,opencode/nemotron-3.5-super-vl-free,0,2,1,1,0,88263,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,83544.632
+K1,algoritmos_avanzados,M,distribucion,C_spec,opencode/nemotron-3.5-super-vl-free,0,3,1,1,0,142038,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,159225.085
+K1,algoritmos_avanzados,M,distribucion,B_tok,opencode/nemotron-3.5-super-vl-free,1,2,1,1,0,102942,0.0,"chi2 = 22.400, p = 0.87, alpha = 0.01",1,1,219466.057
+K2,algoritmos_avanzados,M,distribucion,B,opencode/nemotron-3.5-super-vl-free,0,1,1,0,0,42287,0.0,"chi2 = 158506.297, p = 0, alpha = 0.01",0,0,41034.588
+K2,algoritmos_avanzados,M,distribucion,B,opencode/nemotron-3.5-super-vl-free,1,1,1,0,0,42980,0.0,"chi2 = 2590441.852, p = 0, alpha = 0.01",0,0,43749.499
+K2,algoritmos_avanzados,M,distribucion,A,opencode/nemotron-3.5-super-vl-free,0,1,0,1,0,48665,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,83971.764
+K2,algoritmos_avanzados,M,distribucion,A,opencode/nemotron-3.5-super-vl-free,1,1,0,1,0,53000,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,137840.623
+K2,algoritmos_avanzados,M,distribucion,B_tok,opencode/nemotron-3.5-super-vl-free,0,3,1,1,0,118570,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,201025.274
+K2,algoritmos_avanzados,M,distribucion,C_ref,opencode/nemotron-3.5-super-vl-free,0,1,1,1,0,54166,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,157362.676
+K2,algoritmos_avanzados,M,distribucion,C_spec,opencode/nemotron-3.5-super-vl-free,1,1,1,1,0,61994,0.0,"chi2 = 15.662, p = 0.405, alpha = 0.01",1,1,230699.532

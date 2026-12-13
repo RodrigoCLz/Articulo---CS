@@ -1,0 +1,295 @@
+{
+  "referencia": "B_tok",
+  "tratamiento": "C_spec",
+  "par": "C_spec-B_tok",
+  "condiciones": [
+    "A",
+    "B",
+    "B_tok",
+    "C_spec",
+    "C_ref"
+  ],
+  "modelos": [
+    "codex/gpt-6-luna",
+    "copilot/auto"
+  ],
+  "tasa_referencia": 0.9264705882352942,
+  "tasa_tratamiento": 0.9852941176470589,
+  "bootstrap_pooled": {
+    "media": 0.058823529411764705,
+    "ic_lo": 0.0,
+    "ic_hi": 0.1323529411764706,
+    "p": 0.0756
+  },
+  "bootstrap_efecto_fijo": {
+    "par": "C_spec-B_tok",
+    "modelos": [
+      "codex/gpt-6-luna",
+      "copilot/auto"
+    ],
+    "modelo_referencia": "codex/gpt-6-luna",
+    "n_tareas": 17,
+    "delta_fe": 0.058823529411764705,
+    "ic_lo": 0.0,
+    "ic_hi": 0.1323529411764706,
+    "p": 0.0778,
+    "tasa_a_fe": 0.9852941176470589,
+    "tasa_b_fe": 0.9264705882352942,
+    "H1_apoyo": false,
+    "por_modelo": {
+      "codex/gpt-6-luna": {
+        "delta": 0.058823529411764705,
+        "ic_lo": 0.0,
+        "ic_hi": 0.14705882352941177,
+        "p": 0.249,
+        "tasa_a": 0.9705882352941176,
+        "tasa_b": 0.9117647058823529,
+        "H1_apoyo": false
+      },
+      "copilot/auto": {
+        "delta": 0.058823529411764705,
+        "ic_lo": 0.0,
+        "ic_hi": 0.14705882352941177,
+        "p": 0.2426,
+        "tasa_a": 1.0,
+        "tasa_b": 0.9411764705882353,
+        "H1_apoyo": false
+      }
+    },
+    "efectos_fijos_modelo": {
+      "codex/gpt-6-luna": {
+        "efecto_base_vs_ref": 0.0,
+        "tasa_base": 0.9117647058823529,
+        "tasa_tratamiento": 0.9705882352941176
+      },
+      "copilot/auto": {
+        "efecto_base_vs_ref": 0.02941176470588236,
+        "tasa_base": 0.9411764705882353,
+        "tasa_tratamiento": 1.0
+      }
+    },
+    "interaccion_modelo_condicion": {
+      "contrastes": {
+        "copilot/auto - codex/gpt-6-luna": {
+          "diferencia": 0.0,
+          "ic_lo": -0.08823529411764706,
+          "ic_hi": 0.08823529411764706,
+          "p": 1.0,
+          "excluye_cero": false,
+          "p_holm": 1.0
+        }
+      },
+      "dispersion_q": 0.0,
+      "p_omnibus": 1.0,
+      "interaccion_detectada": false
+    }
+  },
+  "gee": {
+    "referencia": "B_tok",
+    "tratamiento": "C_spec",
+    "coef_C_vs_B": 1.724113225491361,
+    "coef": 1.724113225491361,
+    "se": 1.01285037288886,
+    "ic_lo": -0.26107350537080465,
+    "ic_hi": 3.7092999563535267,
+    "p": 0.08871060797437305,
+    "icc": 0.09698111852015992,
+    "contrastes": {
+      "A": {
+        "coef": -0.7016592736234024,
+        "se": 0.548822288914099,
+        "ic_lo": -1.7773509598950366,
+        "ic_hi": 0.3740324126482317,
+        "p": 0.20107961993244106,
+        "diff_prob": -0.06446631124849733
+      },
+      "B": {
+        "coef": -0.7016592736234019,
+        "se": 0.5011428660771322,
+        "ic_lo": -1.683899291134581,
+        "ic_hi": 0.2805807438877772,
+        "p": 0.16147791027252822,
+        "diff_prob": -0.06446631124849722
+      },
+      "C_spec": {
+        "coef": 1.724113225491361,
+        "se": 1.01285037288886,
+        "ic_lo": -0.26107350537080465,
+        "ic_hi": 3.7092999563535267,
+        "p": 0.08871060797437305,
+        "diff_prob": 0.05957366750687343
+      },
+      "C_ref": {
+        "coef": 1.7241132254913625,
+        "se": 1.0128503728888623,
+        "ic_lo": -0.26107350537080753,
+        "ic_hi": 3.7092999563535325,
+        "p": 0.08871060797437344,
+        "diff_prob": 0.05957366750687343
+      }
+    },
+    "efectos_modelo": {
+      "copilot/auto": {
+        "coef": 2.1994211407528526,
+        "se": 0.7001421620992195,
+        "ic_lo": 0.8271425030383823,
+        "ic_hi": 3.571699778467323,
+        "p": 0.0016814668466203057
+      }
+    }
+  },
+  "glmm": {
+    "referencia": "B_tok",
+    "tratamiento": "C_spec",
+    "coef_C_vs_B": 1.9036350554162855,
+    "coef": 1.9036350554162855,
+    "se": 0.8403997208326901,
+    "ic_lo": 0.25645160258421296,
+    "ic_hi": 3.550818508248358,
+    "vcp_mean": 0.5685185004984369,
+    "vcp_sd": 0.16635028262686002,
+    "sigma_u": 1.7656493042527723,
+    "atenuacion_zla": 0.6936802130800392,
+    "coef_atenuado_marginal": 1.3205139708678013,
+    "contrastes": {
+      "A": {
+        "coef": -0.827293100335048,
+        "se": 0.43589617415499055,
+        "ic_lo": -1.6816496016788296,
+        "ic_hi": 0.0270634010087335,
+        "coef_atenuado_marginal": -0.5738768541200624,
+        "diff_prob_condicional": -0.08010134089980359,
+        "diff_prob_atenuada_marginal": -0.04995712159637744
+      },
+      "B": {
+        "coef": -0.8272933111708246,
+        "se": 0.43589621494092673,
+        "ic_lo": -1.681649892455041,
+        "ic_hi": 0.027063270113391713,
+        "coef_atenuado_marginal": -0.5738770003726689,
+        "diff_prob_condicional": -0.0801013683144326,
+        "diff_prob_atenuada_marginal": -0.049957137426410725
+      },
+      "C_spec": {
+        "coef": 1.9036350554162855,
+        "se": 0.8403997208326901,
+        "ic_lo": 0.25645160258421296,
+        "ic_hi": 3.550818508248358,
+        "coef_atenuado_marginal": 1.3205139708678013,
+        "diff_prob_condicional": 0.06184021158885433,
+        "diff_prob_atenuada_marginal": 0.05277880337080365
+      },
+      "C_ref": {
+        "coef": 1.9036352018586937,
+        "se": 0.8403995489097961,
+        "ic_lo": 0.2564520859954935,
+        "ic_hi": 3.5508183177218937,
+        "coef_atenuado_marginal": 1.3205140724520021,
+        "diff_prob_condicional": 0.06184021328063938,
+        "diff_prob_atenuada_marginal": 0.05277880543499669
+      }
+    },
+    "efectos_modelo": {
+      "copilot/auto": {
+        "coef": 2.6259346009532933,
+        "se": 0.5577505010501272,
+        "ic_lo": 1.532743618895044,
+        "ic_hi": 3.7191255830115426
+      }
+    },
+    "todos": {
+      "Intercept": [
+        2.7022429476763756,
+        0.24936708852015355
+      ],
+      "C(condicion, Treatment('B_tok'))[T.A]": [
+        -0.827293100335048,
+        0.43589617415499055
+      ],
+      "C(condicion, Treatment('B_tok'))[T.B]": [
+        -0.8272933111708246,
+        0.43589621494092673
+      ],
+      "C(condicion, Treatment('B_tok'))[T.C_spec]": [
+        1.9036350554162855,
+        0.8403997208326901
+      ],
+      "C(condicion, Treatment('B_tok'))[T.C_ref]": [
+        1.9036352018586937,
+        0.8403995489097961
+      ],
+      "C(modelo)[T.copilot/auto]": [
+        2.6259346009532933,
+        0.5577505010501272
+      ]
+    }
+  },
+  "dp_glmm_condicional": 0.06184021158885433,
+  "dp_glmm_atenuado_marginal": 0.05277880337080365,
+  "dp_gee": 0.05957366750687343,
+  "filas_reconciliacion": [
+    {
+      "metodo": "Bootstrap pareado por tarea (primario, pooled)",
+      "rol": "Primario (protocolo)",
+      "estimando": "Marginal (diferencia de riesgo)",
+      "escala_original": "+0.0588",
+      "ic95_original": "[+0.0000, +0.1324]",
+      "diff_prob": 0.058823529411764705,
+      "p": 0.0756,
+      "excluye_cero": false,
+      "cumple_h1": false
+    },
+    {
+      "metodo": "Bootstrap pareado por tarea con modelo efecto fijo (primario, B6)",
+      "rol": "Primario (efecto fijo modelo)",
+      "estimando": "Marginal estratificado por modelo",
+      "escala_original": "+0.0588",
+      "ic95_original": "[+0.0000, +0.1324]",
+      "diff_prob": 0.058823529411764705,
+      "p": 0.0778,
+      "excluye_cero": false,
+      "cumple_h1": false
+    },
+    {
+      "metodo": "GEE logístico (intercambiable por tarea, sándwich, + C(modelo))",
+      "rol": "Sensibilidad frecuentista",
+      "estimando": "Marginal (promedio poblacional, logit)",
+      "escala_original": "+1.724 logit",
+      "ic95_original": "[-0.261, +3.709]",
+      "diff_prob": 0.05957366750687343,
+      "p": 0.08871060797437305,
+      "excluye_cero": false,
+      "cumple_h1": false
+    },
+    {
+      "metodo": "GLMM bayesiano variacional (intercepto tarea, VB, + C(modelo))",
+      "rol": "Sensibilidad bayesiana (D-41)",
+      "estimando": "Condicional específico de tarea (logit)",
+      "escala_original": "+1.904 logit",
+      "ic95_original": "[+0.256, +3.551]",
+      "diff_prob": 0.06184021158885433,
+      "p": null,
+      "excluye_cero": true,
+      "cumple_h1": false
+    }
+  ],
+  "no_colapsabilidad": {
+    "sigma_u_glmm": 1.7656493042527723,
+    "icc_gee": 0.09698111852015992,
+    "constante_zla": 0.5880841551165782,
+    "atenuacion_zla": 0.6936802130800392,
+    "coef_glmm_condicional": 1.9036350554162855,
+    "coef_glmm_atenuado_marginal": 1.3205139708678013,
+    "coef_gee_marginal": 1.724113225491361,
+    "diff_prob_glmm_condicional": 0.06184021158885433,
+    "diff_prob_glmm_atenuado_marginal": 0.05277880337080365,
+    "diff_prob_gee_marginal": 0.05957366750687343,
+    "diff_prob_bootstrap_fe": 0.058823529411764705
+  },
+  "explicacion_discrepancias": [
+    "Jerarquía analítica (PREREGISTRO §6, D-03): el **bootstrap pareado sobre tareas** (ahora reforzado con `modelo` como factor de efecto fijo) es el **análisis primario**. GEE y GLMM son análisis de sensibilidad para comprobar la estabilidad de la conclusión de H1.",
+    "No colapsabilidad logística (GLMM frente a GEE): el GLMM estima un efecto **condicional** (específico de tarea, logit = +1.904) manteniendo fijo el intercepto aleatorio de cada tarea, mientras que el GEE estima un efecto **marginal** (promedio poblacional, logit = +1.724). Dada la fuerte heterogeneidad entre tareas (σ_u = 1.766 en GLMM; ICC = 0.097 en GEE), la aproximación de Zeger–Liang–Albert predice un factor de atenuación κ = 0.694, que reduce el logit condicional de +1.904 a +1.321 (diferencia marginal aproximada +0.0528, en línea con GEE +0.0596 y bootstrap +0.0588). Convertir el logit condicional directamente en la tasa marginal de B_tok (0.9265 → +0.0618) sobrestima la ganancia poblacional.",
+    "Subestimación de varianza en Bayes Variacional (VB, D-41): `BinomialBayesMixedGLM.fit_vb()` emplea una aproximación gaussiana factorizada de campo medio que subestima sistemáticamente la varianza posterior frente a MCMC exacto o al estimador sándwich robusto de GEE, produciendo intervalos más estrechos.",
+    "Concordancia sobre H1 y divergencia en el umbral p = 0,05 (Bootstrap vs GEE): ambos estiman el mismo efecto marginal (+0.0588 frente a +0.0596) y **coinciden en rechazar H1** (ninguno alcanza +0,10). La diferencia en significación frente a cero (bootstrap p = 0.0778 frente a GEE p = 0.0887) refleja la diferencia de escala (diferencia lineal de proporciones no paramétrica frente a Wald simétrico en escala logit cerca del techo 0.926 con fuerte correlación intra-tarea)."
+  ]
+}
