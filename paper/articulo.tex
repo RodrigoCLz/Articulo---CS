@@ -4,6 +4,7 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{amsmath}
+\usepackage{array}
 \usepackage{booktabs}
 \usepackage{graphicx}
 \usepackage{cite}
@@ -47,11 +48,11 @@ computación cuántica, modelos de lenguaje, generación de código, verificaci�
 
 \section{Introducción}
 
-La generación automática de programas cuánticos con modelos de lenguaje ha pasado de la demostración anecdótica a un flujo de trabajo con benchmarks estables \cite{qiskit_humaneval,qhackbench}. El interés práctico es evidente: escribir un circuito en Qiskit exige conocer la API, respetar el orden de las compuertas y traducir una intención algorítmica a una secuencia de operaciones. Un agente que redacta ese código y lo ejecuta puede ahorrar tiempo, siempre que el resultado sea correcto.
+La generación automática de programas cuánticos con modelos de lenguaje ha pasado de la demostración anecdótica a un flujo de trabajo con benchmarks estables \cite{qiskit_humaneval,qhackbench}. El interés práctico es evidente: escribir un circuito en Qiskit \cite{qiskit_paper} exige conocer la API, respetar el orden de las compuertas y traducir una intención algorítmica a una secuencia de operaciones. Un agente que redacta ese código y lo ejecuta puede ahorrar tiempo, siempre que el resultado sea correcto.
 
 El problema es que ``ejecuta sin error'' no equivale a ``hace lo pedido''. Un circuito puede compilar, devolver el número esperado de qubits y producir una distribución de salida plausible y, aun así, implementar otra función unitaria. Los trabajos sobre pruebas de programas cuánticos ya señalaban esta brecha \cite{huang_assertions,bugs_saner}, y los benchmarks de generación la han medido con oráculos de referencia \cite{qiskit_humaneval,quratest}. En ese esquema, el agente recibe retroalimentación de un verificador que conoce la respuesta correcta. La comparación resultante responde a una pregunta distinta de la que interesa en producción: cuánto ayuda la verificación que un usuario real puede construir sin el circuito de referencia.
 
-Este artículo aborda esa pregunta con un diseño que separa tres piezas que suelen confundirse. Primero, la línea base de reintentos ciegos con presupuesto igualado: si el agente puede reescribir el circuito sin recibir veredictos, ¿mejora por el simple hecho de disponer de más llamadas? Segundo, la verificación derivada de la especificación: comprobaciones estáticas, oráculos analíticos, invariantes y pruebas metamórficas que no consultan la solución. Tercero, la verificación contra el circuito de referencia, que se reporta como cota superior y no como intervención desplegable. También corregimos un defecto del oráculo de la ronda previa que, en tareas deterministas, aprobaba cualquier estado de probabilidad nula y dejaba la condición con verificación sin señal de error \cite{quito,wei_dac}.
+Este artículo aborda esa pregunta con un diseño que separa tres piezas que suelen confundirse. Primero, la línea base de reintentos ciegos con presupuesto igualado: si el agente puede reescribir el circuito sin recibir veredictos, ¿mejora por el simple hecho de disponer de más llamadas? Segundo, la verificación derivada de la especificación: comprobaciones estáticas, oráculos analíticos, invariantes y pruebas metamórficas que no consultan la solución. Tercero, la verificación contra el circuito de referencia, que se reporta como cota superior y no como intervención desplegable. También corregimos un defecto del oráculo de la ronda previa que, en tareas deterministas, aprobaba cualquier estado de probabilidad nula y dejaba la condición con verificación sin señal de error.
 
 Las contribuciones son tres. (i) Un protocolo preinscrito y congelado que compara C\_spec con B\_tok bajo un tope de iteraciones idéntico, con reducción relativa de error como criterio primario y un criterio absoluto de continuidad. (ii) Dos réplicas sobre catálogos disjuntos: 50 tareas base y 17 tareas extendidas con APIs de Qiskit~2.x, con 250 y 340 episodios respectivamente. (iii) Un análisis de robustez con cuatro estimadores, la corrección del oráculo chi-cuadrado y una réplica no destructiva de 1200 episodios históricos que cuantifica el impacto del defecto.
 
@@ -62,15 +63,15 @@ El resto del artículo se organiza así. La Sección~\ref{sec:relacionados} revi
 
 \subsection{Generación y evaluación de código cuántico}
 
-Los benchmarks de código cuántico evaluaron durante un tiempo la ejecución y la coincidencia con una distribución de referencia \cite{qiskit_humaneval,qhackbench}. Qiskit HumanEval reunió tareas verificables con pruebas unitarias \cite{qiskit_humaneval}; trabajos posteriores incorporaron circuitos más largos y APIs recientes \cite{qhackbench,qusbt}. La literatura sobre reparación automática de código convencional mostró que la realimentación importa más que el número de intentos: la autocrítica sin señal externa rinde poco \cite{olausson_silver}, mientras que la depuración con trazas de ejecución mejora de forma consistente \cite{chen_selfdebug}. Nuestro diseño traslada esa distinción al dominio cuántico y separa explícitamente los reintentos ciegos de la realimentación verificable.
+Los benchmarks de código cuántico han evaluado principalmente la ejecución y la coincidencia con implementaciones o distribuciones de referencia \cite{qiskit_humaneval,qhackbench}. Qiskit HumanEval reunió tareas verificables con pruebas unitarias \cite{qiskit_humaneval}, mientras que QHackBench amplió la evaluación a retos de programación cuántica en PennyLane \cite{qhackbench}. En paralelo, la combinación de LLM con evaluadores automáticos en el bucle ha mostrado valor en búsqueda de programas \cite{funsearch}, y propuestas recientes han explorado arquitecturas multiagente con optimización y corrección de errores cuánticos \cite{multiagente_qec}. La literatura sobre reparación automática de código convencional mostró que la realimentación importa más que el número de intentos: la autocrítica sin señal externa rinde poco \cite{olausson_silver}, mientras que la depuración con trazas de ejecución mejora de forma consistente \cite{chen_selfdebug}. Nuestro diseño traslada esa distinción al dominio cuántico y separa explícitamente los reintentos ciegos de la realimentación verificable.
 
 \subsection{Pruebas y aserciones para programas cuánticos}
 
-Las aserciones estadísticas de Huang y Martonosi detectan patrones y errores en programas cuánticos mediante pruebas de hipótesis sobre las salidas \cite{huang_assertions}. Muskit aplica análisis de mutantes a suites de prueba cuánticas \cite{muskit}, y varias herramientas combinaron equivalencia unitaria con pruebas estadísticas \cite{quratest,quito}. La prueba chi-cuadrado con corrección de Cochran es el estándar cuando se comparan distribuciones empíricas con teóricas \cite{cochran_1954}. Nuestra suite de referencia es de este tipo; la novedad no está en el oráculo, sino en medir qué aporta la verificación cuando se la priva del circuito de referencia.
+Las aserciones estadísticas de Huang y Martonosi detectan patrones y errores en programas cuánticos mediante pruebas de hipótesis sobre las salidas \cite{huang_assertions}. Muskit aplica análisis de mutantes a suites de prueba cuánticas \cite{muskit}, y herramientas como Quito, QuSBT y QuraTest combinan generación de pruebas y oráculos estadísticos sobre distribuciones de salida \cite{quito,qusbt,quratest}. En verificación formal, existen métodos de equivalencia unitaria escalables con diagramas de decisión \cite{wei_dac} y de comprobación de equivalencia de circuitos parametrizados en algoritmos variacionales \cite{peham_aspdac}. Asimismo, las revisiones sobre pruebas de software con LLM y pruebas de software cuántico destacan el problema del oráculo y el papel de las propiedades metamórficas cuando no se dispone de una solución de referencia \cite{wang_tse,ercim_yue}. La prueba chi-cuadrado con las condiciones de Cochran es el marco estándar para comparar distribuciones empíricas frente a teóricas \cite{cochran_1954}. Nuestra suite de referencia se apoya en este marco; la novedad no está en proponer otro oráculo, sino en medir qué aporta la verificación cuando se la priva del circuito de referencia.
 
 \subsection{Contaminación, fuga de datos y validez}
 
-La evaluación de modelos sobre benchmarks públicos está expuesta a contaminación y fuga de datos \cite{oren_contamination,xu_leakage}. Por eso usamos un catálogo propio \cite{chang_survey,wang_tse,ercim_yue}, con tareas derivadas de algoritmos canónicos y un subconjunto reservado de mutantes que ningún agente ve. La comparación entre modelos pequeños y grandes se apoya en estudios de escalado y agentes \cite{peham_aspdac,multiagente_qec,funsearch}, y el análisis de medidas repetidas sigue modelos lineales generalizados \cite{liang_zeger}.
+La evaluación de modelos sobre benchmarks públicos está expuesta a contaminación y fuga de datos \cite{oren_contamination,xu_leakage}, un riesgo documentado en las revisiones generales sobre evaluación de LLM \cite{chang_survey}. Por eso usamos un catálogo propio con tareas derivadas de algoritmos canónicos y un subconjunto reservado de mutantes que ningún agente observa durante la generación. Dado que las repeticiones por tarea no son independientes, el análisis de medidas repetidas se complementa con modelos lineales generalizados marginales \cite{liang_zeger}.
 
 \section{Metodología}
 \label{sec:metodo}
@@ -83,9 +84,9 @@ Todas las condiciones usan como máximo cinco iteraciones, salvo A, que usa una.
 
 \subsection{Tareas, modelos y entorno}
 
-El catálogo base contiene 50 tareas propias en diez categorías (Bell y GHZ, Deutsch--Jozsa, Bernstein--Vazirani, Grover, transformada de Fourier cuántica, teletransporte, codificación superdensa, estimación de fase, ansatz variacional y una variante de QAOA), con dos tareas pequeñas, dos medianas y una grande por categoría. El catálogo extendido añade 17 tareas con algoritmos de cinco a nueve qubits y APIs de Qiskit~2.x, incluidos circuitos dinámicos y primitivas V2. Doce tareas base son deterministas y constituyen el estrato donde el oráculo defectuoso era ciego.
+El catálogo base contiene 50 tareas propias en diez categorías (Bell y GHZ, Deutsch--Jozsa, Bernstein--Vazirani, Grover, transformada de Fourier cuántica, teletransporte, codificación superdensa, estimación de fase, ansatz variacional \cite{peruzzo_vqe} y una variante de QAOA \cite{farhi_qaoa}), con dos tareas pequeñas, dos medianas y una grande por categoría. El catálogo extendido añade 17 tareas con algoritmos de cinco a nueve qubits (incluido QAOA-MaxCut canónico de dos capas \cite{farhi_qaoa}) y APIs de Qiskit~2.x, entre ellas circuitos dinámicos y primitivas V2. Doce tareas base son deterministas y constituyen el estrato donde el oráculo defectuoso era ciego.
 
-La ronda 2A se ejecutó sobre el catálogo base con el modelo \texttt{copilot/auto}, una repetición y las cinco condiciones (250 episodios). La ronda 2B se ejecutó sobre el catálogo extendido con \texttt{codex/gpt-6-luna} y \texttt{copilot/auto}, dos repeticiones y las cinco condiciones (340 episodios). El entorno registró Python 3.14.4, Qiskit 2.6.2, Qiskit Aer 0.18.4 y las versiones de los clientes (Copilot 1.0.125, Codex 0.174.0, OpenCode 1.19.6). El bucle de verificación usó 8192 disparos con semillas derivadas de 20261121; la suite reservada usó 16\,384 disparos con semillas disjuntas y entradas no vistas. El régimen con ruido depolarizante era opcional y no se ejecutó.
+La ronda 2A se ejecutó sobre el catálogo base con el modelo \texttt{copilot/auto}, una repetición y las cinco condiciones (250 episodios). La ronda 2B se ejecutó sobre el catálogo extendido con \texttt{codex/gpt-6-luna} y \texttt{copilot/auto}, dos repeticiones y las cinco condiciones (340 episodios). El entorno registró Python 3.14.4, Qiskit 2.6.2 y Qiskit Aer 0.18.4 \cite{qiskit_paper}, junto con las versiones de los clientes (Copilot 1.0.125, Codex 0.174.0, OpenCode 1.19.6). El bucle de verificación usó 8192 disparos con semillas derivadas de 20261121; la suite reservada usó 16\,384 disparos con semillas disjuntas y entradas no vistas. El régimen con ruido depolarizante era opcional y no se ejecutó.
 
 \subsection{Oráculo de referencia y separación de niveles}
 
@@ -97,28 +98,28 @@ La separación entre niveles es deliberada. C\_spec representa lo que un usuario
 
 La unidad de análisis es la tarea. H1 se evalúa sobre el par primario C\_spec$-$B\_tok con dos criterios. H1a exige una reducción relativa de error $\mathrm{RRR}\ge 0{,}50$ con límite inferior del intervalo de confianza al 95\,\% mayor que cero, y se declara no evaluable si la tasa de B\_tok alcanza 0,98. H1b exige una diferencia absoluta de al menos $+0{,}10$ con límite inferior positivo. H2 exige una razón de medianas de tokens C\_spec/B\_tok menor o igual a 2,0. H3 exige una diferencia de puntuación de mutación de al menos $+0{,}10$ con intervalo positivo, y se declara no evaluable si la línea base de solo ejecución supera 0,90.
 
-El análisis primario es un bootstrap pareado sobre tareas con 10\,000 remuestreos y el modelo como efecto fijo \cite{efron_bootstrap}. Para robustez se ajustaron cuatro estimadores: el bootstrap pareado, el efecto fijo por modelo, un modelo lineal generalizado mixto bayesiano con aproximación variacional y un modelo de ecuaciones de estimación generalizadas con errores agrupados por tarea \cite{liang_zeger}. Las comparaciones secundarias se corrigen con el procedimiento de Holm \cite{holm_1979}. Se reportan pass@1, pass@2 y pass@4 con el estimador insesgado habitual, y el RRR tanto agrupado como por modelo. Los intervalos son bootstrap percentiles y los valores $p$ de dos colas.
+El análisis primario es un bootstrap pareado sobre tareas con 10\,000 remuestreos y el modelo como efecto fijo \cite{efron_bootstrap}. Para robustez se ajustaron cuatro estimadores: el bootstrap pareado, el efecto fijo por modelo, un modelo lineal generalizado mixto bayesiano con aproximación variacional y un modelo de ecuaciones de estimación generalizadas con errores agrupados por tarea \cite{liang_zeger}. Las comparaciones secundarias se corrigen con el procedimiento de Holm \cite{holm_1979}. Se reportan pass@1, pass@2 y pass@4 con el estimador insesgado de Chen et al.~\cite{chen_codex}, y el RRR tanto agrupado como por modelo. Los intervalos son bootstrap percentiles y los valores $p$ de dos colas.
 
 \subsection{Desviaciones respecto del protocolo congelado}
 
-El protocolo de la ronda 2 se congeló con la etiqueta \texttt{prereg-v2} (commit \texttt{0b312aa}) y no se depositó en OSF. La Tabla~\ref{tab:desv} resume las desviaciones entre lo previsto y lo ejecutado. Todas afectan al tamaño y la composición de la muestra, no al análisis preinscrito, y se registraron antes de redactar este artículo.
+El protocolo de la ronda 2 se congeló el 12 de diciembre de 2026 con la etiqueta \texttt{prereg-v2} (commit \texttt{0b312aa}) y no se depositó en OSF; como antecedente, el protocolo de la ronda 1 quedó registrado en los commits \texttt{0d9c6a8} y \texttt{16741ed} (21 de noviembre de 2026), sin etiqueta \texttt{prereg-v1} ni registro externo en OSF, con su historial completo documentado en \texttt{DESVIACIONES.md}. La Tabla~\ref{tab:desv} resume las desviaciones fechadas entre lo previsto y lo ejecutado en la ronda 2. Todas afectan al tamaño y la composición de la muestra, no al análisis preinscrito, y se registraron antes de redactar este artículo.
 
 \begin{table*}[!t]
 \centering
 \caption{Desviaciones entre el protocolo congelado y la ejecución de la ronda 2.}
 \label{tab:desv}
 \footnotesize
-\begin{tabular}{@{}p{2.35cm}p{2.55cm}p{2.55cm}p{4.4cm}@{}}
+\begin{tabular}{@{}l l >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{3.6cm} >{\raggedright\arraybackslash}p{5.5cm}@{}}
 \toprule
-Aspecto & Previsto & Ejecutado & Motivo y registro \\
+Aspecto & Fecha & Previsto & Ejecutado & Motivo y registro \\
 \midrule
-Ronda 2A & 1060 episodios; dos modelos; dos repeticiones & 250 episodios; \texttt{copilot/auto}; una repetición & Límites de cuota de los proveedores (D-47, D-48) \\
-Ronda 2B & 510 episodios; tres modelos & 340 episodios; dos modelos & Episodios parciales de Nemotron y de Codex/Terra archivados fuera de los CSV \\
-Catálogo completo & Análisis confirmatorio sobre 67 tareas & 2A y 2B reportadas por separado & El diseño completo no fue ejecutable por cuota \\
-Enrutamiento & Modelo fijo por condición & \texttt{copilot/auto} resuelto a tres modelos & 294/49/2 llamadas a gpt-6-luna, mai-code-2-flash y gpt-5.6-luna en 2A \\
-Ruido & Régimen opcional & No ejecutado & Sin directorio de resultados; se declara \\
-Pasarela & Versión registrada & Solo versiones de CLI & El registro de pasarela no quedó disponible \\
-Coste & Coste por token & 0 USD & Planes de suscripción por CLI; la columna económica no es informativa \\
+Ronda 2A & 2026-12-12 & 1060 episodios; dos modelos; dos repeticiones & 250 episodios; \texttt{copilot/auto}; una repetición & Límites de cuota de los proveedores (D-47, D-48) \\
+Ronda 2B & 2026-12-12 & 510 episodios; tres modelos & 340 episodios; dos modelos & Parciales de Nemotron y Codex/Terra archivados fuera de los CSV (D-48) \\
+Catálogo completo & 2026-12-12 & Análisis confirmatorio sobre 67 tareas & 2A y 2B reportadas por separado & El diseño completo no fue ejecutable por cuota (D-48) \\
+Enrutamiento & 2026-12-12 & Modelo fijo por condición & \texttt{copilot/auto} resuelto a tres modelos & 294/49/2 llamadas en 2A y 190/16/3 en 2B (D-48) \\
+Ruido & 2026-12-12 & Régimen opcional & No ejecutado & Sin directorio de resultados; se declara en alcance (D-46) \\
+Pasarela & 2026-12-12 & Versión registrada & Solo versiones de CLI y metadatos disponibles & El registro interno de pasarela no quedó expuesto (D-46) \\
+Coste & 2026-12-12 & Coste por token & 0 USD & Planes de suscripción por CLI; la columna económica no es informativa (D-48) \\
 \bottomrule
 \end{tabular}
 \end{table*}
@@ -152,7 +153,7 @@ El pass@1 agregado fue 0,900 en A, 0,840 en B, 0,780 en B\_tok, 0,960 en C\_spec
 
 \begin{figure}[!t]
 \centering
-\includegraphics[width=\columnwidth]{figuras_v2/2a_tasas.pdf}
+\includegraphics[width=0.92\columnwidth]{figuras_v2/2a_tasas.pdf}
 \caption{Ronda 2A: tasa de éxito por condición en el catálogo base.}
 \label{fig:2a-tasas}
 \end{figure}
@@ -171,7 +172,7 @@ En el catálogo extendido la tasa de C\_spec fue 0,985 y la de B\_tok 0,926. La 
 
 Las comparaciones secundarias (Tabla~\ref{tab:2b-h1}) muestran que C\_spec supera a B en $+0{,}118$ [0,059; 0,191] y a A en $+0{,}118$ [0,029; 0,235], ambas con corrección de Holm por debajo de 0,10. C\_ref$-$B\_tok es $+0{,}059$ [0,000; 0,132] con $p=0{,}234$, C\_ref$-$C\_spec es exactamente cero y B\_tok$-$B es $+0{,}059$ [$-0{,}015$; 0,147] con $p=0{,}334$. La igualdad C\_ref$-$C\_spec es el hallazgo central de esta ronda: con el mismo presupuesto, el oráculo de referencia no supera a la verificación por especificación.
 
-Por modelo, \texttt{copilot/auto} rinde 0,971 en A, 1,000 en B, 0,941 en B\_tok, 1,000 en C\_spec y 1,000 en C\_ref; \texttt{codex/gpt-6-luna} rinde 0,765, 0,735, 0,912, 0,971 y 0,971 en el mismo orden (Tabla~\ref{tab:2b-pass}). El pass@4 agregado satura en 1,000 en todas las condiciones, mientras que el pass@1 separa a C\_spec (0,985) de B\_tok (0,926) y de A/B (0,868). La saturación del pass@4 indica que el catálogo extendido es exigente por tarea pero no tanto como para agotar cuatro muestras; el pass@1 sigue discriminando.
+Por modelo, \texttt{copilot/auto} rinde 0,971 en A, 1,000 en B, 0,941 en B\_tok, 1,000 en C\_spec y 1,000 en C\_ref; \texttt{codex/gpt-6-luna} rinde 0,765, 0,735, 0,912, 0,971 y 0,971 en el mismo orden (Tabla~\ref{tab:2b-pass}). El pass@4 agregado satura en 1,000 en todas las condiciones, mientras que el pass@1 separa a C\_spec (0,985) de B\_tok (0,926) y de A/B (0,868). La saturación del pass@4 indica que el catálogo extendido es exigente por tarea pero no tanto como para agotar cuatro muestras; el pass@1 sigue discriminando. A diferencia de la ronda 1 (donde B no registró ningún reintento en 400 episodios), en la ronda 2B la condición B sí activó reintentos reales por errores de ejecución en tareas de Qiskit~2.x (2 de 34 episodios en \texttt{codex/gpt-6-luna}, ambos en primitivas V2, media 1,088 iteraciones), lo que confirma que el catálogo extendido ejercita la recuperación ante fallos de ejecución mientras B\_tok iguala el presupuesto de interacción (media 2,368 iteraciones en el agregado).
 
 \begin{table}[!t]
 \centering
@@ -183,7 +184,7 @@ Por modelo, \texttt{copilot/auto} rinde 0,971 en A, 1,000 en B, 0,941 en B\_tok,
 
 \begin{figure}[!t]
 \centering
-\includegraphics[width=\columnwidth]{figuras_v2/2b_tasas.pdf}
+\includegraphics[width=0.92\columnwidth]{figuras_v2/2b_tasas.pdf}
 \caption{Ronda 2B: tasa de éxito por condición en el catálogo extendido.}
 \label{fig:2b-tasas}
 \end{figure}
@@ -192,7 +193,7 @@ Los cuatro estimadores de la ronda 2B son coherentes entre sí pero coinciden en
 
 \subsection{Coste y presupuesto}
 
-La razón de medianas C\_spec/B\_tok fue 0,463 [0,410; 0,507] en la ronda 2A y 0,499 [0,296; 0,501] en la 2B (Tabla~\ref{tab:2a-cost}, Tabla~\ref{tab:2b-cost}). Ambas cumplen H2 con holgura: verificar por especificación no multiplica el consumo de tokens. En 2A, C\_spec usó una mediana de 3883 tokens frente a 8381 de B\_tok, porque B\_tok consume iteraciones de autocrítica que no siempre convergen; en 2B las cifras absolutas son mayores (28\,736 frente a 48\,579) por la sobrecarga del envoltorio de Codex, de modo que solo la razón es comparable entre rondas. El coste en dólares es 0,00000 en ambas rondas porque la ejecución usó planes de suscripción por CLI y no tarifas por token; la columna económica se conserva por transparencia, pero no debe interpretarse como coste real de despliegue.
+La razón de medianas C\_spec/B\_tok fue 0,463 [0,409; 0,507] en la ronda 2A y 0,499 [0,296; 0,501] en la 2B (Tabla~\ref{tab:2a-cost}, Tabla~\ref{tab:2b-cost}). Ambas cumplen H2 con holgura: verificar por especificación no multiplica el consumo de tokens. Esta razón de H2 se calcula sobre la mediana de tokens totales por tarea según el protocolo (D-16), mientras que las Tablas~\ref{tab:2a-cost} y~\ref{tab:2b-cost} reportan medianas por episodio; en 2A ambas coinciden (3883 frente a 8381, razón 0,463), pero en 2B la mediana por episodio mezcla la distribución bimodal de \texttt{copilot/auto} y \texttt{codex/gpt-6-luna} (28\,736 frente a 48\,579, razón 0,592), donde los valores absolutos crecen por la sobrecarga fija del envoltorio de Codex. El coste en dólares es 0,00000 en ambas rondas porque la ejecución usó planes de suscripción por CLI y no tarifas por token; la columna económica se conserva por transparencia, pero no debe interpretarse como coste real de despliegue.
 
 \begin{table}[!t]
 \centering
@@ -214,7 +215,7 @@ La razón de medianas C\_spec/B\_tok fue 0,463 [0,410; 0,507] en la ronda 2A y 0
 
 \begin{figure}[!t]
 \centering
-\includegraphics[width=\columnwidth]{figuras_v2/2b_diferencias.pdf}
+\includegraphics[width=0.88\columnwidth]{figuras_v2/2b_diferencias.pdf}
 \caption{Ronda 2B: diferencias pareadas por tarea entre condiciones seleccionadas.}
 \label{fig:2b-dif}
 \end{figure}
@@ -234,15 +235,15 @@ La suite de Nivel~2 obtuvo una puntuación de mutación de 0,915 en la media mac
 \section{Discusión}
 \label{sec:discusion}
 
-El contraste entre las dos rondas es el resultado más informativo. En el catálogo base, C\_spec mejora a B\_tok en 18 puntos y la reducción relativa de error es 0,82; en el extendido la mejora cae a 5,9 puntos y el RRR agregado sigue alto (0,80) solo porque B\_tok parte de una tasa más baja. La diferencia no es un fallo de la suite, sino un efecto de margen: en el catálogo base había más errores que corregir y las comprobaciones de especificación los detectaban; en el extendido, con tareas de cinco a nueve qubits y APIs nuevas, el margen se estrecha y el criterio absoluto deja de cumplirse. Esta lectura es coherente con la regla de techo extremo del protocolo y con la literatura que advierte que la realimentación importa más que el número de intentos \cite{olausson_silver,chen_selfdebug}.
+El contraste entre las dos rondas es el resultado más informativo. En el catálogo base, C\_spec supera a B\_tok en 18 puntos porcentuales y la reducción relativa de error es 0,82; en el extendido la mejora absoluta cae a 5,9 puntos, pero el RRR agregado sigue alto (0,80) precisamente porque B\_tok parte de una tasa más alta (0,926 frente a 0,780 en 2A) y deja un margen de error residual estrecho (0,074), de modo que corregir 0,059 elimina el 80\,\% de los fallos pendientes. La diferencia no es un fallo de la suite, sino un efecto de margen: en el catálogo base había más errores que corregir y las comprobaciones de especificación los detectaban; en el extendido, con tareas de cinco a nueve qubits y APIs nuevas, el margen se estrecha y el criterio absoluto deja de cumplirse. Esta lectura es coherente con la regla de techo extremo del protocolo y con la literatura que advierte que la realimentación importa más que el número de intentos \cite{olausson_silver,chen_selfdebug}.
 
-El segundo hallazgo es que C\_ref no supera a C\_spec. En 2A la diferencia es $+0{,}020$ con intervalo que roza el cero; en 2B es exactamente cero. Dicho de otro modo, el oráculo de referencia, que en la práctica exige conocer la respuesta y por tanto no está disponible para un usuario, no aporta nada sobre las comprobaciones derivadas de la especificación cuando el presupuesto de iteraciones es el mismo. Esto responde a la pregunta de si el oráculo con acceso a la referencia aporta corrección adicional: se comporta como una cota superior innecesaria, porque el techo caro no compra corrección. La consecuencia práctica es que tiene sentido invertir en comprobaciones baratas y automáticas, no en mantener un circuito de referencia para cada tarea.
+A ese efecto de margen se suma la paridad entre niveles de verificación: C\_ref no supera a C\_spec. En 2A la diferencia es $+0{,}020$ con un intervalo que roza el cero; en 2B es exactamente cero. Dicho de otro modo, el oráculo de referencia, que en la práctica exige conocer la respuesta y por tanto no está disponible para un usuario, no aporta corrección adicional sobre las comprobaciones derivadas de la especificación cuando el presupuesto de iteraciones es el mismo. El techo caro no compra corrección extra, por lo que tiene sentido invertir en comprobaciones baratas y automáticas antes que mantener un circuito de referencia para cada tarea.
 
-El tercer hallazgo es metodológico. El oráculo chi-cuadrado anterior aprobaba circuitos en las doce tareas deterministas, y la réplica de 1200 episodios históricos produjo 70 cambios de veredicto, todos de aprobado a rechazado, 67 por estados de probabilidad nula y 3 por tiempos de espera de 60 segundos; el pass@1 corregido de la ronda anterior pasó a 0,8875 en A, 0,8925 en B y 0,9300 en C, con una diferencia C$-$B de $+0{,}0375$. La lección es que un oráculo defectuoso puede fabricar un efecto techo y atribuir a la intervención un beneficio que no existe. Por eso esta ronda congela el oráculo corregido desde el primer episodio y reporta la réplica como análisis separado, sin nuevas llamadas a los modelos.
+En el plano metodológico, el defecto del oráculo chi-cuadrado de la ronda anterior deja una advertencia igual de clara. Aquel verificador aprobaba circuitos incorrectos en las doce tareas deterministas, y la réplica de 1200 episodios históricos produjo 70 cambios de veredicto, todos de aprobado a rechazado (67 por estados de probabilidad nula y 3 por tiempos de espera de 60 segundos); el pass@1 corregido pasó a 0,8875 en A, 0,8925 en B y 0,9300 en C, con una diferencia C$-$B de $+0{,}0375$. Un oráculo defectuoso puede fabricar un efecto techo y atribuir a la intervención un beneficio inexistente. Por eso esta ronda congela el oráculo corregido desde el primer episodio y reporta la réplica como análisis separado, sin nuevas llamadas a los modelos.
 
 La divergencia entre H1a y H1b en 2B merece comentario. El RRR agregado de 0,80 cumple el criterio relativo, pero el intervalo inferior es 0,069 y el apoyo por modelo es parcial; el criterio absoluto no se cumple. Interpretamos que la suite elimina una fracción sustancial del error residual, pero que el error residual es demasiado pequeño para sostener una diferencia de diez puntos. Presentar solo el RRR habría exagerado el resultado; presentar solo el criterio absoluto habría ocultado la reducción relativa. Ambos se reportan y ninguno se sustituye por el otro.
 
-La condición B\_tok no mostró ventaja sobre B en ninguna ronda ($-0{,}060$ en 2A, $+0{,}059$ con intervalo que incluye el cero en 2B). La autocrítica ciega, sin veredicto externo, no basta para corregir circuitos. Este resultado negativo acota el valor de los reintentos y refuerza la interpretación de que lo que ayuda es la señal de verificación, no la repetición.
+Por último, B\_tok no mostró ventaja concluyente sobre B en ninguna ronda ($-0{,}060$ en 2A; $+0{,}059$ con intervalo que incluye el cero en 2B), pese a que en 2B la condición B dejó de ser degenerada y activó reintentos reales ante errores de Qiskit~2.x (2 de 34 episodios en \texttt{codex/gpt-6-luna}, media 1,088 iteraciones). La autocrítica ciega, sin veredicto externo, no basta para corregir circuitos de forma fiable; este resultado negativo acota el valor de los reintentos y refuerza que lo que ayuda es la señal de verificación, no la repetición.
 
 \section{Limitaciones y validez}
 \label{sec:limitaciones}
@@ -253,7 +254,7 @@ La ronda 2A usó un solo alias de modelo y una repetición, y la 2B dos modelos 
 
 \subsection{Validez de constructo}
 
-El catálogo es propio y las tareas derivan de algoritmos canónicos; el subconjunto de QAOA usa un término de coste ZZ literal y no reproduce todas las variantes de la literatura. La suite de referencia comparte el oráculo con la evaluación reservada, lo que convierte a C\_ref en una cota superior y no en una intervención realista. La puntuación de mutación se midió solo para la suite de Nivel~2 y sobre mutantes del catálogo base, no del extendido; la fuerza de C\_spec sobre mutantes no se midió de forma independiente. Los mutantes indeterminados (más de ocho qubits) se incluyeron en el denominador, lo que hace la estimación conservadora. El coste en dólares es cero por el uso de planes de suscripción, así que el análisis económico se limita a tokens y no a dinero.
+El catálogo es propio y sus tareas derivan de algoritmos canónicos \cite{peruzzo_vqe,farhi_qaoa}; en particular, el subconjunto base de QAOA usa un término de coste ZZ literal en lugar de la convención canónica de Farhi et al.~\cite{farhi_qaoa} (reservada para la tarea extendida K3) y no reproduce todas las variantes de la literatura. La suite de referencia comparte el oráculo con la evaluación reservada, lo que convierte a C\_ref en una cota superior y no en una intervención realista. La puntuación de mutación se midió solo para la suite de Nivel~2 y sobre mutantes del catálogo base, no del extendido; la fuerza de C\_spec sobre mutantes no se midió de forma independiente. Los mutantes indeterminados (más de ocho qubits) se incluyeron en el denominador, lo que hace la estimación conservadora. El coste en dólares es cero por el uso de planes de suscripción, así que el análisis económico se limita a tokens y no a dinero.
 
 \subsection{Validez externa}
 
@@ -261,7 +262,7 @@ Los resultados corresponden a Qiskit 2.6.2 y a los modelos disponibles en diciem
 
 \subsection{Disponibilidad de artefactos}
 
-El código del arnés, el catálogo, el protocolo congelado y los resultados agregados están disponibles en el repositorio del proyecto. El protocolo de la ronda 2 se identifica con la etiqueta \texttt{prereg-v2} (commit \texttt{0b312aa}) y las desviaciones se documentan en el archivo de decisiones. Los episodios individuales se conservan con sus veredictos de especificación y de referencia, y la réplica del oráculo se distribuye como análisis separado para no sobrescribir los resultados originales.
+El código del arnés, el catálogo, el protocolo congelado y los resultados agregados están disponibles en el repositorio del proyecto\footnote{\url{https://github.com/RodrigoCLz/Articulo---CS}}. El protocolo de la ronda 2 se identifica con la etiqueta \texttt{prereg-v2} (commit \texttt{0b312aa}, 12 de diciembre de 2026) y las desviaciones se documentan en \texttt{DESVIACIONES.md} y \texttt{DECISIONES.md}. Los episodios individuales se conservan con sus veredictos de especificación y de referencia, y la réplica del oráculo se distribuye como análisis separado para no sobrescribir los resultados originales.
 
 \section{Conclusiones}
 \label{sec:conclusiones}
