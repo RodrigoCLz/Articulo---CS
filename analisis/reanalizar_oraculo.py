@@ -90,7 +90,13 @@ def ejecutar(replay: Path, h3: Path, output: Path) -> None:
     fig.SALIDA_JSON = ae.SALIDA_JSON
     fig.h3_datos = ae.h3_datos
     fig.FIG, fig.TAB = figdir, tabdir
-    fig.main()
+    fig.main([
+        "--episodios", str(exp / "episodios.csv"),
+        "--analisis-json", str(ae.SALIDA_JSON),
+        "--h3-json", str(ae.SALIDA_H3),
+        "--fig-dir", str(figdir),
+        "--tab-dir", str(tabdir),
+    ])
 
     ec.cargar = lambda ruta=None: filas
     ec.SALIDA = exp / "exploratorio_categorias.md"

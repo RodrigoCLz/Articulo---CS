@@ -1,5 +1,7 @@
 import csv
 import json
+import subprocess
+import sys
 from pathlib import Path
 
 import pytest
@@ -178,3 +180,28 @@ def test_sensibilidad_soporta_condiciones_ronda2_y_tres_modelos():
     assert set(rec["glmm"]["contrastes"].keys()) == {"A", "B", "C_spec", "C_ref"}
     assert len(rec["gee"]["efectos_modelo"]) == 2  # 3 modelos -> 2 contrastes de efecto fijo
     assert len(rec["glmm"]["efectos_modelo"]) == 2
+
+
+def test_reanalizar_oraculo_cli_genera_artefactos_sin_colision_de_argumentos(tmp_path):
+    raiz = Path(__file__).resolve().parent.parent
+    salida = tmp_path / "replay_cli"
+    proc = subprocess.run(
+        [
+            sys.executable, "-m", "analisis.reanalizar_oraculo",
+            "--replay", str(raiz / "resultados" / "experimento" / "episodios_replay_veredictos.csv"),
+            "--h3", str(raiz / "analisis" / "resultados_h3_replay.json"),
+            "--output", str(salida),
+        ],
+        cwd=raiz,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert proc.returncode == 0, proc.stderr
+    assert (salida / "resultados" / "experimento" / "episodios.csv").exists()
+    assert (salida / "resultados" / "experimento" / "analisis.md").exists()
+    assert (salida / "resultados" / "experimento" / "sensibilidad.md").exists()
+    assert (salida / "analisis" / "resultados_experimento.json").exists()
+    assert (salida / "paper" / "figuras" / "tasas.pdf").exists()
+    h3_tex = (salida / "paper" / "tablas" / "h3.tex").read_text(encoding="utf-8")
+    assert "0{,}915" in h3_tex
