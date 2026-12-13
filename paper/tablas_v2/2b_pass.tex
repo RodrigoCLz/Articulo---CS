@@ -1,0 +1,23 @@
+\begin{tabular}{llccc}
+\toprule
+Modelo & Cond. & pass@1 & pass@2 & pass@4 \\
+\midrule
+agregado & A & 0{,}868 & 0{,}951 & 1{,}000 \\
+agregado & B & 0{,}868 & 0{,}980 & 1{,}000 \\
+agregado & B\_tok & 0{,}926 & 0{,}990 & 1{,}000 \\
+agregado & C\_spec & 0{,}985 & 1{,}000 & 1{,}000 \\
+agregado & C\_ref & 0{,}985 & 1{,}000 & 1{,}000 \\
+\midrule
+codex/gpt-6-luna & A & 0{,}765 & 0{,}824 & --- \\
+codex/gpt-6-luna & B & 0{,}735 & 0{,}882 & --- \\
+codex/gpt-6-luna & B\_tok & 0{,}912 & 1{,}000 & --- \\
+codex/gpt-6-luna & C\_spec & 0{,}971 & 1{,}000 & --- \\
+codex/gpt-6-luna & C\_ref & 0{,}971 & 1{,}000 & --- \\
+\midrule
+copilot/auto & A & 0{,}971 & 1{,}000 & --- \\
+copilot/auto & B & 1{,}000 & 1{,}000 & --- \\
+copilot/auto & B\_tok & 0{,}941 & 1{,}000 & --- \\
+copilot/auto & C\_spec & 1{,}000 & 1{,}000 & --- \\
+copilot/auto & C\_ref & 1{,}000 & 1{,}000 & --- \\
+\bottomrule
+\end{tabular}

@@ -11,10 +11,14 @@ Soporta listas arbitrarias de condiciones (`A`, `B`, `B_tok`, `C_spec`, `C_ref`,
 
 Las cifras se calculan con las mismas funciones que analisis/analizar_experimento.py.
 Uso: .venv/bin/python -m analisis.figuras   (después de analizar_experimento y h3_mutantes)
+
+Para otra ronda o suite: `--episodios`, `--llamadas`, `--analisis-json`, `--h3-json`,
+`--fig-dir`, `--tab-dir` y `--prefijo` (por defecto se reproduce la Ronda 1).
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 from typing import Sequence
@@ -27,7 +31,10 @@ import numpy as np  # noqa: E402
 
 from analisis.analizar_experimento import (  # noqa: E402
     CONDICIONES,
+    ENTRADA,
+    LLAMADAS,
     N_BOOT,
+    SALIDA_H3,
     SALIDA_JSON,
     cargar,
     cargar_llamadas,
@@ -39,6 +46,7 @@ from analisis.analizar_experimento import (  # noqa: E402
 RAIZ = Path(__file__).resolve().parent.parent
 FIG = RAIZ / "paper" / "figuras"
 TAB = RAIZ / "paper" / "tablas"
+PREFIJO = ""
 SEED_FIG = 20261123
 UMBRAL = 0.10
 # Escala de color de la figura por categorías. Se ancla en 0 para no exagerar
@@ -75,6 +83,14 @@ ETIQUETA_CATEGORIA = {
 
 plt.rcParams.update({"font.size": 8, "axes.spines.top": False, "axes.spines.right": False,
                      "pdf.fonttype": 42, "figure.dpi": 150})
+
+
+def _fig(nombre: str) -> Path:
+    return FIG / f"{PREFIJO}{nombre}"
+
+
+def _tab(nombre: str) -> Path:
+    return TAB / f"{PREFIJO}{nombre}"
 
 
 def tex(x: float, dec: int = 3, signo: bool = False) -> str:
@@ -174,7 +190,7 @@ def figura_tasas(
     )
     ax.set_title("Resolución por condición y modelo (IC95%)", fontsize=8)
     fig.tight_layout()
-    fig.savefig(FIG / "tasas.pdf", bbox_inches="tight")
+    fig.savefig(_fig("tasas.pdf"), bbox_inches="tight")
     limites = ax.get_ylim()
     plt.close(fig)
     return limites
@@ -207,7 +223,7 @@ def figura_diferencias(res: dict) -> None:
     ax.set_xlabel("Diferencia de pass@1")
     ax.set_title("Diferencias pareadas por tarea (IC95%)", fontsize=8)
     fig.tight_layout()
-    fig.savefig(FIG / "diferencias.pdf")
+    fig.savefig(_fig("diferencias.pdf"))
     plt.close(fig)
 
 
@@ -248,7 +264,7 @@ def figura_categorias(
     fig.text(0.02, 0.01, "Escala de color 0–1 (sin truncar); valor exacto anotado en cada celda.",
              fontsize=5, ha="left", va="bottom")
     fig.tight_layout()
-    destino = salida if salida is not None else FIG / "categorias.pdf"
+    destino = salida if salida is not None else _fig("categorias.pdf")
     fig.savefig(destino)
     plt.close(fig)
     return {
@@ -279,7 +295,7 @@ def figura_tokens(
     ax.set_ylabel("Tokens por episodio")
     ax.set_title("Tokens por episodio (todas las llamadas, todos los modelos)", fontsize=8)
     fig.tight_layout()
-    fig.savefig(FIG / "tokens.pdf")
+    fig.savefig(_fig("tokens.pdf"))
     plt.close(fig)
 
 
@@ -305,7 +321,7 @@ def tabla_h1(res: dict) -> None:
             f"{tex(p_h, 3)} \\\\"
         )
     L += ["\\bottomrule", "\\end{tabular}"]
-    (TAB / "h1.tex").write_text("\n".join(L) + "\n", encoding="utf-8")
+    (_tab("h1.tex")).write_text("\n".join(L) + "\n", encoding="utf-8")
 
 
 def tabla_pass(comp: dict, condiciones: Sequence[str] | None = None) -> None:
@@ -331,7 +347,7 @@ def tabla_pass(comp: dict, condiciones: Sequence[str] | None = None) -> None:
         if m != modelos[-1]:
             L.append("\\midrule")
     L += ["\\bottomrule", "\\end{tabular}"]
-    (TAB / "pass.tex").write_text("\n".join(L) + "\n", encoding="utf-8")
+    (_tab("pass.tex")).write_text("\n".join(L) + "\n", encoding="utf-8")
 
 
 def tabla_costo(comp: dict, condiciones: Sequence[str] | None = None) -> None:
@@ -356,7 +372,7 @@ def tabla_costo(comp: dict, condiciones: Sequence[str] | None = None) -> None:
             f"{tex(comp['costo'][c]['usd_por_resuelta'], 5)} \\\\"
         )
     L += ["\\bottomrule", "\\end{tabular}"]
-    (TAB / "costo.tex").write_text("\n".join(L) + "\n", encoding="utf-8")
+    (_tab("costo.tex")).write_text("\n".join(L) + "\n", encoding="utf-8")
 
 
 def tabla_h3(h3: dict, salida: Path | None = None) -> dict:
@@ -377,30 +393,53 @@ def tabla_h3(h3: dict, salida: Path | None = None) -> dict:
          f"Diferencia C $-$ B [IC95\\%] & {tex(h3['diferencia'], signo=True)} "
          f"[{tex(h3['ic_lo'], signo=True)}; {tex(h3['ic_hi'], signo=True)}] \\\\",
          "\\bottomrule", "\\end{tabular}"]
-    destino = salida if salida is not None else TAB / "h3.tex"
+    destino = salida if salida is not None else _tab("h3.tex")
     destino.write_text("\n".join(L) + "\n", encoding="utf-8")
     return ag
 
 
-def main() -> int:
+def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
+    p = argparse.ArgumentParser(description="Genera las figuras y tablas del artículo.")
+    p.add_argument("--episodios", type=Path, default=ENTRADA,
+                   help="CSV de episodios (por defecto, Ronda 1).")
+    p.add_argument("--llamadas", type=Path, default=LLAMADAS,
+                   help="JSONL de llamadas (por defecto, Ronda 1).")
+    p.add_argument("--analisis-json", type=Path, default=SALIDA_JSON,
+                   help="JSON del análisis confirmatorio (por defecto, Ronda 1).")
+    p.add_argument("--h3-json", type=Path, default=SALIDA_H3,
+                   help="JSON de H3; se omite si no existe (por defecto, Ronda 1).")
+    p.add_argument("--fig-dir", type=Path, default=FIG,
+                   help="Directorio de figuras (por defecto, paper/figuras).")
+    p.add_argument("--tab-dir", type=Path, default=TAB,
+                   help="Directorio de tablas (por defecto, paper/tablas).")
+    p.add_argument("--prefijo", default="",
+                   help="Prefijo de los archivos generados (p. ej. 2a_).")
+    return p.parse_args(argv)
+
+
+def main(argv: Sequence[str] | None = None) -> int:
+    global FIG, TAB, PREFIJO
+    args = parse_args(argv)
+    FIG, TAB, PREFIJO = args.fig_dir, args.tab_dir, args.prefijo
     FIG.mkdir(parents=True, exist_ok=True)
     TAB.mkdir(parents=True, exist_ok=True)
-    filas = cargar()
-    res = json.loads(SALIDA_JSON.read_text(encoding="utf-8"))
+    filas = cargar(args.episodios)
+    res = json.loads(args.analisis_json.read_text(encoding="utf-8"))
     comp = res["complementarias"]
+    condiciones = tuple(res["condiciones"]) if res.get("condiciones") else None
     rng = np.random.default_rng(SEED_FIG)
-    figura_tasas(filas, rng)
+    figura_tasas(filas, rng, condiciones)
     figura_diferencias(res)
-    figura_categorias(filas)
-    figura_tokens(cargar_llamadas())
+    figura_categorias(filas, condiciones=condiciones)
+    figura_tokens(cargar_llamadas(args.llamadas), condiciones)
     tabla_h1(res)
-    tabla_pass(comp)
-    tabla_costo(comp)
-    h3 = h3_datos()
+    tabla_pass(comp, condiciones)
+    tabla_costo(comp, condiciones)
+    h3 = h3_datos(args.h3_json)
     if h3:
         tabla_h3(h3)
-    print("figuras:", sorted(p.name for p in FIG.glob("*.pdf")))
-    print("tablas:", sorted(p.name for p in TAB.glob("*.tex")))
+    print("figuras:", sorted(p.name for p in FIG.glob(f"{PREFIJO}*.pdf")))
+    print("tablas:", sorted(p.name for p in TAB.glob(f"{PREFIJO}*.tex")))
     return 0
 
 
